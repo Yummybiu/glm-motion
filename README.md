@@ -1,0 +1,80 @@
+# glm-motion
+
+> 找出手腕在画面中下移、但相对同侧肩膀上移的片段。
+
+两种方向可以同时成立。比如一个人蹲下时，手腕在画面里往下走了 30 像素，肩膀往下走了 70 像素。把两帧的肩膀对齐再看，手腕反而抬高了 40 像素。
+
+这个小项目把短视频里的手腕运动记成两个字段，建好索引后可以用中文查。YOLOX 和 RTMPose 负责找人、估计关节位置，程序算位移。碰到规则读不懂的方向描述，再请 GLM-4.6V-Flash 帮忙。
+
+## 先试一条
+
+Python 3.11，依赖只有 NumPy 和 Pillow。下面用四条模拟轨迹跑一遍，不用下载视频或模型。
+
+```sh
+python -m pip install -r requirements.txt
+python demo.py --out runs/demo
+```
+
+```text
+demo_1   画面 +30 px   相对肩膀 -40 px
+demo_2   画面 +30 px   相对肩膀 +20 px
+demo_3   画面 -20 px   相对肩膀 -20 px
+demo_4   末帧缺少关键点，跳过
+找出手腕在画面中下移、但相对同侧肩膀上移的片段。
+匹配片段 demo_1
+```
+
+去掉 `--out` 可以反复试。想看完整的返回结果，可以查刚才生成的索引。
+
+```sh
+python motion.py search --views runs/demo --method grammar --question "画面中右腕往下移动。"
+python motion.py search --views runs/demo --screen D --body U
+python motion.py search --views runs/demo --method grammar --batch examples/search.txt
+```
+
+第一条会找到 `demo_2`。第二条直接筛选字段，和开头的问题等价。第三条逐行读[示例问题](examples/search.txt)，最后一条问手腕摆动了几次，超出了索引能回答的范围。返回值里的 `executed` 可以区分没查到和没执行。
+
+## 用自己的视频
+
+在首帧点一下要跟踪的人，选定一只手，再给四个帧号。`click` 是相对画面宽高的横、纵坐标，左上角为零。`left` 和 `right` 以画面中的人自身为准。
+
+建索引要额外安装 OpenCV、rtmlib 和 CPU 版 ONNX Runtime。将以下两个 ONNX 文件放在 `weights/` 下，或者用 `--weights` 指定它们所在的目录。
+
+- `yolox_m_8xb8-300e_humanart-c2c7a14a.onnx`
+- `rtmpose-l_simcc-body7_pt-body7_420e-256x192-4dba18fc_20230504.onnx`
+
+```sh
+python -m pip install opencv-python rtmlib==0.0.15 onnxruntime
+python motion.py clip --input data/video.mp4 --frames 0 2 4 6 --click 0.45 0.5 --side left --weights weights --out runs/clip
+```
+
+帧号从 0 开始，按时间递增。`runs/clip/answer.json` 里有首尾坐标和位移，可以对着导出的 PNG 检查人物框。多个片段写进 [clips.jsonl](examples/clips.jsonl)，每行对应一个时间段里的一只手。视频路径相对于清单文件，示例的两行分别查同一个人的左手和右手。
+
+```sh
+python motion.py index --manifest examples/clips.jsonl --weights weights --out runs/index
+python motion.py search --views runs/index --method grammar --question "手腕距画面底边更近。"
+```
+
+每次建索引都用一个新目录。索引里会保存视频帧和本机路径，自己留着就好。
+
+## 什么情况下会用到 GLM
+
+[规则解析器](guard.py)先看问题限定了哪只手、哪种参照。比如“把肩膀看成不动的零点，手腕最后比之前低了一些”，参照是肩膀，方向的说法比较绕。`hybrid` 模式下，[GLM](slots.py) 可以补全方向。即使它还猜了一个画面方向，[查询逻辑](runtime.py)也只取问题问到的部分。
+
+```sh
+python motion.py search --views runs/demo --method hybrid --model models/GLM-4.6V-Flash --question "把肩膀看成不动的零点，手腕最后比之前低了一些。"
+```
+
+默认的 `hybrid` 按需加载本地模型，需要 CUDA 环境。只在 CPU 上跑时显式传 `--method grammar`，或直接指定 `--screen`、`--body` 等字段。模型配置和各组对照见[实验记录](reports/decoding.md)。
+
+## 为什么让程序算位移
+
+最初让 GLM 试了几种看法。直接给它原视频，它常答“向上”，换成固定裁剪就常答“向下”。如果先看正确答案，允许每个问题挑一路，48 段里有 47 段的两问都能答对。把两路预测一起随机打乱，重新分配给这 48 段视频，这个数字的期望仍有 45.375 段。
+
+写两个函数，一个永远答上，一个永远答下，按同样的办法还能拿满分。后来就把两个方向直接算进索引，用 GLM 读中文问题。运行 `python metrics.py` 可以看这个[打乱对照](reports/decoding.md#打乱视频再试一次)怎么算。
+
+## 还会漏掉什么
+
+在一个 35 段视频的小库里，开头这条查询找出了 3 段，标注里还有 5 段符合条件。就算给对了检索条件，跟错人、关节位置偏差或首尾帧缺少关键点也会影响结果。现在只比较首尾的竖直位移，中途抬起又放下的动作看不出来。
+
+[实验记录](reports/decoding.md)里分开列了模型看视频、程序算坐标、模型读中文问题的结果。`python metrics.py` 从[汇总计数](reports/counts.json)复算指标，`python -m unittest -v` 跑离线测试。

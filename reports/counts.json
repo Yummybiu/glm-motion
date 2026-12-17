@@ -1,0 +1,290 @@
+{
+  "motion": {
+    "n": 48,
+    "opposite": 25,
+    "methods": {
+      "native": {
+        "questions_correct": 51,
+        "pairs_correct": 13,
+        "opposite_correct": 1,
+        "answer_counts": {
+          "U": 94,
+          "D": 2
+        }
+      },
+      "fixed": {
+        "questions_correct": 47,
+        "pairs_correct": 11,
+        "opposite_correct": 0,
+        "answer_counts": {
+          "D": 92,
+          "U": 4
+        }
+      },
+      "follow": {
+        "questions_correct": 46,
+        "pairs_correct": 11,
+        "opposite_correct": 0,
+        "answer_counts": {
+          "D": 91,
+          "U": 5
+        }
+      },
+      "pose": {
+        "questions_correct": 45,
+        "pairs_correct": 10,
+        "opposite_correct": 0,
+        "answer_counts": {
+          "D": 94,
+          "U": 2
+        }
+      },
+      "agent112": {
+        "questions_correct": 47,
+        "pairs_correct": 11,
+        "opposite_correct": 0,
+        "answer_counts": {
+          "D": 92,
+          "U": 4
+        }
+      },
+      "rule": {
+        "questions_correct": 85,
+        "pairs_correct": 40,
+        "opposite_correct": 17,
+        "answer_counts": {
+          "U": 49,
+          "D": 41,
+          "-": 6
+        }
+      },
+      "rule_conf": {
+        "questions_correct": 78,
+        "pairs_correct": 38,
+        "opposite_correct": 16,
+        "answer_counts": {
+          "U": 42,
+          "D": 38,
+          "-": 16
+        }
+      }
+    },
+    "pair_counts": [
+      {
+        "target": "DD",
+        "native": "UD",
+        "fixed": "DD",
+        "count": 1
+      },
+      {
+        "target": "DD",
+        "native": "UU",
+        "fixed": "DD",
+        "count": 9
+      },
+      {
+        "target": "DD",
+        "native": "UU",
+        "fixed": "UU",
+        "count": 1
+      },
+      {
+        "target": "DU",
+        "native": "UU",
+        "fixed": "DD",
+        "count": 15
+      },
+      {
+        "target": "UD",
+        "native": "UD",
+        "fixed": "DD",
+        "count": 1
+      },
+      {
+        "target": "UD",
+        "native": "UU",
+        "fixed": "DD",
+        "count": 9
+      },
+      {
+        "target": "UU",
+        "native": "UU",
+        "fixed": "DD",
+        "count": 11
+      },
+      {
+        "target": "UU",
+        "native": "UU",
+        "fixed": "UU",
+        "count": 1
+      }
+    ]
+  },
+  "retrieval": {
+    "n_clips": 35,
+    "batches": {
+      "A": {
+        "valid": 20,
+        "out_of_scope": 6,
+        "needs_model_on_valid": 4,
+        "methods": {
+          "function": {
+            "fields_exact": 7,
+            "sets_exact": 0,
+            "tp": 130,
+            "fp": 59,
+            "fn": 80,
+            "rejected_out_of_scope": 0
+          },
+          "slots": {
+            "fields_exact": 5,
+            "sets_exact": 0,
+            "tp": 129,
+            "fp": 67,
+            "fn": 81,
+            "rejected_out_of_scope": 0
+          },
+          "grammar": {
+            "fields_exact": 15,
+            "sets_exact": 0,
+            "tp": 138,
+            "fp": 32,
+            "fn": 72,
+            "rejected_out_of_scope": 6
+          },
+          "hybrid_function": {
+            "fields_exact": 18,
+            "sets_exact": 0,
+            "tp": 160,
+            "fp": 44,
+            "fn": 50,
+            "rejected_out_of_scope": 6
+          },
+          "hybrid_slots": {
+            "fields_exact": 17,
+            "sets_exact": 0,
+            "tp": 151,
+            "fp": 51,
+            "fn": 59,
+            "rejected_out_of_scope": 6
+          },
+          "given": {
+            "fields_exact": 20,
+            "sets_exact": 0,
+            "tp": 168,
+            "fp": 40,
+            "fn": 42
+          }
+        }
+      },
+      "B": {
+        "valid": 14,
+        "out_of_scope": 6,
+        "needs_model_on_valid": 2,
+        "methods": {
+          "function": {
+            "fields_exact": 6,
+            "sets_exact": 0,
+            "tp": 82,
+            "fp": 40,
+            "fn": 54,
+            "rejected_out_of_scope": 0
+          },
+          "slots": {
+            "fields_exact": 4,
+            "sets_exact": 0,
+            "tp": 69,
+            "fp": 65,
+            "fn": 67,
+            "rejected_out_of_scope": 0
+          },
+          "grammar": {
+            "fields_exact": 11,
+            "sets_exact": 0,
+            "tp": 64,
+            "fp": 28,
+            "fn": 72,
+            "rejected_out_of_scope": 6
+          },
+          "hybrid_function": {
+            "fields_exact": 13,
+            "sets_exact": 0,
+            "tp": 97,
+            "fp": 37,
+            "fn": 39,
+            "rejected_out_of_scope": 6
+          },
+          "hybrid_slots": {
+            "fields_exact": 12,
+            "sets_exact": 0,
+            "tp": 83,
+            "fp": 46,
+            "fn": 53,
+            "rejected_out_of_scope": 6
+          },
+          "given": {
+            "fields_exact": 14,
+            "sets_exact": 0,
+            "tp": 106,
+            "fp": 23,
+            "fn": 30
+          }
+        }
+      },
+      "C": {
+        "valid": 14,
+        "out_of_scope": 6,
+        "needs_model_on_valid": 4,
+        "methods": {
+          "function": {
+            "fields_exact": 5,
+            "sets_exact": 0,
+            "tp": 72,
+            "fp": 42,
+            "fn": 61,
+            "rejected_out_of_scope": 0
+          },
+          "slots": {
+            "fields_exact": 5,
+            "sets_exact": 0,
+            "tp": 75,
+            "fp": 25,
+            "fn": 58,
+            "rejected_out_of_scope": 1
+          },
+          "grammar": {
+            "fields_exact": 10,
+            "sets_exact": 0,
+            "tp": 67,
+            "fp": 15,
+            "fn": 66,
+            "rejected_out_of_scope": 5
+          },
+          "hybrid_function": {
+            "fields_exact": 11,
+            "sets_exact": 0,
+            "tp": 89,
+            "fp": 44,
+            "fn": 44,
+            "rejected_out_of_scope": 5
+          },
+          "hybrid_slots": {
+            "fields_exact": 13,
+            "sets_exact": 0,
+            "tp": 101,
+            "fp": 26,
+            "fn": 32,
+            "rejected_out_of_scope": 5
+          },
+          "given": {
+            "fields_exact": 14,
+            "sets_exact": 0,
+            "tp": 106,
+            "fp": 24,
+            "fn": 27
+          }
+        }
+      }
+    }
+  }
+}

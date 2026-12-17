@@ -1,0 +1,2 @@
+{"id":"trial_left","input":"../data/video.mp4","frames":[0,2,4,6],"click":[0.45,0.5],"side":"left"}
+{"id":"trial_right","input":"../data/video.mp4","frames":[0,2,4,6],"click":[0.45,0.5],"side":"right"}

@@ -1,0 +1,27 @@
+# Only ship the reviewed source files, examples and aggregate counts.
+*
+!/.github/
+!/.github/workflows/
+!/examples/
+!/reports/
+!/.gitignore
+!/.github/workflows/tests.yml
+!/README.md
+!/agent.py
+!/demo.py
+!/flow.py
+!/guard.py
+!/metrics.py
+!/motion.py
+!/planner.py
+!/readout.py
+!/repair.py
+!/requirements.txt
+!/runtime.py
+!/slots.py
+!/test_motion.py
+!/vision.py
+!/reports/counts.json
+!/reports/decoding.md
+!/examples/clips.jsonl
+!/examples/search.txt
