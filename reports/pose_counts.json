@@ -1,0 +1,74 @@
+[
+  {
+    "view": "native", "seed": 1217,
+    "columns": ["count", "target", "base", "geometry", "pair_joint", "rgb_lora", "project", "joint", "rgb_swap", "reversed", "wrong_ref"],
+    "rows": [
+      [4, "DD", "UU", "DD", "--", "DD", "DD", "DD", "DD", "UU", "DD"],
+      [1, "DD", "UU", "DD", "--", "UD", "DD", "DD", "DD", "UU", "DD"],
+      [2, "DD", "UU", "DD", "--", "UU", "DD", "DD", "DD", "UU", "DD"],
+      [1, "DD", "UU", "DU", "--", "DD", "DU", "DU", "DU", "UD", "UD"],
+      [1, "DU", "UU", "--", "--", "DD", "DD", "DD", "DD", "UU", "DD"],
+      [1, "DU", "UU", "DD", "--", "DD", "DD", "DD", "DD", "UU", "DD"],
+      [6, "DU", "UU", "DU", "--", "DD", "DU", "DU", "DU", "UD", "UD"],
+      [1, "UD", "UD", "UD", "--", "DD", "UD", "UD", "UD", "DU", "DU"],
+      [4, "UD", "UU", "UD", "--", "DD", "UD", "UD", "UD", "DU", "DU"],
+      [2, "UD", "UU", "UD", "--", "UD", "UD", "UD", "UD", "DU", "DU"],
+      [1, "UD", "UU", "UU", "--", "DD", "UU", "UU", "UU", "DD", "UU"],
+      [4, "UU", "UU", "UU", "--", "DD", "UU", "UU", "UU", "DD", "UU"],
+      [1, "UU", "UU", "UU", "--", "UD", "UU", "UU", "UU", "DD", "UU"],
+      [3, "UU", "UU", "UU", "--", "UU", "UU", "UU", "UU", "DD", "UU"]
+    ]
+  },
+  {
+    "view": "native", "seed": 1218,
+    "columns": ["count", "target", "base", "geometry", "pair_joint", "rgb_lora", "project", "joint", "rgb_swap", "reversed", "wrong_ref"],
+    "rows": [
+      [4, "DD", "UU", "DD", "--", "DD", "DD", "DD", "DD", "UU", "DD"],
+      [1, "DD", "UU", "DD", "--", "UD", "DD", "DD", "DD", "UU", "DD"],
+      [2, "DD", "UU", "DD", "--", "UU", "DD", "DD", "DD", "UU", "DD"],
+      [1, "DD", "UU", "DU", "--", "DD", "DU", "DU", "DU", "UD", "UD"],
+      [1, "DU", "UU", "--", "--", "DD", "UU", "UU", "UU", "UU", "UU"],
+      [1, "DU", "UU", "DD", "--", "DD", "DD", "DD", "DD", "UU", "DD"],
+      [6, "DU", "UU", "DU", "--", "DD", "DU", "DU", "DU", "UD", "UD"],
+      [1, "UD", "UD", "UD", "--", "DD", "UD", "UD", "UD", "DU", "DU"],
+      [5, "UD", "UU", "UD", "--", "DD", "UD", "UD", "UD", "DU", "DU"],
+      [1, "UD", "UU", "UD", "--", "UD", "UD", "UD", "UD", "DU", "DU"],
+      [1, "UD", "UU", "UU", "--", "DD", "UU", "DU", "DU", "DD", "UD"],
+      [4, "UU", "UU", "UU", "--", "DD", "UU", "UU", "UU", "DD", "UU"],
+      [1, "UU", "UU", "UU", "--", "UD", "UU", "UU", "UU", "DD", "UU"],
+      [3, "UU", "UU", "UU", "--", "UU", "UU", "UU", "UU", "DD", "UU"]
+    ]
+  },
+  {
+    "view": "tool", "seed": 1217,
+    "columns": ["count", "target", "base", "geometry", "pair_joint", "rgb_lora", "project", "joint"],
+    "rows": [
+      [7, "DD", "DD", "DD", "--", "DD", "DD", "DD"],
+      [1, "DD", "DD", "DU", "-D", "DD", "DD", "DD"],
+      [1, "DU", "DD", "--", "--", "DD", "DD", "DD"],
+      [1, "DU", "DD", "DD", "--", "DD", "DD", "DD"],
+      [6, "DU", "DD", "DU", "-D", "DD", "DD", "DD"],
+      [4, "UD", "DD", "UD", "D-", "DD", "DD", "DD"],
+      [3, "UD", "DD", "UD", "D-", "DD", "UD", "DD"],
+      [1, "UD", "DD", "UU", "DD", "DD", "DD", "DD"],
+      [3, "UU", "DD", "UU", "DD", "DD", "DD", "DD"],
+      [4, "UU", "DD", "UU", "UD", "DD", "UD", "DD"],
+      [1, "UU", "DD", "UU", "UU", "DD", "UU", "DD"]
+    ]
+  },
+  {
+    "view": "tool", "seed": 1218,
+    "columns": ["count", "target", "base", "geometry", "pair_joint", "rgb_lora", "project", "joint"],
+    "rows": [
+      [7, "DD", "DD", "DD", "--", "DD", "DD", "DD"],
+      [1, "DD", "DD", "DU", "--", "DD", "DD", "DD"],
+      [1, "DU", "DD", "--", "--", "DD", "DD", "DD"],
+      [1, "DU", "DD", "DD", "--", "DD", "DD", "DD"],
+      [6, "DU", "DD", "DU", "--", "DD", "DD", "DD"],
+      [7, "UD", "DD", "UD", "--", "DD", "DD", "DD"],
+      [1, "UD", "DD", "UU", "D-", "DD", "DD", "DD"],
+      [7, "UU", "DD", "UU", "--", "DD", "DD", "DD"],
+      [1, "UU", "DD", "UU", "--", "DD", "UU", "UD"]
+    ]
+  }
+]
