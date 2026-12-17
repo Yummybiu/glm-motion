@@ -8,6 +8,10 @@
 !/.github/workflows/tests.yml
 !/README.md
 !/agent.py
+!/kit_audit.py
+!/kit_frames.py
+!/test_kit_audit.py
+!/reports/kit.md
 !/demo.py
 !/flow.py
 !/guard.py
