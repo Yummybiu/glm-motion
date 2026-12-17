@@ -1,0 +1,9 @@
+{
+ "recordings": 84,
+ "eligible": 30,
+ "any_fixed": 9,
+ "scope_closed": 7,
+ "any_fixed_but_open": 2,
+ "error_left": 22,
+ "only_unfinished": 1
+}

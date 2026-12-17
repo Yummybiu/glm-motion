@@ -1,0 +1,1900 @@
+{
+ "n": 18,
+ "positives": 8,
+ "people": 13,
+ "changed_outcome": 1,
+ "top_token_counts": {
+  "151361": 468
+ },
+ "environment": {
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "model": "GLM-4.6V-Flash",
+  "transformers": "5.8.0",
+  "torch": "2.6.0+cu124",
+  "attention": "sdpa"
+ },
+ "tool": {
+  "strict": 0,
+  "valid": 18,
+  "reverse_valid": 18,
+  "histogram": {
+   "pair35": 9,
+   "pair34": 1,
+   "pair36": 2,
+   "pair16": 3,
+   "pair15": 3
+  },
+  "gray": [
+   1,
+   5
+  ],
+  "same_ordinal": 8,
+  "same_physical": 4,
+  "cost": {
+   "median_s": 3.548,
+   "visual_per_record": [
+    192
+   ],
+   "peak_mib": 19820.9
+  }
+ },
+ "forced": {
+  "center": {
+   "n": 18,
+   "hits": 8,
+   "tp": 7,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 9,
+   "single": [
+    9,
+    9
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.224,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 6
+  },
+  "hand_sharp": {
+   "n": 18,
+   "hits": 9,
+   "tp": 7,
+   "fp": 8,
+   "missing": 0,
+   "whole_hits": 10,
+   "single": [
+    9,
+    10
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.222,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 6
+  },
+  "object_hand": {
+   "n": 18,
+   "hits": 6,
+   "tp": 6,
+   "fp": 10,
+   "missing": 0,
+   "whole_hits": 7,
+   "single": [
+    8,
+    9
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.222,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 6
+  },
+  "pink_hand": {
+   "n": 18,
+   "hits": 8,
+   "tp": 7,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 9,
+   "single": [
+    9,
+    10
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.224,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 6
+  },
+  "fixed": {
+   "n": 18,
+   "hits": 7,
+   "tp": 7,
+   "fp": 10,
+   "missing": 0,
+   "whole_hits": 8,
+   "single": [
+    8,
+    7
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.223,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 4
+  },
+  "delayed": {
+   "n": 18,
+   "hits": 8,
+   "tp": 7,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 9,
+   "single": [
+    9,
+    8
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.226,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 7
+  },
+  "strict": {
+   "n": 18,
+   "hits": 7,
+   "tp": 7,
+   "fp": 10,
+   "missing": 0,
+   "whole_hits": 8,
+   "single": [
+    8,
+    7
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 4.771,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 4
+  },
+  "active": {
+   "n": 18,
+   "hits": 8,
+   "tp": 7,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 9,
+   "single": [
+    9,
+    8
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 4.769,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 6
+  },
+  "reverse": {
+   "n": 18,
+   "hits": 9,
+   "tp": 8,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 10,
+   "single": [
+    10,
+    10
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 4.709,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 4
+  },
+  "gray_fixed": {
+   "n": 18,
+   "hits": 7,
+   "tp": 6,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 8,
+   "single": [
+    9,
+    9
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 1.222,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20437.8
+   },
+   "covered": 3
+  },
+  "preview": {
+   "n": 18,
+   "hits": 8,
+   "tp": 8,
+   "fp": 10,
+   "missing": 0,
+   "whole_hits": 9,
+   "single": [
+    8,
+    8
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 0.366,
+    "visual_per_record": [
+     384
+    ],
+    "peak_mib": 19706.2
+   }
+  },
+  "fixed_only": {
+   "n": 18,
+   "hits": 9,
+   "tp": 8,
+   "fp": 9,
+   "missing": 0,
+   "whole_hits": 10,
+   "single": [
+    8,
+    7
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 0.978,
+    "visual_per_record": [
+     2304
+    ],
+    "peak_mib": 20241.1
+   }
+  },
+  "six": {
+   "n": 18,
+   "hits": 9,
+   "tp": 7,
+   "fp": 8,
+   "missing": 0,
+   "whole_hits": 10,
+   "single": [
+    8,
+    7
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 36.707,
+    "visual_per_record": [
+     6912
+    ],
+    "peak_mib": 23662.8
+   }
+  },
+  "native": {
+   "n": 18,
+   "hits": 10,
+   "tp": 0,
+   "fp": 0,
+   "missing": 0,
+   "whole_hits": 9,
+   "single": [
+    10,
+    10
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 5.049,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20861.2
+   }
+  },
+  "only": {
+   "n": 18,
+   "hits": 6,
+   "tp": 6,
+   "fp": 10,
+   "missing": 0,
+   "whole_hits": 7,
+   "single": [
+    8,
+    9
+   ],
+   "ties": 0,
+   "cost": {
+    "median_s": 4.526,
+    "visual_per_record": [
+     2496
+    ],
+    "peak_mib": 20241.1
+   }
+  }
+ },
+ "generation": {
+  "center": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 8,
+    "tp": 1,
+    "fp": 3,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 1.762,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "object_hand": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 9,
+    "tp": 1,
+    "fp": 2,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 1.764,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "fixed": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 12,
+    "tp": 2,
+    "fp": 0,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 1.778,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "delayed": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 9,
+    "tp": 1,
+    "fp": 2,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 1.774,
+    "visual_per_record": [
+     2688
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "strict": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 12,
+    "tp": 2,
+    "fp": 0,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 5.464,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "active": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 9,
+    "tp": 1,
+    "fp": 2,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 5.41,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "reverse": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 8,
+    "tp": 0,
+    "fp": 2,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 5.427,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20494.6
+   }
+  },
+  "preview": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 9,
+    "tp": 6,
+    "fp": 7,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 0.944,
+    "visual_per_record": [
+     384
+    ],
+    "peak_mib": 19718.6
+   }
+  },
+  "fixed_only": {
+   "first": {
+    "n": 18,
+    "hits": 8,
+    "tp": 8,
+    "fp": 10,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 0,
+    "tp": 0,
+    "fp": 0,
+    "missing": 18
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 8,
+    "tp": 3,
+    "fp": 5,
+    "missing": 0
+   },
+   "both_A": 18,
+   "both_B": 0,
+   "ties": 1,
+   "cost": {
+    "median_s": 1.516,
+    "visual_per_record": [
+     2304
+    ],
+    "peak_mib": 20289.4
+   }
+  },
+  "native": {
+   "first": {
+    "n": 18,
+    "hits": 9,
+    "tp": 7,
+    "fp": 8,
+    "missing": 0
+   },
+   "second": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "stable": {
+    "n": 18,
+    "hits": 2,
+    "tp": 0,
+    "fp": 0,
+    "missing": 15
+   },
+   "post_box": {
+    "n": 18,
+    "hits": 10,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "both_A": 15,
+   "both_B": 0,
+   "ties": 0,
+   "cost": {
+    "median_s": 5.599,
+    "visual_per_record": [
+     2880
+    ],
+    "peak_mib": 20932.5
+   }
+  }
+ },
+ "direct": {
+  "hand": {
+   "n": 18,
+   "hits": 9,
+   "tp": 4,
+   "fp": 5,
+   "missing": 0
+  },
+  "hand_color_fixed": {
+   "n": 18,
+   "hits": 7,
+   "tp": 4,
+   "fp": 7,
+   "missing": 0
+  },
+  "hand_color_delayed": {
+   "n": 18,
+   "hits": 6,
+   "tp": 2,
+   "fp": 6,
+   "missing": 0
+  },
+  "hand_color_six": {
+   "n": 18,
+   "hits": 6,
+   "tp": 4,
+   "fp": 8,
+   "missing": 0
+  },
+  "hand_object_fixed": {
+   "n": 18,
+   "hits": 5,
+   "tp": 2,
+   "fp": 7,
+   "missing": 0
+  },
+  "hand_object_delayed": {
+   "n": 18,
+   "hits": 10,
+   "tp": 6,
+   "fp": 6,
+   "missing": 0
+  },
+  "hand_object_six": {
+   "n": 18,
+   "hits": 6,
+   "tp": 3,
+   "fp": 7,
+   "missing": 0
+  },
+  "resnet50_fixed": {
+   "n": 18,
+   "hits": 6,
+   "tp": 4,
+   "fp": 8,
+   "missing": 0
+  },
+  "resnet50_delayed": {
+   "n": 18,
+   "hits": 5,
+   "tp": 3,
+   "fp": 8,
+   "missing": 0
+  },
+  "resnet50_six": {
+   "n": 18,
+   "hits": 8,
+   "tp": 6,
+   "fp": 8,
+   "missing": 0
+  },
+  "clip_b32_fixed": {
+   "n": 18,
+   "hits": 9,
+   "tp": 6,
+   "fp": 7,
+   "missing": 0
+  },
+  "clip_b32_delayed": {
+   "n": 18,
+   "hits": 10,
+   "tp": 6,
+   "fp": 6,
+   "missing": 0
+  },
+  "clip_b32_six": {
+   "n": 18,
+   "hits": 7,
+   "tp": 7,
+   "fp": 10,
+   "missing": 0
+  },
+  "always_no": {
+   "n": 18,
+   "hits": 10,
+   "tp": 0,
+   "fp": 0,
+   "missing": 0
+  }
+ },
+ "detector": {
+  "people": 13,
+  "ties": {
+   "hand": 0,
+   "hand_color_fixed": 0,
+   "hand_color_delayed": 0,
+   "hand_color_six": 0,
+   "hand_object_fixed": 0,
+   "hand_object_delayed": 0,
+   "hand_object_six": 0,
+   "resnet50_fixed": 0,
+   "resnet50_delayed": 0,
+   "resnet50_six": 0,
+   "clip_b32_fixed": 0,
+   "clip_b32_delayed": 0,
+   "clip_b32_six": 0
+  },
+  "detection_s_median": 14.496,
+  "frames_with_boxes": 108,
+  "top_coco_class_counts": {
+   "75": 79,
+   "60": 2,
+   "74": 2,
+   "89": 3,
+   "90": 4,
+   "72": 5,
+   "77": 4,
+   "49": 2,
+   "84": 5,
+   "10": 1,
+   "85": 1
+  },
+  "no_hands": 5,
+  "fallback_groups": 0
+ },
+ "forced_pairwise": {
+  "center": {
+   "fixed": 0,
+   "broken": 0
+  },
+  "hand_sharp": {
+   "fixed": 1,
+   "broken": 2
+  },
+  "object_hand": {
+   "fixed": 2,
+   "broken": 0
+  },
+  "pink_hand": {
+   "fixed": 0,
+   "broken": 0
+  },
+  "fixed": {
+   "fixed": 2,
+   "broken": 1
+  },
+  "delayed": {
+   "fixed": 1,
+   "broken": 1
+  },
+  "strict": {
+   "fixed": 2,
+   "broken": 1
+  },
+  "active": {
+   "fixed": 0,
+   "broken": 0
+  },
+  "reverse": {
+   "fixed": 0,
+   "broken": 1
+  },
+  "gray_fixed": {
+   "fixed": 1,
+   "broken": 0
+  },
+  "preview": {
+   "fixed": 1,
+   "broken": 1
+  },
+  "fixed_only": {
+   "fixed": 1,
+   "broken": 2
+  },
+  "six": {
+   "fixed": 1,
+   "broken": 2
+  },
+  "native": {
+   "fixed": 7,
+   "broken": 9
+  },
+  "only": {
+   "fixed": 2,
+   "broken": 0
+  },
+  "hand": {
+   "fixed": 5,
+   "broken": 6
+  },
+  "hand_color_fixed": {
+   "fixed": 4,
+   "broken": 3
+  },
+  "hand_color_delayed": {
+   "fixed": 6,
+   "broken": 4
+  },
+  "hand_color_six": {
+   "fixed": 5,
+   "broken": 3
+  },
+  "hand_object_fixed": {
+   "fixed": 7,
+   "broken": 4
+  },
+  "hand_object_delayed": {
+   "fixed": 3,
+   "broken": 5
+  },
+  "hand_object_six": {
+   "fixed": 6,
+   "broken": 4
+  },
+  "resnet50_fixed": {
+   "fixed": 4,
+   "broken": 2
+  },
+  "resnet50_delayed": {
+   "fixed": 6,
+   "broken": 3
+  },
+  "resnet50_six": {
+   "fixed": 3,
+   "broken": 3
+  },
+  "clip_b32_fixed": {
+   "fixed": 3,
+   "broken": 4
+  },
+  "clip_b32_delayed": {
+   "fixed": 2,
+   "broken": 4
+  },
+  "clip_b32_six": {
+   "fixed": 1,
+   "broken": 0
+  },
+  "always_no": {
+   "fixed": 7,
+   "broken": 9
+  }
+ },
+ "generation_pairwise": {
+  "stable": {
+   "center": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "object_hand": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "delayed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "strict": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "active": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "reverse": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "preview": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed_only": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "native": {
+    "fixed": 0,
+    "broken": 2
+   },
+   "hand": {
+    "fixed": 0,
+    "broken": 9
+   },
+   "hand_color_fixed": {
+    "fixed": 0,
+    "broken": 7
+   },
+   "hand_color_delayed": {
+    "fixed": 0,
+    "broken": 6
+   },
+   "hand_color_six": {
+    "fixed": 0,
+    "broken": 6
+   },
+   "hand_object_fixed": {
+    "fixed": 0,
+    "broken": 5
+   },
+   "hand_object_delayed": {
+    "fixed": 0,
+    "broken": 10
+   },
+   "hand_object_six": {
+    "fixed": 0,
+    "broken": 6
+   },
+   "resnet50_fixed": {
+    "fixed": 0,
+    "broken": 6
+   },
+   "resnet50_delayed": {
+    "fixed": 0,
+    "broken": 5
+   },
+   "resnet50_six": {
+    "fixed": 0,
+    "broken": 8
+   },
+   "clip_b32_fixed": {
+    "fixed": 0,
+    "broken": 9
+   },
+   "clip_b32_delayed": {
+    "fixed": 0,
+    "broken": 10
+   },
+   "clip_b32_six": {
+    "fixed": 0,
+    "broken": 7
+   },
+   "always_no": {
+    "fixed": 0,
+    "broken": 10
+   }
+  },
+  "post_box": {
+   "center": {
+    "fixed": 1,
+    "broken": 0
+   },
+   "object_hand": {
+    "fixed": 1,
+    "broken": 1
+   },
+   "fixed": {
+    "fixed": 0,
+    "broken": 3
+   },
+   "delayed": {
+    "fixed": 2,
+    "broken": 2
+   },
+   "strict": {
+    "fixed": 0,
+    "broken": 3
+   },
+   "active": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "reverse": {
+    "fixed": 1,
+    "broken": 0
+   },
+   "preview": {
+    "fixed": 5,
+    "broken": 5
+   },
+   "fixed_only": {
+    "fixed": 4,
+    "broken": 3
+   },
+   "native": {
+    "fixed": 1,
+    "broken": 2
+   },
+   "hand": {
+    "fixed": 6,
+    "broken": 6
+   },
+   "hand_color_fixed": {
+    "fixed": 7,
+    "broken": 5
+   },
+   "hand_color_delayed": {
+    "fixed": 6,
+    "broken": 3
+   },
+   "hand_color_six": {
+    "fixed": 8,
+    "broken": 5
+   },
+   "hand_object_fixed": {
+    "fixed": 7,
+    "broken": 3
+   },
+   "hand_object_delayed": {
+    "fixed": 6,
+    "broken": 7
+   },
+   "hand_object_six": {
+    "fixed": 8,
+    "broken": 5
+   },
+   "resnet50_fixed": {
+    "fixed": 8,
+    "broken": 5
+   },
+   "resnet50_delayed": {
+    "fixed": 7,
+    "broken": 3
+   },
+   "resnet50_six": {
+    "fixed": 7,
+    "broken": 6
+   },
+   "clip_b32_fixed": {
+    "fixed": 6,
+    "broken": 6
+   },
+   "clip_b32_delayed": {
+    "fixed": 5,
+    "broken": 6
+   },
+   "clip_b32_six": {
+    "fixed": 8,
+    "broken": 6
+   },
+   "always_no": {
+    "fixed": 1,
+    "broken": 2
+   }
+  },
+  "first": {
+   "center": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "object_hand": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "delayed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "strict": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "active": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "reverse": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "preview": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed_only": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "native": {
+    "fixed": 1,
+    "broken": 2
+   },
+   "hand": {
+    "fixed": 4,
+    "broken": 5
+   },
+   "hand_color_fixed": {
+    "fixed": 4,
+    "broken": 3
+   },
+   "hand_color_delayed": {
+    "fixed": 6,
+    "broken": 4
+   },
+   "hand_color_six": {
+    "fixed": 4,
+    "broken": 2
+   },
+   "hand_object_fixed": {
+    "fixed": 6,
+    "broken": 3
+   },
+   "hand_object_delayed": {
+    "fixed": 2,
+    "broken": 4
+   },
+   "hand_object_six": {
+    "fixed": 5,
+    "broken": 3
+   },
+   "resnet50_fixed": {
+    "fixed": 4,
+    "broken": 2
+   },
+   "resnet50_delayed": {
+    "fixed": 5,
+    "broken": 2
+   },
+   "resnet50_six": {
+    "fixed": 2,
+    "broken": 2
+   },
+   "clip_b32_fixed": {
+    "fixed": 2,
+    "broken": 3
+   },
+   "clip_b32_delayed": {
+    "fixed": 2,
+    "broken": 4
+   },
+   "clip_b32_six": {
+    "fixed": 1,
+    "broken": 0
+   },
+   "always_no": {
+    "fixed": 8,
+    "broken": 10
+   }
+  },
+  "second": {
+   "center": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "object_hand": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "delayed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "strict": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "active": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "reverse": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "preview": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed_only": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "native": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "hand": {
+    "fixed": 5,
+    "broken": 4
+   },
+   "hand_color_fixed": {
+    "fixed": 7,
+    "broken": 4
+   },
+   "hand_color_delayed": {
+    "fixed": 6,
+    "broken": 2
+   },
+   "hand_color_six": {
+    "fixed": 8,
+    "broken": 4
+   },
+   "hand_object_fixed": {
+    "fixed": 7,
+    "broken": 2
+   },
+   "hand_object_delayed": {
+    "fixed": 6,
+    "broken": 6
+   },
+   "hand_object_six": {
+    "fixed": 7,
+    "broken": 3
+   },
+   "resnet50_fixed": {
+    "fixed": 8,
+    "broken": 4
+   },
+   "resnet50_delayed": {
+    "fixed": 8,
+    "broken": 3
+   },
+   "resnet50_six": {
+    "fixed": 8,
+    "broken": 6
+   },
+   "clip_b32_fixed": {
+    "fixed": 7,
+    "broken": 6
+   },
+   "clip_b32_delayed": {
+    "fixed": 6,
+    "broken": 6
+   },
+   "clip_b32_six": {
+    "fixed": 10,
+    "broken": 7
+   },
+   "always_no": {
+    "fixed": 0,
+    "broken": 0
+   }
+  }
+ },
+ "combinations": {
+  "correct_histogram": {
+   "1": 2,
+   "9": 5,
+   "3": 1,
+   "0": 6,
+   "8": 1,
+   "7": 1,
+   "5": 1,
+   "2": 1
+  },
+  "attainable": 12,
+  "total_correct": 72,
+  "fixed": {
+   "pair14": 7,
+   "pair15": 7,
+   "pair16": 10,
+   "pair24": 7,
+   "pair25": 8,
+   "pair26": 8,
+   "pair34": 8,
+   "pair35": 8,
+   "pair36": 9
+  },
+  "supported": 8
+ },
+ "specialist_subgroup": {
+  "n": 8,
+  "positives": 4,
+  "frames_found": 6,
+  "groups_with_box": 6,
+  "paired_coverage": 1,
+  "all_window_nonempty": 8,
+  "heuristic": {
+   "change_six": {
+    "n": 8,
+    "hits": 4,
+    "tp": 0,
+    "fp": 0,
+    "missing": 0
+   },
+   "change_all": {
+    "n": 8,
+    "hits": 5,
+    "tp": 1,
+    "fp": 0,
+    "missing": 0
+   }
+  },
+  "forced": {
+   "active": {
+    "n": 8,
+    "hits": 5,
+    "tp": 4,
+    "fp": 3,
+    "missing": 0
+   },
+   "delayed": {
+    "n": 8,
+    "hits": 5,
+    "tp": 4,
+    "fp": 3,
+    "missing": 0
+   },
+   "object_hand": {
+    "n": 8,
+    "hits": 3,
+    "tp": 3,
+    "fp": 4,
+    "missing": 0
+   },
+   "hand_sharp": {
+    "n": 8,
+    "hits": 5,
+    "tp": 3,
+    "fp": 2,
+    "missing": 0
+   },
+   "specialist": {
+    "n": 8,
+    "hits": 5,
+    "tp": 4,
+    "fp": 3,
+    "missing": 0
+   }
+  }
+ },
+ "chinese": {
+  "methods": {
+   "preview": {
+    "stable": {
+     "n": 18,
+     "hits": 10,
+     "tp": 0,
+     "fp": 0,
+     "missing": 0
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 0,
+    "malformed": 0,
+    "cost": {
+     "median_s": 0.906,
+     "visual_per_record": [
+      384
+     ],
+     "peak_mib": 19721.1
+    }
+   },
+   "fixed_only": {
+    "stable": {
+     "n": 18,
+     "hits": 7,
+     "tp": 0,
+     "fp": 0,
+     "missing": 6
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 3,
+      "fp": 3,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 6,
+    "malformed": 0,
+    "cost": {
+     "median_s": 1.531,
+     "visual_per_record": [
+      2304
+     ],
+     "peak_mib": 20295.3
+    }
+   },
+   "fixed": {
+    "stable": {
+     "n": 18,
+     "hits": 10,
+     "tp": 0,
+     "fp": 0,
+     "missing": 1
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 11,
+      "tp": 1,
+      "fp": 0,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 1,
+    "malformed": 0,
+    "cost": {
+     "median_s": 1.758,
+     "visual_per_record": [
+      2688
+     ],
+     "peak_mib": 20503.1
+    }
+   },
+   "delayed": {
+    "stable": {
+     "n": 18,
+     "hits": 10,
+     "tp": 0,
+     "fp": 0,
+     "missing": 1
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 11,
+      "tp": 1,
+      "fp": 0,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 1,
+    "malformed": 0,
+    "cost": {
+     "median_s": 1.759,
+     "visual_per_record": [
+      2688
+     ],
+     "peak_mib": 20503.1
+    }
+   },
+   "center": {
+    "stable": {
+     "n": 18,
+     "hits": 10,
+     "tp": 0,
+     "fp": 0,
+     "missing": 0
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 0,
+    "malformed": 0,
+    "cost": {
+     "median_s": 1.754,
+     "visual_per_record": [
+      2688
+     ],
+     "peak_mib": 20503.1
+    }
+   },
+   "object_hand": {
+    "stable": {
+     "n": 18,
+     "hits": 10,
+     "tp": 0,
+     "fp": 0,
+     "missing": 0
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 0,
+    "malformed": 0,
+    "cost": {
+     "median_s": 1.754,
+     "visual_per_record": [
+      2688
+     ],
+     "peak_mib": 20503.1
+    }
+   },
+   "active": {
+    "stable": {
+     "n": 18,
+     "hits": 10,
+     "tp": 0,
+     "fp": 0,
+     "missing": 0
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 10,
+      "tp": 0,
+      "fp": 0,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 0,
+    "malformed": 0,
+    "cost": {
+     "median_s": 5.309,
+     "visual_per_record": [
+      2880
+     ],
+     "peak_mib": 20503.1
+    }
+   },
+   "native": {
+    "stable": {
+     "n": 18,
+     "hits": 7,
+     "tp": 7,
+     "fp": 8,
+     "missing": 3
+    },
+    "per_order": [
+     {
+      "n": 18,
+      "hits": 8,
+      "tp": 8,
+      "fp": 10,
+      "missing": 0
+     },
+     {
+      "n": 18,
+      "hits": 9,
+      "tp": 7,
+      "fp": 8,
+      "missing": 0
+     }
+    ],
+    "both_uncertain": 0,
+    "different": 3,
+    "malformed": 0,
+    "cost": {
+     "median_s": 5.279,
+     "visual_per_record": [
+      2880
+     ],
+     "peak_mib": 20940.6
+    }
+   }
+  },
+  "paired": {
+   "preview": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "fixed_only": {
+    "fixed": 3,
+    "broken": 0
+   },
+   "fixed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "delayed": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "center": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "object_hand": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "active": {
+    "fixed": 0,
+    "broken": 0
+   },
+   "native": {
+    "fixed": 10,
+    "broken": 7
+   }
+  }
+ },
+ "intervention": {
+  "orders": [
+   {
+    "changed": 18,
+    "gray": {
+     "n": 18,
+     "hits": 0,
+     "tp": 0,
+     "fp": 0,
+     "missing": 18
+    },
+    "real_vs_gray": {
+     "fixed": 8,
+     "broken": 0
+    }
+   },
+   {
+    "changed": 18,
+    "gray": {
+     "n": 18,
+     "hits": 0,
+     "tp": 0,
+     "fp": 0,
+     "missing": 18
+    },
+    "real_vs_gray": {
+     "fixed": 9,
+     "broken": 0
+    }
+   }
+  ],
+  "both_unchanged": 0,
+  "outcomes": {
+   "看不清/看不清": 18
+  }
+ },
+ "natural": {
+  "substitute": {
+   "unchanged_both": 11,
+   "changed": [
+    2,
+    7
+   ],
+   "outcomes": {
+    "是/是": 10,
+    "是/否": 6,
+    "看不清/否": 2
+   },
+   "different_window_label": 12,
+   "unchanged_if_different": 8,
+   "other_people": 18
+  },
+  "delayed": {
+   "unchanged_both": 14,
+   "changed": [
+    2,
+    4
+   ],
+   "outcomes": {
+    "是/是": 15,
+    "否/否": 1,
+    "看不清/否": 1,
+    "是/否": 1
+   },
+   "stable": {
+    "n": 18,
+    "hits": 8,
+    "tp": 7,
+    "fp": 8,
+    "missing": 2
+   },
+   "active_vs_delayed": {
+    "fixed": 1,
+    "broken": 2
+   },
+   "orders": [
+    {
+     "n": 18,
+     "hits": 8,
+     "tp": 7,
+     "fp": 9,
+     "missing": 1
+    },
+    {
+     "n": 18,
+     "hits": 9,
+     "tp": 7,
+     "fp": 8,
+     "missing": 0
+    }
+   ]
+  }
+ }
+}
