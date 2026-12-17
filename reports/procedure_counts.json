@@ -1,0 +1,375 @@
+{
+  "assembly": {
+    "actors_paired": 27,
+    "adjacent_chains_recordings": 10,
+    "chain_actors": 10,
+    "excluded": {
+      "nonpositive": 1,
+      "overlap": 2,
+      "verb": 1
+    },
+    "good_duration": {
+      "higher": 12,
+      "lower": 23,
+      "tie": 0
+    },
+    "good_start": {
+      "higher": 31,
+      "lower": 4,
+      "tie": 0
+    },
+    "labels": {
+      "correct": 2927,
+      "correction": 330,
+      "mistake": 707
+    },
+    "next_detach_correction_AFTER_bad_good": [
+      13,
+      0
+    ],
+    "pairs": 35,
+    "recordings": 328,
+    "toys_paired": 28,
+    "wrong_position_attach": 108
+  },
+  "captain": {
+    "actor_conflicts": 19,
+    "duplicate_step_recordings": 53,
+    "environment_conflicts": 0,
+    "invalid_times": 287,
+    "only_technique": 284,
+    "recordings": 384,
+    "same_actor": {
+      "activities": 24,
+      "actors": 8,
+      "good_duration": {
+        "higher": 74,
+        "lower": 28,
+        "tie": 0
+      },
+      "good_start": {
+        "higher": 67,
+        "lower": 35,
+        "tie": 0
+      },
+      "pairs": 102
+    },
+    "same_actor_both_error_clips": {
+      "activities": 24,
+      "actors": 8,
+      "good_duration": {
+        "higher": 29,
+        "lower": 20,
+        "tie": 0
+      },
+      "good_start": {
+        "higher": 28,
+        "lower": 21,
+        "tie": 0
+      },
+      "pairs": 49
+    },
+    "same_actor_env": {
+      "activities": 2,
+      "actors": 2,
+      "good_duration": {
+        "higher": 1,
+        "lower": 1,
+        "tie": 0
+      },
+      "good_start": {
+        "higher": 1,
+        "lower": 1,
+        "tie": 0
+      },
+      "pairs": 2
+    },
+    "same_actor_env_both_error_clips": {
+      "activities": 1,
+      "actors": 1,
+      "good_duration": {
+        "higher": 0,
+        "lower": 1,
+        "tie": 0
+      },
+      "good_start": {
+        "higher": 0,
+        "lower": 1,
+        "tie": 0
+      },
+      "pairs": 1
+    },
+    "steps": 5700,
+    "steps_with_errors": 1964,
+    "technique_tags": 502
+  },
+  "holo": {
+    "outside_splits": 85,
+    "source": 1758,
+    "test_overlap_excluded": 0,
+    "train": {
+      "bad_member_type": {
+        "Wrong Action, corrected by instructor verbally": 653,
+        "Wrong Action, corrected by student": 293,
+        "Wrong Action, not corrected": 10
+      },
+      "before_first_correction": {
+        "good_duration": {
+          "higher": 144,
+          "lower": 178,
+          "tie": 3
+        },
+        "good_start": {
+          "higher": 143,
+          "lower": 182,
+          "tie": 0
+        },
+        "pairs": 325
+      },
+      "early_balanced_keys": 30,
+      "early_balanced_tasks": 12,
+      "early_order_balanced": {
+        "good_duration": {
+          "higher": 37,
+          "lower": 40,
+          "tie": 1
+        },
+        "good_start": {
+          "higher": 39,
+          "lower": 39,
+          "tie": 0
+        },
+        "pairs": 78
+      },
+      "early_task_types": 19,
+      "good_duration": {
+        "higher": 398,
+        "lower": 547,
+        "tie": 11
+      },
+      "good_start": {
+        "higher": 544,
+        "lower": 412,
+        "tie": 0
+      },
+      "high_level_context": {
+        "different_event": 18,
+        "missing": 2,
+        "same_event": 58
+      },
+      "intersection": 1466,
+      "labels": {
+        "Correct Action": 118482,
+        "Wrong Action, corrected by instructor verbally": 3328,
+        "Wrong Action, corrected by student": 2593,
+        "Wrong Action, not corrected": 81,
+        "otherwise": 275
+      },
+      "no_correction_tag_in_session": 169,
+      "order_balanced": 362,
+      "pairs": 956,
+      "without_intervening_followup": {
+        "different_event": 4,
+        "missing": 1,
+        "same_event": 44
+      }
+    },
+    "val": {
+      "bad_member_type": {
+        "Wrong Action, corrected by instructor verbally": 90,
+        "Wrong Action, corrected by student": 45,
+        "Wrong Action, not corrected": 4
+      },
+      "before_first_correction": {
+        "good_duration": {
+          "higher": 19,
+          "lower": 30,
+          "tie": 1
+        },
+        "good_start": {
+          "higher": 22,
+          "lower": 28,
+          "tie": 0
+        },
+        "pairs": 50
+      },
+      "early_balanced_keys": 2,
+      "early_balanced_tasks": 2,
+      "early_order_balanced": {
+        "good_duration": {
+          "higher": 2,
+          "lower": 2,
+          "tie": 0
+        },
+        "good_start": {
+          "higher": 2,
+          "lower": 2,
+          "tie": 0
+        },
+        "pairs": 4
+      },
+      "early_task_types": 16,
+      "good_duration": {
+        "higher": 60,
+        "lower": 78,
+        "tie": 1
+      },
+      "good_start": {
+        "higher": 76,
+        "lower": 63,
+        "tie": 0
+      },
+      "high_level_context": {
+        "same_event": 4
+      },
+      "intersection": 207,
+      "labels": {
+        "Correct Action": 16966,
+        "Wrong Action, corrected by instructor verbally": 540,
+        "Wrong Action, corrected by student": 359,
+        "Wrong Action, not corrected": 11,
+        "otherwise": 29
+      },
+      "no_correction_tag_in_session": 23,
+      "order_balanced": 26,
+      "pairs": 139,
+      "without_intervening_followup": {
+        "same_event": 4
+      }
+    }
+  },
+  "indust": {
+    "action_names": 74,
+    "action_splits": {
+      "test": {
+        "actions": 3678,
+        "recordings": 32
+      },
+      "train": {
+        "actions": 3667,
+        "recordings": 36
+      },
+      "val": {
+        "actions": 1928,
+        "recordings": 16
+      }
+    },
+    "actions": 9273,
+    "first_repair_relative_to_second_tighten_end": {
+      "earlier": 4,
+      "later": 4,
+      "same": 1
+    },
+    "missing_state_files": 0,
+    "offline_gold_action_probes": {
+      "assy": {
+        "broader": {
+          "fn": 0,
+          "fp": 16,
+          "tn": 25,
+          "tp": 7
+        },
+        "tighten": {
+          "fn": 0,
+          "fp": 6,
+          "tn": 35,
+          "tp": 7
+        }
+      },
+      "main": {
+        "broader": {
+          "fn": 0,
+          "fp": 9,
+          "tn": 25,
+          "tp": 2
+        },
+        "tighten": {
+          "fn": 0,
+          "fp": 3,
+          "tn": 31,
+          "tp": 2
+        }
+      }
+    },
+    "recordings": 84,
+    "states": {
+      "all": {
+        "correct_then_incorrect": 7,
+        "ends_with_incorrect": 22,
+        "has_incorrect": 30,
+        "has_repair_and_ends_with_error": 2,
+        "incorrect_then_correct": 9,
+        "incorrect_unfinished_correct": 9,
+        "read": 84
+      },
+      "test": {
+        "correct_then_incorrect": 2,
+        "ends_with_incorrect": 10,
+        "has_incorrect": 14,
+        "has_repair_and_ends_with_error": 2,
+        "incorrect_then_correct": 5,
+        "incorrect_unfinished_correct": 5,
+        "read": 32
+      },
+      "train": {
+        "correct_then_incorrect": 5,
+        "ends_with_incorrect": 9,
+        "has_incorrect": 12,
+        "incorrect_then_correct": 3,
+        "incorrect_unfinished_correct": 3,
+        "read": 36
+      },
+      "val": {
+        "ends_with_incorrect": 3,
+        "has_incorrect": 4,
+        "incorrect_then_correct": 1,
+        "incorrect_unfinished_correct": 1,
+        "read": 16
+      }
+    },
+    "within_fastener_candidates": {
+      "check_count": {
+        "auc": 0.7222222222222222,
+        "ties": 7,
+        "wins": 55
+      },
+      "gray_difference": {
+        "auc": 0.6419753086419753,
+        "ties": 0,
+        "wins": 52
+      },
+      "hand_coverage": {
+        "auc": 0.5,
+        "ties": 3,
+        "wins": 39
+      },
+      "hand_distance": {
+        "auc": 0.43209876543209874,
+        "ties": 0,
+        "wins": 35
+      },
+      "hand_path": {
+        "auc": 0.6172839506172839,
+        "ties": 0,
+        "wins": 50
+      },
+      "hand_step": {
+        "auc": 0.32098765432098764,
+        "ties": 0,
+        "wins": 26
+      },
+      "interval": {
+        "auc": 0.6419753086419753,
+        "ties": 0,
+        "wins": 52
+      },
+      "loosen_duration": {
+        "auc": 0.6172839506172839,
+        "ties": 0,
+        "wins": 50
+      },
+      "negative": 9,
+      "positive": 9
+    }
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "appearance_change": {
+    "clip_b32": {
+      "auc": 0.5308641975308642,
+      "ties": 0,
+      "wins": 43
+    },
+    "resnet50": {
+      "auc": 0.2839506172839506,
+      "ties": 0,
+      "wins": 23
+    }
+  },
+  "nearest": {
+    "clip_b32": {
+      "fp": 6,
+      "hits": 10,
+      "n": 18,
+      "ties": 0,
+      "tp": 7
+    },
+    "color": {
+      "fp": 3,
+      "hits": 11,
+      "n": 18,
+      "ties": 0,
+      "tp": 5
+    },
+    "hand": {
+      "fp": 6,
+      "hits": 7,
+      "n": 18,
+      "ties": 0,
+      "tp": 4
+    },
+    "hand_color": {
+      "fp": 6,
+      "hits": 9,
+      "n": 18,
+      "ties": 0,
+      "tp": 6
+    },
+    "hand_color_timing": {
+      "fp": 6,
+      "hits": 10,
+      "n": 18,
+      "ties": 0,
+      "tp": 7
+    },
+    "resnet50": {
+      "fp": 7,
+      "hits": 7,
+      "n": 18,
+      "ties": 0,
+      "tp": 5
+    },
+    "timing": {
+      "fp": 4,
+      "hits": 9,
+      "n": 18,
+      "ties": 0,
+      "tp": 4
+    }
+  },
+  "negative": 9,
+  "people": 13,
+  "positive": 9,
+  "second_frame_plus_50": {
+    "clip_b32": {
+      "broken": 2,
+      "fixed": 4,
+      "fp": 5,
+      "hits": 12,
+      "n": 18,
+      "ties": 0,
+      "tp": 8
+    },
+    "resnet50": {
+      "broken": 4,
+      "fixed": 3,
+      "fp": 7,
+      "hits": 6,
+      "n": 18,
+      "ties": 0,
+      "tp": 4
+    }
+  }
+}

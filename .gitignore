@@ -12,6 +12,12 @@
 !/kit_frames.py
 !/test_kit_audit.py
 !/reports/kit.md
+!/procedure_audit.py
+!/procedure_probes.py
+!/test_procedure_audit.py
+!/reports/procedures.md
+!/reports/procedure_counts.json
+!/reports/procedure_probes.json
 !/demo.py
 !/flow.py
 !/guard.py
