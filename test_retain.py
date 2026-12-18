@@ -6,7 +6,7 @@ import numpy as np
 from retain_forecast import (DECISIONS, forecasts, history, measure, pick,
                              proximity, risk)
 from retain_roles import TIPS, affinity, load_hands
-from retain_score import class_counts, paired, stats
+from retain_score import class_counts, paired, stats, timing_class
 from retain_report import failure_groups
 from retain_switch import active_strategies, assign, rank, summary
 from retain_tracks import prefixes
@@ -97,6 +97,15 @@ class CausalInputs(unittest.TestCase):
 
 
 class PartAssignment(unittest.TestCase):
+    def test_timing_headroom(self):
+        ends = {str(d): [12., 0.] for d in DECISIONS}
+        self.assertEqual(timing_class(ends, [0, 0]), "always")
+        self.assertEqual(timing_class(ends, [80, 0]), "never")
+        ends["4"] = [40., 0.]
+        self.assertEqual(timing_class(ends, [0, 0]), "depends")
+        with self.assertRaises(ValueError):
+            timing_class({"0": [0, 0]}, [0, 0])
+
     def test_optional_external_model(self):
         names = ["quality", "fixed8", "hold", "velocity"]
         self.assertEqual(active_strategies(names), names)

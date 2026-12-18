@@ -198,12 +198,19 @@ def alert_eval(root, dest, roles, data, marks):
                 support=dict(active), warning=score), aux, outcomes
 
 
+def timing_class(endpoints, goal):
+    """Would changing only the saved frame change binary correctness?"""
+    require(set(endpoints) == set(map(str, DECISIONS)))
+    n = sum(dist(xy, goal) <= RADIUS for xy in endpoints.values())
+    return "always" if n == len(DECISIONS) else "never" if n == 0 else "depends"
+
+
 def cache_eval(dest, roles, data, marks, seeds, targets, aux, records):
     aggregate, cases = {}, {}
     for source in ("point", "auto"):
         aggregate[source], cases[source] = {}, {}
         for lane in ("short", "switch"):
-            errors, decisions, classes = {}, {}, {}
+            errors, decisions, classes, timing = {}, {}, {}, {}
             for key, r in data.items():
                 k, a = key.split("_")
                 j = STEPS.index(a)
@@ -231,6 +238,7 @@ def cache_eval(dest, roles, data, marks, seeds, targets, aux, records):
                 require(all(u["xy"] == pred["xy"][d] for d, u in usable.items()))
                 endpoints = pred["ends"][lane]
                 require(set(endpoints) == set(usable))
+                timing[key] = timing_class(endpoints, goal)
                 # Two non-deployable diagnostics, computed only after selecting all policies.
                 selected["future_tips"] = max(DECISIONS, key=lambda d:
                     (usable[str(d)]["quality"]+.5*aux[key][source][str(d)], d))
@@ -244,6 +252,10 @@ def cache_eval(dest, roles, data, marks, seeds, targets, aux, records):
                                           "new" if dist(endpoints[str(d)], new) <= RADIUS else "elsewhere")
                                     for m, d in selected.items()}
             out = stats(errors, "quality")
+            out["timing"] = dict(Counter(timing.values()))
+            require(out["methods"]["oracle"]["p12"] == len(errors)-out["timing"].get("never", 0))
+            out["quality_hits_when_dependent"] = sum(
+                timing[k] == "depends" and v["quality"] <= RADIUS for k, v in errors.items())
             out["without_dev"] = stats({k: v for k, v in errors.items() if k.split("_")[0] not in DEV}, "quality")
             for m, details in out["methods"].items():
                 if m == "dense":
@@ -256,7 +268,7 @@ def cache_eval(dest, roles, data, marks, seeds, targets, aux, records):
                 if classes:
                     details["classes"] = dict(Counter(v[m] for v in classes.values()))
             aggregate[source][lane] = out
-            cases[source][lane] = dict(errors=errors, decisions=decisions, classes=classes)
+            cases[source][lane] = dict(errors=errors, decisions=decisions, classes=classes, timing=timing)
     return aggregate, cases
 
 

@@ -622,7 +622,13 @@
     },
     "n": 24,
     "n_without_dev": 20,
-    "ref": "quality"
+    "quality_hits_when_dependent": 8,
+    "ref": "quality",
+    "timing": {
+     "always": 8,
+     "depends": 8,
+     "never": 8
+    }
    },
    "switch": {
     "methods": {
@@ -880,7 +886,13 @@
     },
     "n": 11,
     "n_without_dev": 9,
-    "ref": "quality"
+    "quality_hits_when_dependent": 3,
+    "ref": "quality",
+    "timing": {
+     "always": 5,
+     "depends": 4,
+     "never": 2
+    }
    }
   },
   "point": {
@@ -1112,7 +1124,13 @@
     },
     "n": 24,
     "n_without_dev": 20,
-    "ref": "quality"
+    "quality_hits_when_dependent": 8,
+    "ref": "quality",
+    "timing": {
+     "always": 13,
+     "depends": 8,
+     "never": 3
+    }
    },
    "switch": {
     "methods": {
@@ -1376,7 +1394,13 @@
     },
     "n": 11,
     "n_without_dev": 9,
-    "ref": "quality"
+    "quality_hits_when_dependent": 1,
+    "ref": "quality",
+    "timing": {
+     "always": 3,
+     "depends": 6,
+     "never": 2
+    }
    }
   }
  },

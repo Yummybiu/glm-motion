@@ -54,6 +54,8 @@ def report(dest):
                     "p8", "p12", "p20", "changed_vs_quality", "classes", "vs_ref", "vs_hold")}
                 table[method]["without_dev"] = group["without_dev"]["methods"][method]["p12"]
             cache[source_name][lane] = dict(n=group["n"], ref="quality", methods=table,
+                                            timing=group["timing"],
+                                            quality_hits_when_dependent=group["quality_hits_when_dependent"],
                                             n_without_dev=group["without_dev"]["n"])
     selections = {}
     for name in ("start", "dense"):
