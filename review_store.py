@@ -47,9 +47,13 @@ def compact(obj):
 
 
 class ReviewStore:
-    def __init__(self, path=":memory:"):
-        self.db = sqlite3.connect(path, timeout=10)
-        self.db.executescript(SCHEMA)
+    def __init__(self, path=":memory:", *, readonly=False):
+        if readonly:
+            self.db = sqlite3.connect(Path(path).resolve().as_uri()+"?mode=ro", uri=True, timeout=10)
+            self.db.execute("PRAGMA foreign_keys=ON")
+        else:
+            self.db = sqlite3.connect(path, timeout=10)
+            self.db.executescript(SCHEMA)
 
     def close(self):
         self.db.close()
