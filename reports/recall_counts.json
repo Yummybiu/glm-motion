@@ -1,0 +1,694 @@
+{
+  "all": {
+    "full": {
+      "always": {
+        "checks": {
+          "active_by_status": {"no_anchor": 8, "no_history": 1, "one": 3, "two": 45},
+          "lag_histogram": {"novelty": {"-12": 6, "-16": 10, "-20": 9, "-24": 18, "-4": 5, "-8": 9}, "pose": {"-12": 15, "-16": 7, "-20": 2, "-24": 10, "-4": 16, "-8": 7}, "semantic": {"-12": 8, "-16": 11, "-20": 9, "-24": 9, "-4": 9, "-8": 11}, "sharp": {"-12": 7, "-16": 10, "-20": 5, "-24": 14, "-4": 13, "-8": 8}},
+          "matched_lag_expected_hits": 24.649,
+          "missed_errors": 0,
+          "stable_errors_with_a_fix": 0,
+          "two_hands": {"hits": {"-12": 21, "-16": 19, "-20": 19, "-24": 22, "-4": 17, "-8": 18, "novelty": 18, "original": 18, "pose": 19, "semantic": 19, "sharp": 19}, "replays": 30, "wheels": 30},
+          "uniform_expected_hits": 24.833,
+          "wheel_replays": 38
+        },
+        "clip_control": {
+          "-12": {"glm_vs_clip_pair": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2}, "glm_vs_clip_single": {"gained": 10, "lost": 10, "people_down": 3, "people_unchanged": 3, "people_up": 4}, "pair": 15, "single": 26},
+          "-16": {"glm_vs_clip_pair": {"gained": 3, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 10, "lost": 11, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "pair": 15, "single": 27},
+          "-20": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 3, "people_unchanged": 5, "people_up": 2}, "glm_vs_clip_single": {"gained": 8, "lost": 9, "people_down": 3, "people_unchanged": 3, "people_up": 4}, "pair": 15, "single": 26},
+          "-24": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 3, "people_unchanged": 5, "people_up": 2}, "glm_vs_clip_single": {"gained": 10, "lost": 10, "people_down": 4, "people_unchanged": 3, "people_up": 3}, "pair": 15, "single": 27},
+          "-4": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 4, "people_unchanged": 3, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 14, "people_down": 5, "people_unchanged": 2, "people_up": 3}, "pair": 15, "single": 26},
+          "-8": {"glm_vs_clip_pair": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 9, "lost": 14, "people_down": 5, "people_unchanged": 3, "people_up": 2}, "pair": 14, "single": 28},
+          "novelty": {"glm_vs_clip_pair": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 8, "lost": 12, "people_down": 3, "people_unchanged": 4, "people_up": 3}, "pair": 15, "single": 28},
+          "original": {"glm_vs_clip_pair": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1}, "glm_vs_clip_single": {"gained": 6, "lost": 12, "people_down": 5, "people_unchanged": 5, "people_up": 0}, "pair": 15, "single": 29},
+          "pose": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 4, "people_unchanged": 3, "people_up": 3}, "glm_vs_clip_single": {"gained": 9, "lost": 12, "people_down": 5, "people_unchanged": 2, "people_up": 3}, "pair": 14, "single": 27},
+          "semantic": {"glm_vs_clip_pair": {"gained": 2, "lost": 3, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 9, "lost": 11, "people_down": 4, "people_unchanged": 2, "people_up": 4}, "pair": 16, "single": 26},
+          "sharp": {"glm_vs_clip_pair": {"gained": 5, "lost": 4, "people_down": 3, "people_unchanged": 4, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 11, "people_down": 3, "people_unchanged": 5, "people_up": 2}, "pair": 14, "single": 26}
+        },
+        "counts": {
+          "-12": {"accepted": 9, "action": 43, "action_rank": 34, "both": 7, "clear": 17, "dual": 17, "missing": 5, "pair": 17, "scoped": 10, "scoped_missing": 2, "scoped_wrong": 0, "single": 26, "ticket": 8, "uses": 57, "wrong": 1},
+          "-16": {"accepted": 11, "action": 44, "action_rank": 34, "both": 7, "clear": 19, "dual": 19, "missing": 4, "pair": 16, "scoped": 13, "scoped_missing": 2, "scoped_wrong": 1, "single": 26, "ticket": 10, "uses": 57, "wrong": 1},
+          "-20": {"accepted": 11, "action": 43, "action_rank": 34, "both": 7, "clear": 19, "dual": 19, "missing": 5, "pair": 15, "scoped": 11, "scoped_missing": 3, "scoped_wrong": 0, "single": 25, "ticket": 10, "uses": 57, "wrong": 1},
+          "-24": {"accepted": 15, "action": 46, "action_rank": 35, "both": 8, "clear": 23, "dual": 23, "missing": 1, "pair": 16, "scoped": 16, "scoped_missing": 0, "scoped_wrong": 0, "single": 27, "ticket": 15, "uses": 57, "wrong": 0},
+          "-4": {"accepted": 9, "action": 44, "action_rank": 34, "both": 5, "clear": 18, "dual": 18, "missing": 4, "pair": 15, "scoped": 9, "scoped_missing": 4, "scoped_wrong": 0, "single": 22, "ticket": 9, "uses": 57, "wrong": 0},
+          "-8": {"accepted": 6, "action": 44, "action_rank": 34, "both": 5, "clear": 18, "dual": 18, "missing": 6, "pair": 16, "scoped": 10, "scoped_missing": 3, "scoped_wrong": 0, "single": 23, "ticket": 6, "uses": 57, "wrong": 0},
+          "novelty": {"accepted": 9, "action": 44, "action_rank": 34, "both": 6, "clear": 19, "dual": 19, "missing": 5, "pair": 17, "scoped": 12, "scoped_missing": 2, "scoped_wrong": 0, "single": 24, "ticket": 9, "uses": 57, "wrong": 0},
+          "original": {"accepted": 8, "action": 41, "action_rank": 34, "both": 6, "clear": 14, "dual": 15, "missing": 4, "pair": 14, "scoped": 7, "scoped_missing": 3, "scoped_wrong": 1, "single": 23, "ticket": 7, "uses": 0, "wrong": 1},
+          "pose": {"accepted": 8, "action": 44, "action_rank": 34, "both": 6, "clear": 15, "dual": 15, "missing": 7, "pair": 14, "scoped": 9, "scoped_missing": 3, "scoped_wrong": 1, "single": 24, "ticket": 6, "uses": 57, "wrong": 2},
+          "semantic": {"accepted": 10, "action": 44, "action_rank": 34, "both": 6, "clear": 20, "dual": 20, "missing": 5, "pair": 15, "scoped": 11, "scoped_missing": 3, "scoped_wrong": 1, "single": 24, "ticket": 9, "uses": 57, "wrong": 1},
+          "sharp": {"accepted": 11, "action": 45, "action_rank": 34, "both": 6, "clear": 20, "dual": 20, "missing": 4, "pair": 15, "scoped": 13, "scoped_missing": 2, "scoped_wrong": 0, "single": 25, "ticket": 11, "uses": 57, "wrong": 0}
+        },
+        "n": 57,
+        "pair_checks": {
+          "candidate_lags_differ": 14,
+          "correct_every_lag_combination": 7,
+          "exchanged": 16,
+          "median_gap": 0.25,
+          "min_gap": -0.75,
+          "order_hits": [10, 12],
+          "pair": 14,
+          "pose_vs_exchange": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+          "score_signs": {"both_negative": 6, "both_positive": 6, "opposite_or_tie": 7},
+          "shift_one_interval": {"earlier": 15, "later": 15},
+          "uniform_expected_pairs": 15.472
+        },
+        "people": 10,
+        "pose_vs": {
+          "-12": {
+            "action": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "action_rank": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "clear": {"gained": 3, "lost": 5, "people_down": 4, "people_unchanged": 3, "people_up": 3},
+            "dual": {"gained": 3, "lost": 5, "people_down": 4, "people_unchanged": 3, "people_up": 3},
+            "missing": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 0, "lost": 3, "people_down": 3, "people_unchanged": 7, "people_up": 0},
+            "single": {"gained": 1, "lost": 3, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+            "ticket": {"gained": 2, "lost": 4, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "wrong": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1}
+          },
+          "novelty": {
+            "action": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 3, "lost": 7, "people_down": 5, "people_unchanged": 3, "people_up": 2},
+            "dual": {"gained": 3, "lost": 7, "people_down": 5, "people_unchanged": 3, "people_up": 2},
+            "missing": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 1, "lost": 4, "people_down": 4, "people_unchanged": 5, "people_up": 1},
+            "single": {"gained": 4, "lost": 4, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "ticket": {"gained": 2, "lost": 5, "people_down": 4, "people_unchanged": 4, "people_up": 2},
+            "wrong": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2}
+          },
+          "original": {
+            "action": {"gained": 5, "lost": 2, "people_down": 2, "people_unchanged": 4, "people_up": 4},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 6, "lost": 5, "people_down": 5, "people_unchanged": 1, "people_up": 4},
+            "dual": {"gained": 6, "lost": 6, "people_down": 5, "people_unchanged": 1, "people_up": 4},
+            "missing": {"gained": 4, "lost": 1, "people_down": 1, "people_unchanged": 5, "people_up": 4},
+            "pair": {"gained": 3, "lost": 3, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "single": {"gained": 3, "lost": 2, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "ticket": {"gained": 5, "lost": 6, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "wrong": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2}
+          },
+          "semantic": {
+            "action": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 1, "lost": 6, "people_down": 5, "people_unchanged": 4, "people_up": 1},
+            "dual": {"gained": 1, "lost": 6, "people_down": 5, "people_unchanged": 4, "people_up": 1},
+            "missing": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 2, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "single": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "ticket": {"gained": 1, "lost": 4, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "wrong": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1}
+          },
+          "sharp": {
+            "action": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "action_rank": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "clear": {"gained": 2, "lost": 7, "people_down": 5, "people_unchanged": 3, "people_up": 2},
+            "dual": {"gained": 2, "lost": 7, "people_down": 5, "people_unchanged": 3, "people_up": 2},
+            "missing": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 2, "lost": 3, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "single": {"gained": 2, "lost": 3, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "ticket": {"gained": 1, "lost": 6, "people_down": 4, "people_unchanged": 5, "people_up": 1},
+            "wrong": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2}
+          }
+        },
+        "upper_bound": {"action": {"any_delay": 49, "original_or_delay": 49, "originally_wrong_recoverable": 8}, "dual": {"any_delay": 27, "original_or_delay": 28, "originally_wrong_recoverable": 13}, "single": {"any_delay": 32, "original_or_delay": 33, "originally_wrong_recoverable": 10}}
+      },
+      "triggered": {
+        "checks": {
+          "active_by_status": {"no_anchor": 4, "one": 1, "two": 21},
+          "lag_histogram": {"novelty": {"-12": 3, "-16": 7, "-20": 5, "-24": 5, "-4": 2, "-8": 4}, "pose": {"-12": 8, "-16": 2, "-20": 2, "-24": 3, "-4": 7, "-8": 4}, "semantic": {"-12": 4, "-16": 4, "-20": 6, "-24": 2, "-4": 5, "-8": 5}, "sharp": {"-12": 3, "-16": 6, "-20": 2, "-24": 7, "-4": 5, "-8": 3}},
+          "matched_lag_expected_hits": 25.231,
+          "missed_errors": 6,
+          "stable_errors_with_a_fix": 3,
+          "two_hands": {"hits": {"-12": 22, "-16": 19, "-20": 17, "-24": 21, "-4": 19, "-8": 19, "novelty": 18, "original": 18, "pose": 20, "semantic": 19, "sharp": 18}, "replays": 13, "wheels": 30},
+          "uniform_expected_hits": 25,
+          "wheel_replays": 17
+        },
+        "clip_control": {
+          "-12": {"glm_vs_clip_pair": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 10, "lost": 10, "people_down": 4, "people_unchanged": 2, "people_up": 4}, "pair": 16, "single": 27},
+          "-16": {"glm_vs_clip_pair": {"gained": 3, "lost": 3, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 10, "lost": 12, "people_down": 4, "people_unchanged": 3, "people_up": 3}, "pair": 15, "single": 28},
+          "-20": {"glm_vs_clip_pair": {"gained": 3, "lost": 3, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 8, "lost": 12, "people_down": 4, "people_unchanged": 4, "people_up": 2}, "pair": 15, "single": 27},
+          "-24": {"glm_vs_clip_pair": {"gained": 3, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 12, "people_down": 5, "people_unchanged": 2, "people_up": 3}, "pair": 15, "single": 28},
+          "-4": {"glm_vs_clip_pair": {"gained": 3, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 10, "lost": 13, "people_down": 5, "people_unchanged": 2, "people_up": 3}, "pair": 16, "single": 27},
+          "-8": {"glm_vs_clip_pair": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 14, "people_down": 5, "people_unchanged": 2, "people_up": 3}, "pair": 14, "single": 28},
+          "novelty": {"glm_vs_clip_pair": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 8, "lost": 13, "people_down": 4, "people_unchanged": 4, "people_up": 2}, "pair": 14, "single": 29},
+          "original": {"glm_vs_clip_pair": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1}, "glm_vs_clip_single": {"gained": 6, "lost": 12, "people_down": 5, "people_unchanged": 5, "people_up": 0}, "pair": 15, "single": 29},
+          "pose": {"glm_vs_clip_pair": {"gained": 3, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 9, "lost": 12, "people_down": 5, "people_unchanged": 2, "people_up": 3}, "pair": 15, "single": 28},
+          "semantic": {"glm_vs_clip_pair": {"gained": 3, "lost": 3, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 9, "lost": 12, "people_down": 5, "people_unchanged": 1, "people_up": 4}, "pair": 15, "single": 27},
+          "sharp": {"glm_vs_clip_pair": {"gained": 3, "lost": 3, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 13, "people_down": 4, "people_unchanged": 3, "people_up": 3}, "pair": 15, "single": 27}
+        },
+        "counts": {
+          "-12": {"accepted": 11, "action": 41, "action_rank": 34, "both": 8, "clear": 20, "dual": 21, "missing": 6, "pair": 16, "scoped": 11, "scoped_missing": 4, "scoped_wrong": 1, "single": 27, "ticket": 10, "uses": 26, "wrong": 1},
+          "-16": {"accepted": 12, "action": 42, "action_rank": 34, "both": 7, "clear": 21, "dual": 22, "missing": 4, "pair": 15, "scoped": 12, "scoped_missing": 3, "scoped_wrong": 1, "single": 26, "ticket": 11, "uses": 26, "wrong": 1},
+          "-20": {"accepted": 9, "action": 43, "action_rank": 34, "both": 7, "clear": 18, "dual": 19, "missing": 5, "pair": 15, "scoped": 9, "scoped_missing": 3, "scoped_wrong": 1, "single": 23, "ticket": 8, "uses": 26, "wrong": 1},
+          "-24": {"accepted": 13, "action": 44, "action_rank": 34, "both": 8, "clear": 22, "dual": 23, "missing": 3, "pair": 16, "scoped": 12, "scoped_missing": 2, "scoped_wrong": 1, "single": 26, "ticket": 12, "uses": 26, "wrong": 1},
+          "-4": {"accepted": 12, "action": 43, "action_rank": 34, "both": 6, "clear": 20, "dual": 21, "missing": 5, "pair": 17, "scoped": 11, "scoped_missing": 4, "scoped_wrong": 1, "single": 24, "ticket": 11, "uses": 26, "wrong": 1},
+          "-8": {"accepted": 10, "action": 42, "action_rank": 34, "both": 6, "clear": 20, "dual": 21, "missing": 6, "pair": 16, "scoped": 11, "scoped_missing": 4, "scoped_wrong": 1, "single": 24, "ticket": 9, "uses": 26, "wrong": 1},
+          "novelty": {"accepted": 9, "action": 42, "action_rank": 34, "both": 7, "clear": 19, "dual": 20, "missing": 7, "pair": 16, "scoped": 10, "scoped_missing": 4, "scoped_wrong": 1, "single": 24, "ticket": 8, "uses": 26, "wrong": 1},
+          "original": {"accepted": 8, "action": 41, "action_rank": 34, "both": 6, "clear": 14, "dual": 15, "missing": 4, "pair": 14, "scoped": 7, "scoped_missing": 3, "scoped_wrong": 1, "single": 23, "ticket": 7, "uses": 0, "wrong": 1},
+          "pose": {"accepted": 9, "action": 43, "action_rank": 34, "both": 7, "clear": 19, "dual": 20, "missing": 7, "pair": 16, "scoped": 10, "scoped_missing": 4, "scoped_wrong": 1, "single": 25, "ticket": 8, "uses": 26, "wrong": 1},
+          "semantic": {"accepted": 10, "action": 43, "action_rank": 34, "both": 7, "clear": 20, "dual": 21, "missing": 5, "pair": 15, "scoped": 10, "scoped_missing": 3, "scoped_wrong": 1, "single": 24, "ticket": 9, "uses": 26, "wrong": 1},
+          "sharp": {"accepted": 11, "action": 43, "action_rank": 34, "both": 6, "clear": 21, "dual": 22, "missing": 5, "pair": 15, "scoped": 11, "scoped_missing": 3, "scoped_wrong": 1, "single": 24, "ticket": 10, "uses": 26, "wrong": 1}
+        },
+        "n": 57,
+        "pair_checks": {
+          "candidate_lags_differ": 14,
+          "correct_every_lag_combination": 14,
+          "exchanged": 15,
+          "median_gap": 0.8125,
+          "min_gap": -1.1875,
+          "order_hits": [14, 14],
+          "pair": 16,
+          "pose_vs_exchange": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+          "score_signs": {"both_negative": 4, "both_positive": 7, "opposite_or_tie": 8},
+          "shift_one_interval": {"earlier": 16, "later": 17},
+          "uniform_expected_pairs": 15.806
+        },
+        "people": 10,
+        "pose_vs": {
+          "-12": {
+            "action": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 2, "lost": 3, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "dual": {"gained": 2, "lost": 3, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+            "missing": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "pair": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "single": {"gained": 0, "lost": 2, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+            "ticket": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          },
+          "novelty": {
+            "action": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "dual": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "missing": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "pair": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "single": {"gained": 3, "lost": 2, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "ticket": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          },
+          "original": {
+            "action": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 6, "people_up": 3},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 5, "lost": 0, "people_down": 0, "people_unchanged": 6, "people_up": 4},
+            "dual": {"gained": 5, "lost": 0, "people_down": 0, "people_unchanged": 6, "people_up": 4},
+            "missing": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "pair": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "single": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "ticket": {"gained": 4, "lost": 3, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          },
+          "semantic": {
+            "action": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "dual": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "missing": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "single": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "ticket": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          },
+          "sharp": {
+            "action": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "dual": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "missing": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "single": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "ticket": {"gained": 1, "lost": 3, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          }
+        },
+        "upper_bound": {"action": {"any_delay": 45, "original_or_delay": 45, "originally_wrong_recoverable": 4}, "dual": {"any_delay": 26, "original_or_delay": 26, "originally_wrong_recoverable": 11}, "single": {"any_delay": 30, "original_or_delay": 30, "originally_wrong_recoverable": 7}}
+      }
+    },
+    "hand": {
+      "always": {
+        "checks": {
+          "active_by_status": {"no_anchor": 8, "no_history": 1, "one": 3, "two": 45},
+          "lag_histogram": {"novelty": {"-12": 6, "-16": 10, "-20": 9, "-24": 18, "-4": 5, "-8": 9}, "pose": {"-12": 15, "-16": 7, "-20": 2, "-24": 10, "-4": 16, "-8": 7}, "semantic": {"-12": 8, "-16": 11, "-20": 9, "-24": 9, "-4": 9, "-8": 11}, "sharp": {"-12": 7, "-16": 10, "-20": 5, "-24": 14, "-4": 13, "-8": 8}},
+          "matched_lag_expected_hits": 27.404,
+          "missed_errors": 0,
+          "stable_errors_with_a_fix": 0,
+          "two_hands": {"hits": {"-12": 21, "-16": 18, "-20": 19, "-24": 24, "-4": 20, "-8": 20, "novelty": 20, "original": 19, "pose": 21, "semantic": 21, "sharp": 20}, "replays": 30, "wheels": 30},
+          "uniform_expected_hits": 27.167,
+          "wheel_replays": 38
+        },
+        "clip_control": {
+          "-12": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "glm_vs_clip_single": {"gained": 9, "lost": 8, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "pair": 15, "single": 27},
+          "-16": {"glm_vs_clip_pair": {"gained": 4, "lost": 5, "people_down": 3, "people_unchanged": 4, "people_up": 3}, "glm_vs_clip_single": {"gained": 11, "lost": 9, "people_down": 3, "people_unchanged": 3, "people_up": 4}, "pair": 14, "single": 23},
+          "-20": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 9, "people_down": 2, "people_unchanged": 3, "people_up": 5}, "pair": 14, "single": 25},
+          "-24": {"glm_vs_clip_pair": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 6, "people_up": 3}, "glm_vs_clip_single": {"gained": 11, "lost": 6, "people_down": 1, "people_unchanged": 5, "people_up": 4}, "pair": 16, "single": 26},
+          "-4": {"glm_vs_clip_pair": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 11, "lost": 8, "people_down": 1, "people_unchanged": 6, "people_up": 3}, "pair": 16, "single": 23},
+          "-8": {"glm_vs_clip_pair": {"gained": 5, "lost": 1, "people_down": 1, "people_unchanged": 4, "people_up": 5}, "glm_vs_clip_single": {"gained": 13, "lost": 9, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "pair": 14, "single": 23},
+          "novelty": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 3, "people_unchanged": 3, "people_up": 4}, "glm_vs_clip_single": {"gained": 12, "lost": 10, "people_down": 3, "people_unchanged": 3, "people_up": 4}, "pair": 15, "single": 25},
+          "original": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 9, "lost": 10, "people_down": 3, "people_unchanged": 5, "people_up": 2}, "pair": 13, "single": 26},
+          "pose": {"glm_vs_clip_pair": {"gained": 4, "lost": 0, "people_down": 0, "people_unchanged": 6, "people_up": 4}, "glm_vs_clip_single": {"gained": 11, "lost": 8, "people_down": 1, "people_unchanged": 6, "people_up": 3}, "pair": 15, "single": 25},
+          "semantic": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 3, "people_unchanged": 3, "people_up": 4}, "glm_vs_clip_single": {"gained": 12, "lost": 6, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "pair": 14, "single": 22},
+          "sharp": {"glm_vs_clip_pair": {"gained": 5, "lost": 5, "people_down": 3, "people_unchanged": 4, "people_up": 3}, "glm_vs_clip_single": {"gained": 14, "lost": 10, "people_down": 2, "people_unchanged": 3, "people_up": 5}, "pair": 14, "single": 23}
+        },
+        "counts": {
+          "-12": {"accepted": 15, "action": 42, "action_rank": 32, "both": 9, "clear": 19, "dual": 19, "missing": 4, "pair": 16, "scoped": 13, "scoped_missing": 3, "scoped_wrong": 2, "single": 28, "ticket": 12, "uses": 57, "wrong": 3},
+          "-16": {"accepted": 12, "action": 43, "action_rank": 33, "both": 8, "clear": 14, "dual": 16, "missing": 5, "pair": 13, "scoped": 8, "scoped_missing": 3, "scoped_wrong": 1, "single": 25, "ticket": 9, "uses": 57, "wrong": 3},
+          "-20": {"accepted": 13, "action": 42, "action_rank": 32, "both": 10, "clear": 12, "dual": 15, "missing": 3, "pair": 15, "scoped": 9, "scoped_missing": 3, "scoped_wrong": 2, "single": 26, "ticket": 11, "uses": 57, "wrong": 2},
+          "-24": {"accepted": 14, "action": 41, "action_rank": 31, "both": 12, "clear": 14, "dual": 17, "missing": 2, "pair": 18, "scoped": 11, "scoped_missing": 2, "scoped_wrong": 1, "single": 31, "ticket": 13, "uses": 57, "wrong": 1},
+          "-4": {"accepted": 13, "action": 39, "action_rank": 32, "both": 8, "clear": 14, "dual": 16, "missing": 5, "pair": 16, "scoped": 8, "scoped_missing": 4, "scoped_wrong": 3, "single": 26, "ticket": 9, "uses": 57, "wrong": 4},
+          "-8": {"accepted": 15, "action": 39, "action_rank": 32, "both": 9, "clear": 18, "dual": 19, "missing": 6, "pair": 18, "scoped": 11, "scoped_missing": 6, "scoped_wrong": 4, "single": 27, "ticket": 11, "uses": 57, "wrong": 4},
+          "novelty": {"accepted": 14, "action": 40, "action_rank": 33, "both": 8, "clear": 14, "dual": 18, "missing": 4, "pair": 16, "scoped": 10, "scoped_missing": 4, "scoped_wrong": 3, "single": 27, "ticket": 12, "uses": 57, "wrong": 2},
+          "original": {"accepted": 12, "action": 40, "action_rank": 34, "both": 7, "clear": 18, "dual": 20, "missing": 3, "pair": 13, "scoped": 11, "scoped_missing": 3, "scoped_wrong": 1, "single": 25, "ticket": 11, "uses": 0, "wrong": 1},
+          "pose": {"accepted": 11, "action": 42, "action_rank": 31, "both": 9, "clear": 15, "dual": 16, "missing": 4, "pair": 19, "scoped": 8, "scoped_missing": 3, "scoped_wrong": 2, "single": 28, "ticket": 8, "uses": 57, "wrong": 3},
+          "semantic": {"accepted": 12, "action": 38, "action_rank": 33, "both": 10, "clear": 12, "dual": 14, "missing": 3, "pair": 15, "scoped": 9, "scoped_missing": 3, "scoped_wrong": 2, "single": 28, "ticket": 10, "uses": 57, "wrong": 2},
+          "sharp": {"accepted": 10, "action": 40, "action_rank": 34, "both": 10, "clear": 13, "dual": 18, "missing": 5, "pair": 14, "scoped": 8, "scoped_missing": 3, "scoped_wrong": 2, "single": 27, "ticket": 9, "uses": 57, "wrong": 1}
+        },
+        "n": 57,
+        "pair_checks": {
+          "candidate_lags_differ": 14,
+          "correct_every_lag_combination": 11,
+          "exchanged": 15,
+          "median_gap": 0.9375,
+          "min_gap": 0.125,
+          "order_hits": [13, 14],
+          "pair": 19,
+          "pose_vs_exchange": {"gained": 4, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+          "score_signs": {"both_negative": 5, "both_positive": 5, "opposite_or_tie": 9},
+          "shift_one_interval": {"earlier": 16, "later": 16},
+          "uniform_expected_pairs": 15.833
+        },
+        "people": 10,
+        "pose_vs": {
+          "-12": {
+            "action": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "action_rank": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "clear": {"gained": 1, "lost": 5, "people_down": 4, "people_unchanged": 5, "people_up": 1},
+            "dual": {"gained": 1, "lost": 4, "people_down": 4, "people_unchanged": 5, "people_up": 1},
+            "missing": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "pair": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "single": {"gained": 2, "lost": 2, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "ticket": {"gained": 0, "lost": 4, "people_down": 4, "people_unchanged": 6, "people_up": 0},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          },
+          "novelty": {
+            "action": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 6, "people_up": 3},
+            "action_rank": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "clear": {"gained": 3, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "dual": {"gained": 3, "lost": 5, "people_down": 4, "people_unchanged": 4, "people_up": 2},
+            "missing": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "pair": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "single": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "ticket": {"gained": 1, "lost": 5, "people_down": 3, "people_unchanged": 7, "people_up": 0},
+            "wrong": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1}
+          },
+          "original": {
+            "action": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3},
+            "action_rank": {"gained": 0, "lost": 3, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+            "clear": {"gained": 3, "lost": 6, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "dual": {"gained": 3, "lost": 7, "people_down": 5, "people_unchanged": 4, "people_up": 1},
+            "missing": {"gained": 4, "lost": 3, "people_down": 3, "people_unchanged": 3, "people_up": 4},
+            "pair": {"gained": 6, "lost": 0, "people_down": 0, "people_unchanged": 5, "people_up": 5},
+            "single": {"gained": 4, "lost": 1, "people_down": 1, "people_unchanged": 6, "people_up": 3},
+            "ticket": {"gained": 4, "lost": 7, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+            "wrong": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 6, "people_up": 3}
+          },
+          "semantic": {
+            "action": {"gained": 5, "lost": 1, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "action_rank": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1},
+            "clear": {"gained": 6, "lost": 3, "people_down": 1, "people_unchanged": 5, "people_up": 4},
+            "dual": {"gained": 6, "lost": 4, "people_down": 1, "people_unchanged": 6, "people_up": 3},
+            "missing": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "pair": {"gained": 4, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "single": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "ticket": {"gained": 3, "lost": 5, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "wrong": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1}
+          },
+          "sharp": {
+            "action": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "action_rank": {"gained": 0, "lost": 3, "people_down": 3, "people_unchanged": 7, "people_up": 0},
+            "clear": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 5, "people_up": 3},
+            "dual": {"gained": 4, "lost": 6, "people_down": 4, "people_unchanged": 3, "people_up": 3},
+            "missing": {"gained": 0, "lost": 1, "people_down": 1, "people_unchanged": 9, "people_up": 0},
+            "pair": {"gained": 5, "lost": 0, "people_down": 0, "people_unchanged": 5, "people_up": 5},
+            "single": {"gained": 4, "lost": 3, "people_down": 3, "people_unchanged": 3, "people_up": 4},
+            "ticket": {"gained": 3, "lost": 4, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "wrong": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2}
+          }
+        },
+        "upper_bound": {"action": {"any_delay": 46, "original_or_delay": 47, "originally_wrong_recoverable": 7}, "dual": {"any_delay": 29, "original_or_delay": 30, "originally_wrong_recoverable": 10}, "single": {"any_delay": 33, "original_or_delay": 33, "originally_wrong_recoverable": 8}}
+      },
+      "triggered": {
+        "checks": {
+          "active_by_status": {"no_anchor": 5, "one": 1, "two": 17},
+          "lag_histogram": {"novelty": {"-12": 3, "-16": 6, "-20": 4, "-24": 7, "-4": 1, "-8": 2}, "pose": {"-12": 9, "-16": 2, "-20": 1, "-24": 2, "-4": 7, "-8": 2}, "semantic": {"-12": 3, "-16": 7, "-20": 5, "-24": 1, "-4": 5, "-8": 2}, "sharp": {"-12": 4, "-16": 6, "-20": 1, "-24": 9, "-4": 2, "-8": 1}},
+          "matched_lag_expected_hits": 27.826,
+          "missed_errors": 4,
+          "stable_errors_with_a_fix": 1,
+          "two_hands": {"hits": {"-12": 21, "-16": 19, "-20": 20, "-24": 24, "-4": 21, "-8": 22, "novelty": 21, "original": 19, "pose": 22, "semantic": 21, "sharp": 21}, "replays": 11, "wheels": 30},
+          "uniform_expected_hits": 28,
+          "wheel_replays": 14
+        },
+        "clip_control": {
+          "-12": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "glm_vs_clip_single": {"gained": 11, "lost": 8, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "pair": 14, "single": 25},
+          "-16": {"glm_vs_clip_pair": {"gained": 4, "lost": 5, "people_down": 3, "people_unchanged": 4, "people_up": 3}, "glm_vs_clip_single": {"gained": 11, "lost": 9, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "pair": 13, "single": 24},
+          "-20": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 11, "lost": 8, "people_down": 1, "people_unchanged": 6, "people_up": 3}, "pair": 13, "single": 24},
+          "-24": {"glm_vs_clip_pair": {"gained": 5, "lost": 2, "people_down": 1, "people_unchanged": 5, "people_up": 4}, "glm_vs_clip_single": {"gained": 11, "lost": 5, "people_down": 1, "people_unchanged": 4, "people_up": 5}, "pair": 13, "single": 25},
+          "-4": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 3, "people_unchanged": 4, "people_up": 3}, "glm_vs_clip_single": {"gained": 10, "lost": 7, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "pair": 13, "single": 24},
+          "-8": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 12, "lost": 7, "people_down": 1, "people_unchanged": 5, "people_up": 4}, "pair": 14, "single": 24},
+          "novelty": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "glm_vs_clip_single": {"gained": 12, "lost": 8, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "pair": 14, "single": 24},
+          "original": {"glm_vs_clip_pair": {"gained": 4, "lost": 4, "people_down": 2, "people_unchanged": 6, "people_up": 2}, "glm_vs_clip_single": {"gained": 9, "lost": 10, "people_down": 3, "people_unchanged": 5, "people_up": 2}, "pair": 13, "single": 26},
+          "pose": {"glm_vs_clip_pair": {"gained": 4, "lost": 2, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "glm_vs_clip_single": {"gained": 11, "lost": 7, "people_down": 2, "people_unchanged": 4, "people_up": 4}, "pair": 14, "single": 25},
+          "semantic": {"glm_vs_clip_pair": {"gained": 4, "lost": 3, "people_down": 2, "people_unchanged": 5, "people_up": 3}, "glm_vs_clip_single": {"gained": 11, "lost": 7, "people_down": 1, "people_unchanged": 6, "people_up": 3}, "pair": 13, "single": 24},
+          "sharp": {"glm_vs_clip_pair": {"gained": 6, "lost": 5, "people_down": 1, "people_unchanged": 6, "people_up": 3}, "glm_vs_clip_single": {"gained": 11, "lost": 8, "people_down": 1, "people_unchanged": 5, "people_up": 4}, "pair": 12, "single": 25}
+        },
+        "counts": {
+          "-12": {"accepted": 14, "action": 42, "action_rank": 33, "both": 9, "clear": 21, "dual": 23, "missing": 7, "pair": 15, "scoped": 13, "scoped_missing": 5, "scoped_wrong": 3, "single": 28, "ticket": 11, "uses": 23, "wrong": 3},
+          "-16": {"accepted": 14, "action": 42, "action_rank": 34, "both": 8, "clear": 20, "dual": 23, "missing": 6, "pair": 12, "scoped": 12, "scoped_missing": 5, "scoped_wrong": 2, "single": 26, "ticket": 12, "uses": 23, "wrong": 2},
+          "-20": {"accepted": 15, "action": 42, "action_rank": 33, "both": 9, "clear": 20, "dual": 23, "missing": 5, "pair": 13, "scoped": 13, "scoped_missing": 4, "scoped_wrong": 2, "single": 27, "ticket": 13, "uses": 23, "wrong": 2},
+          "-24": {"accepted": 12, "action": 41, "action_rank": 32, "both": 12, "clear": 22, "dual": 25, "missing": 5, "pair": 16, "scoped": 13, "scoped_missing": 4, "scoped_wrong": 1, "single": 31, "ticket": 12, "uses": 23, "wrong": 0},
+          "-4": {"accepted": 16, "action": 39, "action_rank": 32, "both": 8, "clear": 21, "dual": 23, "missing": 5, "pair": 13, "scoped": 13, "scoped_missing": 4, "scoped_wrong": 2, "single": 27, "ticket": 13, "uses": 23, "wrong": 3},
+          "-8": {"accepted": 14, "action": 41, "action_rank": 33, "both": 10, "clear": 22, "dual": 24, "missing": 6, "pair": 15, "scoped": 13, "scoped_missing": 5, "scoped_wrong": 2, "single": 29, "ticket": 12, "uses": 23, "wrong": 2},
+          "novelty": {"accepted": 15, "action": 40, "action_rank": 33, "both": 9, "clear": 20, "dual": 24, "missing": 6, "pair": 15, "scoped": 13, "scoped_missing": 5, "scoped_wrong": 3, "single": 28, "ticket": 13, "uses": 23, "wrong": 2},
+          "original": {"accepted": 12, "action": 40, "action_rank": 34, "both": 7, "clear": 18, "dual": 20, "missing": 3, "pair": 13, "scoped": 11, "scoped_missing": 3, "scoped_wrong": 1, "single": 25, "ticket": 11, "uses": 0, "wrong": 1},
+          "pose": {"accepted": 14, "action": 42, "action_rank": 33, "both": 10, "clear": 21, "dual": 23, "missing": 7, "pair": 16, "scoped": 13, "scoped_missing": 5, "scoped_wrong": 3, "single": 29, "ticket": 11, "uses": 23, "wrong": 3},
+          "semantic": {"accepted": 11, "action": 40, "action_rank": 33, "both": 10, "clear": 19, "dual": 21, "missing": 5, "pair": 14, "scoped": 11, "scoped_missing": 4, "scoped_wrong": 1, "single": 28, "ticket": 10, "uses": 23, "wrong": 1},
+          "sharp": {"accepted": 13, "action": 40, "action_rank": 33, "both": 10, "clear": 19, "dual": 23, "missing": 7, "pair": 13, "scoped": 12, "scoped_missing": 5, "scoped_wrong": 3, "single": 28, "ticket": 11, "uses": 23, "wrong": 2}
+        },
+        "n": 57,
+        "pair_checks": {
+          "candidate_lags_differ": 14,
+          "correct_every_lag_combination": 11,
+          "exchanged": 14,
+          "median_gap": 0.9375,
+          "min_gap": -0.4375,
+          "order_hits": [12, 14],
+          "pair": 16,
+          "pose_vs_exchange": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+          "score_signs": {"both_negative": 4, "both_positive": 5, "opposite_or_tie": 10},
+          "shift_one_interval": {"earlier": 14, "later": 15},
+          "uniform_expected_pairs": 14.139
+        },
+        "people": 10,
+        "pose_vs": {
+          "-12": {
+            "action": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "dual": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "missing": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "pair": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "single": {"gained": 2, "lost": 1, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "ticket": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "wrong": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0}
+          },
+          "novelty": {
+            "action": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "dual": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+            "missing": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "pair": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "single": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "ticket": {"gained": 0, "lost": 2, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+            "wrong": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1}
+          },
+          "original": {
+            "action": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "action_rank": {"gained": 0, "lost": 1, "people_down": 1, "people_unchanged": 9, "people_up": 0},
+            "clear": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "dual": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "missing": {"gained": 4, "lost": 0, "people_down": 0, "people_unchanged": 6, "people_up": 4},
+            "pair": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "single": {"gained": 4, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "ticket": {"gained": 2, "lost": 2, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "wrong": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2}
+          },
+          "semantic": {
+            "action": {"gained": 3, "lost": 1, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 3, "lost": 1, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "dual": {"gained": 3, "lost": 1, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "missing": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "pair": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1},
+            "single": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "ticket": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "wrong": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2}
+          },
+          "sharp": {
+            "action": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "action_rank": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "clear": {"gained": 2, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+            "dual": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 2},
+            "missing": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+            "pair": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 3},
+            "single": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+            "ticket": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+            "wrong": {"gained": 1, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 1}
+          }
+        },
+        "upper_bound": {"action": {"any_delay": 44, "original_or_delay": 44, "originally_wrong_recoverable": 4}, "dual": {"any_delay": 29, "original_or_delay": 29, "originally_wrong_recoverable": 9}, "single": {"any_delay": 32, "original_or_delay": 32, "originally_wrong_recoverable": 7}}
+      }
+    }
+  },
+  "audit": {
+    "checks_per_window": 4,
+    "n_original": 57,
+    "peak_mib": 19787.6,
+    "pose": {"no_anchor": 8, "no_history": 1, "one": 3, "two": 45},
+    "reader_control": {"images": 1266, "original_max_change": {"full": 6.938893903907228e-18, "hand": 9.974659986866641e-18}},
+    "rgb_feature_seconds": 101.249,
+    "rgb_inputs": 513,
+    "seconds_p50": 0.8151,
+    "triplets": 808,
+    "visual_per_call": 432
+  },
+  "diagnostic": {
+    "full": {
+      "rear": {
+        "-12": {"action": [6.0, 6.375], "answers": ["梁", "梁"], "lag": "-12", "margins": [-1.290625, 1.209375]},
+        "after": {"action": [4.0, 4.25], "answers": ["宽", "梁"], "margins": [0.459375, 0.459375]},
+        "last": {"action": [3.875, 4.25], "answers": ["宽", "梁"], "margins": [0.834375, 0.209375]},
+        "manual": {"action": [3.75, 4.25], "answers": ["宽", "梁"], "margins": [0.084375, 0.709375]},
+        "original": {"action": [6.625, 7.0], "answers": ["宽", "梁"], "margins": [-0.415625, 0.709375]},
+        "pose": {"action": [8.0, 8.5], "answers": ["梁", "梁"], "lag": "-4", "margins": [-1.040625, 0.959375]},
+        "semantic": {"action": [7.625, 7.75], "answers": ["梁", "梁"], "lag": "-24", "margins": [-1.415625, 0.959375]}
+      },
+      "recommendation": {"-12": "review", "manual": "review", "original": "review", "pose": "review", "rear_and_other": "review", "rear_only": "review", "semantic": "review"}
+    },
+    "hand": {
+      "rear": {
+        "-12": {"action": [7.75, 7.25], "answers": ["宽", "梁"], "lag": "-12", "margins": [-0.9375, 1.10625]},
+        "after": {"action": [1.375, 1.125], "answers": ["宽", "梁"], "margins": [0.3125, 0.60625]},
+        "last": {"action": [1.25, 1.25], "answers": ["宽", "梁"], "margins": [0.1875, -1.01875]},
+        "manual": {"action": [1.0, 0.875], "answers": ["宽", "梁"], "margins": [-0.5625, -0.64375]},
+        "original": {"action": [8.5, 8.375], "answers": ["宽", "梁"], "margins": [-0.0625, 0.48125]},
+        "pose": {"action": [9.0, 9.125], "answers": ["宽", "梁"], "lag": "-4", "margins": [-1.3125, 0.73125]},
+        "semantic": {"action": [8.875, 8.875], "answers": ["宽", "梁"], "lag": "-24", "margins": [-1.4375, -0.26875]}
+      },
+      "recommendation": {"-12": "other", "manual": "rear", "original": "other", "pose": "other", "rear_and_other": "rear", "rear_only": "review", "semantic": "review"}
+    }
+  },
+  "omit_case": {
+    "full": {
+      "always": {
+        "counts": {
+          "-12": {"missing": 5, "pair": 16, "single": 24, "ticket": 8, "uses": 54, "wrong": 1},
+          "-16": {"missing": 4, "pair": 15, "single": 25, "ticket": 10, "uses": 54, "wrong": 1},
+          "-20": {"missing": 5, "pair": 14, "single": 23, "ticket": 10, "uses": 54, "wrong": 1},
+          "-24": {"missing": 1, "pair": 15, "single": 25, "ticket": 15, "uses": 54, "wrong": 0},
+          "-4": {"missing": 4, "pair": 14, "single": 20, "ticket": 9, "uses": 54, "wrong": 0},
+          "-8": {"missing": 6, "pair": 15, "single": 22, "ticket": 6, "uses": 54, "wrong": 0},
+          "novelty": {"missing": 5, "pair": 16, "single": 22, "ticket": 9, "uses": 54, "wrong": 0},
+          "original": {"missing": 4, "pair": 14, "single": 23, "ticket": 7, "uses": 0, "wrong": 1},
+          "pose": {"missing": 7, "pair": 13, "single": 22, "ticket": 6, "uses": 54, "wrong": 2},
+          "semantic": {"missing": 5, "pair": 14, "single": 22, "ticket": 9, "uses": 54, "wrong": 1},
+          "sharp": {"missing": 4, "pair": 14, "single": 24, "ticket": 11, "uses": 54, "wrong": 0}
+        },
+        "n": 54,
+        "people": 10,
+        "pose_vs": {
+          "-12": {"gained": 1, "lost": 3, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+          "novelty": {"gained": 4, "lost": 4, "people_down": 3, "people_unchanged": 5, "people_up": 2},
+          "original": {"gained": 1, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+          "semantic": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+          "sharp": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 6, "people_up": 1}
+        }
+      },
+      "triggered": {
+        "counts": {
+          "-12": {"missing": 6, "pair": 15, "single": 25, "ticket": 10, "uses": 24, "wrong": 1},
+          "-16": {"missing": 4, "pair": 14, "single": 25, "ticket": 11, "uses": 24, "wrong": 1},
+          "-20": {"missing": 5, "pair": 14, "single": 21, "ticket": 8, "uses": 24, "wrong": 1},
+          "-24": {"missing": 3, "pair": 15, "single": 24, "ticket": 12, "uses": 24, "wrong": 1},
+          "-4": {"missing": 5, "pair": 16, "single": 22, "ticket": 11, "uses": 24, "wrong": 1},
+          "-8": {"missing": 6, "pair": 15, "single": 23, "ticket": 9, "uses": 24, "wrong": 1},
+          "novelty": {"missing": 7, "pair": 15, "single": 22, "ticket": 8, "uses": 24, "wrong": 1},
+          "original": {"missing": 4, "pair": 14, "single": 23, "ticket": 7, "uses": 0, "wrong": 1},
+          "pose": {"missing": 7, "pair": 15, "single": 23, "ticket": 8, "uses": 24, "wrong": 1},
+          "semantic": {"missing": 5, "pair": 14, "single": 22, "ticket": 9, "uses": 24, "wrong": 1},
+          "sharp": {"missing": 5, "pair": 14, "single": 23, "ticket": 10, "uses": 24, "wrong": 1}
+        },
+        "n": 54,
+        "people": 10,
+        "pose_vs": {
+          "-12": {"gained": 0, "lost": 2, "people_down": 2, "people_unchanged": 8, "people_up": 0},
+          "novelty": {"gained": 3, "lost": 2, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+          "original": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+          "semantic": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+          "sharp": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1}
+        }
+      }
+    },
+    "hand": {
+      "always": {
+        "counts": {
+          "-12": {"missing": 4, "pair": 15, "single": 27, "ticket": 12, "uses": 54, "wrong": 3},
+          "-16": {"missing": 5, "pair": 13, "single": 24, "ticket": 9, "uses": 54, "wrong": 3},
+          "-20": {"missing": 3, "pair": 14, "single": 25, "ticket": 11, "uses": 54, "wrong": 2},
+          "-24": {"missing": 2, "pair": 17, "single": 29, "ticket": 12, "uses": 54, "wrong": 1},
+          "-4": {"missing": 4, "pair": 15, "single": 24, "ticket": 9, "uses": 54, "wrong": 3},
+          "-8": {"missing": 6, "pair": 17, "single": 26, "ticket": 11, "uses": 54, "wrong": 4},
+          "novelty": {"missing": 4, "pair": 15, "single": 26, "ticket": 12, "uses": 54, "wrong": 2},
+          "original": {"missing": 2, "pair": 13, "single": 24, "ticket": 11, "uses": 0, "wrong": 0},
+          "pose": {"missing": 4, "pair": 18, "single": 26, "ticket": 8, "uses": 54, "wrong": 3},
+          "semantic": {"missing": 3, "pair": 14, "single": 26, "ticket": 9, "uses": 54, "wrong": 2},
+          "sharp": {"missing": 5, "pair": 14, "single": 26, "ticket": 9, "uses": 54, "wrong": 1}
+        },
+        "n": 54,
+        "people": 10,
+        "pose_vs": {
+          "-12": {"gained": 1, "lost": 2, "people_down": 1, "people_unchanged": 9, "people_up": 0},
+          "novelty": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+          "original": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 2},
+          "semantic": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 1},
+          "sharp": {"gained": 3, "lost": 3, "people_down": 3, "people_unchanged": 4, "people_up": 3}
+        }
+      },
+      "triggered": {
+        "counts": {
+          "-12": {"missing": 6, "pair": 14, "single": 27, "ticket": 11, "uses": 21, "wrong": 2},
+          "-16": {"missing": 5, "pair": 12, "single": 25, "ticket": 12, "uses": 21, "wrong": 1},
+          "-20": {"missing": 4, "pair": 12, "single": 26, "ticket": 13, "uses": 21, "wrong": 1},
+          "-24": {"missing": 4, "pair": 15, "single": 29, "ticket": 12, "uses": 21, "wrong": 0},
+          "-4": {"missing": 4, "pair": 12, "single": 25, "ticket": 13, "uses": 21, "wrong": 2},
+          "-8": {"missing": 5, "pair": 14, "single": 28, "ticket": 12, "uses": 21, "wrong": 1},
+          "novelty": {"missing": 5, "pair": 14, "single": 27, "ticket": 13, "uses": 21, "wrong": 1},
+          "original": {"missing": 2, "pair": 13, "single": 24, "ticket": 11, "uses": 0, "wrong": 0},
+          "pose": {"missing": 6, "pair": 15, "single": 27, "ticket": 11, "uses": 21, "wrong": 2},
+          "semantic": {"missing": 4, "pair": 13, "single": 26, "ticket": 10, "uses": 21, "wrong": 1},
+          "sharp": {"missing": 6, "pair": 13, "single": 27, "ticket": 11, "uses": 21, "wrong": 1}
+        },
+        "n": 54,
+        "people": 10,
+        "pose_vs": {
+          "-12": {"gained": 1, "lost": 1, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+          "novelty": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 10, "people_up": 0},
+          "original": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 8, "people_up": 2},
+          "semantic": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1},
+          "sharp": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 8, "people_up": 1}
+        }
+      }
+    }
+  },
+  "omit_person": {
+    "full": {
+      "always": {
+        "counts": {
+          "-12": {"missing": 5, "pair": 16, "single": 23, "ticket": 8, "uses": 51, "wrong": 1},
+          "-16": {"missing": 3, "pair": 14, "single": 24, "ticket": 10, "uses": 51, "wrong": 0},
+          "-20": {"missing": 4, "pair": 14, "single": 22, "ticket": 10, "uses": 51, "wrong": 1},
+          "-24": {"missing": 1, "pair": 14, "single": 24, "ticket": 14, "uses": 51, "wrong": 0},
+          "-4": {"missing": 3, "pair": 13, "single": 19, "ticket": 9, "uses": 51, "wrong": 0},
+          "-8": {"missing": 5, "pair": 15, "single": 21, "ticket": 6, "uses": 51, "wrong": 0},
+          "novelty": {"missing": 5, "pair": 15, "single": 21, "ticket": 9, "uses": 51, "wrong": 0},
+          "original": {"missing": 4, "pair": 13, "single": 21, "ticket": 6, "uses": 0, "wrong": 1},
+          "pose": {"missing": 6, "pair": 13, "single": 21, "ticket": 6, "uses": 51, "wrong": 1},
+          "semantic": {"missing": 4, "pair": 14, "single": 21, "ticket": 9, "uses": 51, "wrong": 0},
+          "sharp": {"missing": 3, "pair": 14, "single": 23, "ticket": 11, "uses": 51, "wrong": 0}
+        },
+        "n": 51,
+        "people": 9,
+        "pose_vs": {
+          "-12": {"gained": 1, "lost": 3, "people_down": 2, "people_unchanged": 7, "people_up": 0},
+          "novelty": {"gained": 4, "lost": 4, "people_down": 3, "people_unchanged": 4, "people_up": 2},
+          "original": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 1},
+          "semantic": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 1},
+          "sharp": {"gained": 1, "lost": 3, "people_down": 3, "people_unchanged": 5, "people_up": 1}
+        }
+      },
+      "triggered": {
+        "counts": {
+          "-12": {"missing": 6, "pair": 14, "single": 23, "ticket": 9, "uses": 24, "wrong": 1},
+          "-16": {"missing": 4, "pair": 13, "single": 23, "ticket": 10, "uses": 24, "wrong": 1},
+          "-20": {"missing": 5, "pair": 13, "single": 19, "ticket": 7, "uses": 24, "wrong": 1},
+          "-24": {"missing": 3, "pair": 14, "single": 22, "ticket": 11, "uses": 24, "wrong": 1},
+          "-4": {"missing": 5, "pair": 15, "single": 20, "ticket": 10, "uses": 24, "wrong": 1},
+          "-8": {"missing": 6, "pair": 14, "single": 21, "ticket": 8, "uses": 24, "wrong": 1},
+          "novelty": {"missing": 7, "pair": 14, "single": 20, "ticket": 7, "uses": 24, "wrong": 1},
+          "original": {"missing": 4, "pair": 13, "single": 21, "ticket": 6, "uses": 0, "wrong": 1},
+          "pose": {"missing": 7, "pair": 14, "single": 21, "ticket": 7, "uses": 24, "wrong": 1},
+          "semantic": {"missing": 5, "pair": 13, "single": 20, "ticket": 8, "uses": 24, "wrong": 1},
+          "sharp": {"missing": 5, "pair": 13, "single": 21, "ticket": 9, "uses": 24, "wrong": 1}
+        },
+        "n": 51,
+        "people": 9,
+        "pose_vs": {
+          "-12": {"gained": 0, "lost": 2, "people_down": 2, "people_unchanged": 7, "people_up": 0},
+          "novelty": {"gained": 3, "lost": 2, "people_down": 1, "people_unchanged": 6, "people_up": 2},
+          "original": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 0},
+          "semantic": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 1},
+          "sharp": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 1}
+        }
+      }
+    },
+    "hand": {
+      "always": {
+        "counts": {
+          "-12": {"missing": 4, "pair": 14, "single": 25, "ticket": 12, "uses": 51, "wrong": 3},
+          "-16": {"missing": 4, "pair": 12, "single": 22, "ticket": 9, "uses": 51, "wrong": 2},
+          "-20": {"missing": 3, "pair": 13, "single": 23, "ticket": 11, "uses": 51, "wrong": 2},
+          "-24": {"missing": 2, "pair": 16, "single": 27, "ticket": 12, "uses": 51, "wrong": 1},
+          "-4": {"missing": 4, "pair": 14, "single": 22, "ticket": 8, "uses": 51, "wrong": 3},
+          "-8": {"missing": 5, "pair": 16, "single": 24, "ticket": 11, "uses": 51, "wrong": 3},
+          "novelty": {"missing": 4, "pair": 14, "single": 24, "ticket": 12, "uses": 51, "wrong": 2},
+          "original": {"missing": 2, "pair": 12, "single": 22, "ticket": 11, "uses": 0, "wrong": 0},
+          "pose": {"missing": 4, "pair": 17, "single": 24, "ticket": 8, "uses": 51, "wrong": 3},
+          "semantic": {"missing": 3, "pair": 13, "single": 24, "ticket": 9, "uses": 51, "wrong": 2},
+          "sharp": {"missing": 5, "pair": 13, "single": 24, "ticket": 9, "uses": 51, "wrong": 1}
+        },
+        "n": 51,
+        "people": 9,
+        "pose_vs": {
+          "-12": {"gained": 1, "lost": 2, "people_down": 1, "people_unchanged": 8, "people_up": 0},
+          "novelty": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 1},
+          "original": {"gained": 3, "lost": 1, "people_down": 1, "people_unchanged": 6, "people_up": 2},
+          "semantic": {"gained": 2, "lost": 2, "people_down": 2, "people_unchanged": 6, "people_up": 1},
+          "sharp": {"gained": 3, "lost": 3, "people_down": 3, "people_unchanged": 3, "people_up": 3}
+        }
+      },
+      "triggered": {
+        "counts": {
+          "-12": {"missing": 6, "pair": 13, "single": 25, "ticket": 11, "uses": 20, "wrong": 2},
+          "-16": {"missing": 5, "pair": 11, "single": 23, "ticket": 12, "uses": 20, "wrong": 1},
+          "-20": {"missing": 4, "pair": 11, "single": 24, "ticket": 13, "uses": 20, "wrong": 1},
+          "-24": {"missing": 4, "pair": 14, "single": 27, "ticket": 12, "uses": 20, "wrong": 0},
+          "-4": {"missing": 4, "pair": 11, "single": 23, "ticket": 12, "uses": 20, "wrong": 2},
+          "-8": {"missing": 5, "pair": 13, "single": 26, "ticket": 12, "uses": 20, "wrong": 1},
+          "novelty": {"missing": 5, "pair": 13, "single": 25, "ticket": 13, "uses": 20, "wrong": 1},
+          "original": {"missing": 2, "pair": 12, "single": 22, "ticket": 11, "uses": 0, "wrong": 0},
+          "pose": {"missing": 6, "pair": 14, "single": 25, "ticket": 11, "uses": 20, "wrong": 2},
+          "semantic": {"missing": 4, "pair": 12, "single": 24, "ticket": 10, "uses": 20, "wrong": 1},
+          "sharp": {"missing": 6, "pair": 12, "single": 25, "ticket": 11, "uses": 20, "wrong": 1}
+        },
+        "n": 51,
+        "people": 9,
+        "pose_vs": {
+          "-12": {"gained": 1, "lost": 1, "people_down": 0, "people_unchanged": 9, "people_up": 0},
+          "novelty": {"gained": 0, "lost": 0, "people_down": 0, "people_unchanged": 9, "people_up": 0},
+          "original": {"gained": 3, "lost": 0, "people_down": 0, "people_unchanged": 7, "people_up": 2},
+          "semantic": {"gained": 2, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 1},
+          "sharp": {"gained": 1, "lost": 1, "people_down": 1, "people_unchanged": 7, "people_up": 1}
+        }
+      }
+    }
+  }
+}

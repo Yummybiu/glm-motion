@@ -43,6 +43,14 @@
 !/wheel_visibility.py
 !/wheel_audit.py
 !/test_wheels.py
+!/recall_views.py
+!/recall_rgb.py
+!/recall_control.py
+!/recall_glm.py
+!/recall_score.py
+!/test_recall.py
+!/reports/recall.md
+!/reports/recall_counts.json
 !/reports/wheels.md
 !/reports/wheel_counts.json
 !/test_evidence.py
