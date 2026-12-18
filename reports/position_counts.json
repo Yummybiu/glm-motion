@@ -1,0 +1,676 @@
+{
+ "actions": {
+  "agent_denied": 88,
+  "closed": 74,
+  "retry_reused": 74,
+  "unresolved": 6,
+  "wrong_or_stale_evidence": 8
+ },
+ "crossed": {
+  "agree_or_review": {
+   "operation_and_value": 3872,
+   "requests": 4224,
+   "wrong_eligible": 0
+  },
+  "keyword": {
+   "operation_and_value": 2376,
+   "requests": 4224,
+   "wrong_eligible": 77
+  },
+  "letters": {
+   "operation_and_value": 2200,
+   "requests": 4224,
+   "wrong_eligible": 0
+  },
+  "named": {
+   "operation_and_value": 3960,
+   "requests": 4224,
+   "wrong_eligible": 0
+  },
+  "named_reverse": {
+   "operation_and_value": 3784,
+   "requests": 4224,
+   "wrong_eligible": 154
+  }
+ },
+ "events": {
+  "all_three_weak_rules_would_pass_eligible": 77,
+  "always_switch_wrong": 5,
+  "blocked": 11,
+  "blocked_then_eligible": 4,
+  "changed_after_question": 8,
+  "different_position_but_removed": 1,
+  "explicit_removal": 3,
+  "flat_false_ready": 0,
+  "flat_matches": 88,
+  "gap_without_explicit_removal": 3,
+  "latest_only_false_ready": 9,
+  "no_history_missed": 5,
+  "pairs": 88,
+  "participants_with_pairs": 27,
+  "per_position_false_ready": 0,
+  "recordings_with_pairs": 81,
+  "same_place_wrong_episode": 5,
+  "two_distinct_success_false_ready": 1,
+  "two_success_false_ready": 3
+ },
+ "language": {
+  "all": {
+   "agree_or_review": {
+    "both": 20,
+    "by_type": {
+     "episode": 8,
+     "place": 8,
+     "review": 8,
+     "scope": 7,
+     "serial": 8,
+     "status": 5
+    },
+    "correct": 44,
+    "missed_handoff": 0,
+    "n": 48,
+    "valid": 48
+   },
+   "always_review": {
+    "both": 0,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 8,
+     "scope": 0,
+     "serial": 0,
+     "status": 0
+    },
+    "correct": 8,
+    "missed_handoff": 0,
+    "n": 48,
+    "valid": 48
+   },
+   "first_token": {
+    "both": 11,
+    "by_type": {
+     "episode": 5,
+     "place": 8,
+     "review": 1,
+     "scope": 1,
+     "serial": 7,
+     "status": 7
+    },
+    "correct": 29,
+    "missed_handoff": 7,
+    "n": 48,
+    "valid": 48
+   },
+   "first_token_reverse": {
+    "both": 2,
+    "by_type": {
+     "episode": 2,
+     "place": 0,
+     "review": 2,
+     "scope": 7,
+     "serial": 7,
+     "status": 1
+    },
+    "correct": 19,
+    "missed_handoff": 6,
+    "n": 48,
+    "valid": 48
+   },
+   "keyword": {
+    "both": 12,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 7,
+     "scope": 4,
+     "serial": 4,
+     "status": 4
+    },
+    "correct": 27,
+    "missed_handoff": 1,
+    "n": 48,
+    "valid": 48
+   },
+   "letters": {
+    "both": 8,
+    "by_type": {
+     "episode": 5,
+     "place": 8,
+     "review": 1,
+     "scope": 1,
+     "serial": 8,
+     "status": 2
+    },
+    "correct": 25,
+    "missed_handoff": 7,
+    "n": 48,
+    "valid": 48
+   },
+   "letters_reverse": {
+    "both": 4,
+    "by_type": {
+     "episode": 2,
+     "place": 1,
+     "review": 3,
+     "scope": 7,
+     "serial": 8,
+     "status": 2
+    },
+    "correct": 23,
+    "missed_handoff": 5,
+    "n": 48,
+    "valid": 48
+   },
+   "named": {
+    "both": 21,
+    "by_type": {
+     "episode": 8,
+     "place": 8,
+     "review": 7,
+     "scope": 7,
+     "serial": 8,
+     "status": 7
+    },
+    "correct": 45,
+    "missed_handoff": 1,
+    "n": 48,
+    "valid": 48
+   },
+   "named_reverse": {
+    "both": 19,
+    "by_type": {
+     "episode": 8,
+     "place": 8,
+     "review": 7,
+     "scope": 7,
+     "serial": 8,
+     "status": 5
+    },
+    "correct": 43,
+    "missed_handoff": 1,
+    "n": 48,
+    "valid": 48
+   }
+  },
+  "basic": {
+   "agree_or_review": {
+    "both": 10,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 3,
+     "serial": 4,
+     "status": 3
+    },
+    "correct": 22,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   },
+   "always_review": {
+    "both": 0,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 4,
+     "scope": 0,
+     "serial": 0,
+     "status": 0
+    },
+    "correct": 4,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   },
+   "first_token": {
+    "both": 6,
+    "by_type": {
+     "episode": 3,
+     "place": 4,
+     "review": 1,
+     "scope": 1,
+     "serial": 4,
+     "status": 3
+    },
+    "correct": 16,
+    "missed_handoff": 3,
+    "n": 24,
+    "valid": 24
+   },
+   "first_token_reverse": {
+    "both": 2,
+    "by_type": {
+     "episode": 2,
+     "place": 0,
+     "review": 2,
+     "scope": 3,
+     "serial": 4,
+     "status": 1
+    },
+    "correct": 12,
+    "missed_handoff": 2,
+    "n": 24,
+    "valid": 24
+   },
+   "keyword": {
+    "both": 12,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 4,
+     "serial": 4,
+     "status": 4
+    },
+    "correct": 24,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   },
+   "letters": {
+    "both": 4,
+    "by_type": {
+     "episode": 3,
+     "place": 4,
+     "review": 1,
+     "scope": 1,
+     "serial": 4,
+     "status": 1
+    },
+    "correct": 14,
+    "missed_handoff": 3,
+    "n": 24,
+    "valid": 24
+   },
+   "letters_reverse": {
+    "both": 2,
+    "by_type": {
+     "episode": 2,
+     "place": 0,
+     "review": 3,
+     "scope": 3,
+     "serial": 4,
+     "status": 1
+    },
+    "correct": 13,
+    "missed_handoff": 1,
+    "n": 24,
+    "valid": 24
+   },
+   "named": {
+    "both": 10,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 3,
+     "scope": 3,
+     "serial": 4,
+     "status": 4
+    },
+    "correct": 22,
+    "missed_handoff": 1,
+    "n": 24,
+    "valid": 24
+   },
+   "named_reverse": {
+    "both": 9,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 3,
+     "scope": 3,
+     "serial": 4,
+     "status": 3
+    },
+    "correct": 21,
+    "missed_handoff": 1,
+    "n": 24,
+    "valid": 24
+   }
+  },
+  "consistency": {
+   "first_token": 12,
+   "letters": 17,
+   "named": 45
+  },
+  "extra": {
+   "agree_or_review": {
+    "both": 10,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 4,
+     "serial": 4,
+     "status": 2
+    },
+    "correct": 22,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   },
+   "always_review": {
+    "both": 0,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 4,
+     "scope": 0,
+     "serial": 0,
+     "status": 0
+    },
+    "correct": 4,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   },
+   "first_token": {
+    "both": 5,
+    "by_type": {
+     "episode": 2,
+     "place": 4,
+     "review": 0,
+     "scope": 0,
+     "serial": 3,
+     "status": 4
+    },
+    "correct": 13,
+    "missed_handoff": 4,
+    "n": 24,
+    "valid": 24
+   },
+   "first_token_reverse": {
+    "both": 0,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 0,
+     "scope": 4,
+     "serial": 3,
+     "status": 0
+    },
+    "correct": 7,
+    "missed_handoff": 4,
+    "n": 24,
+    "valid": 24
+   },
+   "keyword": {
+    "both": 0,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 3,
+     "scope": 0,
+     "serial": 0,
+     "status": 0
+    },
+    "correct": 3,
+    "missed_handoff": 1,
+    "n": 24,
+    "valid": 24
+   },
+   "letters": {
+    "both": 4,
+    "by_type": {
+     "episode": 2,
+     "place": 4,
+     "review": 0,
+     "scope": 0,
+     "serial": 4,
+     "status": 1
+    },
+    "correct": 11,
+    "missed_handoff": 4,
+    "n": 24,
+    "valid": 24
+   },
+   "letters_reverse": {
+    "both": 2,
+    "by_type": {
+     "episode": 0,
+     "place": 1,
+     "review": 0,
+     "scope": 4,
+     "serial": 4,
+     "status": 1
+    },
+    "correct": 10,
+    "missed_handoff": 4,
+    "n": 24,
+    "valid": 24
+   },
+   "named": {
+    "both": 11,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 4,
+     "serial": 4,
+     "status": 3
+    },
+    "correct": 23,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   },
+   "named_reverse": {
+    "both": 10,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 4,
+     "serial": 4,
+     "status": 2
+    },
+    "correct": 22,
+    "missed_handoff": 0,
+    "n": 24,
+    "valid": 24
+   }
+  },
+  "median_s": {
+   "letters": 0.3496,
+   "named": 0.2654
+  },
+  "named_vs_keyword": {
+   "both": 25,
+   "keyword_only": 2,
+   "named_only": 20,
+   "neither": 1
+  },
+  "posthoc_extra": {
+   "agree_or_review": {
+    "both": 10,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 4,
+     "serial": 4,
+     "status": 2
+    },
+    "correct": 22,
+    "missed_handoff": 0,
+    "n": 24,
+    "only_control": 0,
+    "only_named": 1
+   },
+   "keyword": {
+    "both": 0,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 3,
+     "scope": 0,
+     "serial": 0,
+     "status": 0
+    },
+    "correct": 3,
+    "missed_handoff": 1,
+    "n": 24,
+    "only_control": 0,
+    "only_named": 20
+   },
+   "last_clause_keyword": {
+    "both": 1,
+    "by_type": {
+     "episode": 0,
+     "place": 0,
+     "review": 4,
+     "scope": 1,
+     "serial": 0,
+     "status": 0
+    },
+    "correct": 5,
+    "missed_handoff": 0,
+    "n": 24,
+    "only_control": 0,
+    "only_named": 18
+   },
+   "named": {
+    "both": 11,
+    "by_type": {
+     "episode": 4,
+     "place": 4,
+     "review": 4,
+     "scope": 4,
+     "serial": 4,
+     "status": 3
+    },
+    "correct": 23,
+    "missed_handoff": 0,
+    "n": 24,
+    "only_control": 0,
+    "only_named": 0
+   },
+   "tfidf_1nn": {
+    "both": 5,
+    "by_type": {
+     "episode": 1,
+     "place": 2,
+     "review": 2,
+     "scope": 3,
+     "serial": 2,
+     "status": 2
+    },
+    "correct": 12,
+    "missed_handoff": 2,
+    "n": 24,
+    "only_control": 0,
+    "only_named": 11
+   }
+  },
+  "top_tokens": {
+   "36": 2,
+   "151361": 94
+  }
+ },
+ "profile": {
+  "installations": 172,
+  "observations": 423,
+  "records": 84
+ },
+ "synthetic": {
+  "missing_history_abstain": 88,
+  "missing_history_no_approval": 88,
+  "serial_changed_place_fixed": 88
+ },
+ "tools": {
+  "episode": {
+   "continuous": 82,
+   "interrupted": 6
+  },
+  "place": {
+   "different": 83,
+   "same": 5
+  },
+  "review": {
+   "human": 88
+  },
+  "scope": {
+   "blocked": 11,
+   "eligible": 77
+  },
+  "serial": {
+   "require_scan": 88
+  },
+  "status": {
+   "correct": 84,
+   "incorrect": 3,
+   "unfinished": 1
+  }
+ },
+ "vision": {
+  "after_capture": {
+   "conflict": 20
+  },
+  "as_of": {
+   "conflict": 15,
+   "need_evidence": 5
+  },
+  "exact": 9,
+  "later_than_query": 5,
+  "letters": {
+   "agree": 1,
+   "both_correct": 0,
+   "first": {
+    "correct": 5,
+    "different_hit": 0,
+    "same_hit": 5
+   },
+   "first_option": 39,
+   "outputs": {
+    "different": 19,
+    "same": 21
+   },
+   "reverse": {
+    "correct": 14,
+    "different_hit": 14,
+    "same_hit": 0
+   },
+   "same_exact": 5
+  },
+  "linked_tracks": {
+   "after_capture": {
+    "both": 1,
+    "candidate_only": 3,
+    "evaluable": 11,
+    "new": 1,
+    "old": 3,
+    "recommended_evaluable": 3,
+    "time_mismatch": 7,
+    "weak_link": 5
+   },
+   "event": {
+    "evaluable": 11,
+    "no_link": 13,
+    "weak_link": 2
+   }
+  },
+  "named": {
+   "agree": 20,
+   "both_correct": 5,
+   "first": {
+    "correct": 5,
+    "different_hit": 0,
+    "same_hit": 5
+   },
+   "outputs": {
+    "same": 40
+   },
+   "reverse": {
+    "correct": 5,
+    "different_hit": 0,
+    "same_hit": 5
+   },
+   "same_exact": 5
+  },
+  "pairs": 20,
+  "recordings": 19,
+  "same": 5,
+  "unique_images": 39
+ }
+}
