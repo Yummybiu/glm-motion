@@ -99,7 +99,11 @@
 
 这里专门模拟**可信建库后**查询侧丢失候选。快照不知道建库之前漏了什么，无法修复视觉识别错误。114 次删减来自同 19 段录像，属于软件故障回放。SQLite 中提议与已核实事实分表，三候选回放 38 张工单，12 次建议、26 次转人工，已核实事实和关单均为 0。证据完整性与结论正确性要分别检查。
 
-## 6. 复现与审计
+## 6. 这三张图够人判断吗
+
+已实现[双人独立复核工具](../wheel_visibility.py)，本轮尚无人工成绩。两名获准使用数据的复核者各自查看独立乱序的 57 个三帧局部，窗口与 GLM 手局部输入逐字节相同。复核者只拿各自的 A 或 B 文件夹，不看步骤、车辆编号、模型分数或对方表单。mapping.json 仅供本地对齐。分别判断当前动作和连接结构，圈定支持判断的帧，允许写不清楚。两人都说不清楚也算意见一致，所以另计两人都能判、支持帧有交集、判断与完成事件相符。分歧需进一步复核，不能据此把原测试中的错题删掉。这个检查只覆盖手局部。
+
+## 7. 复现与审计
 
 Python 3.11，基础测试用仓库 requirements.txt。完整实验还需 torch、torchvision、transformers、accelerate、safetensors、opencv-python 及本地权重。按官方说明准备每条录像的步骤表和原始状态表、相关 hands.csv 和 rgb/六位帧号.jpg。三组输入包在新目录中创建，复用结果时保留原包和推理代码。推理端只需匿名包、模型及相应代码。下列路径作示例。
 
@@ -128,6 +132,9 @@ python wheel_matched_score.py check --database check/matched.sqlite
 python wheel_guard.py check check/inventory.sqlite --create --replay check/guard_counts.json
 python wheel_review.py check check/matched.sqlite --asset 18_assy_0_1 --part 后轮 --source matched --recordings /data/recordings
 python wheel_audit.py dev check repair/manifest.json /data/recordings local_counts.json
+python wheel_visibility.py check visibility
+# 两人各自完成表单后才执行下一行
+python wheel_visibility.py check visibility --score
 ```
 
 核对过程按源文件 SHA-256 和裁剪坐标重建全图、手局部，再逐像素比较输入。开发组 180 帧，复验组 114 帧，三候选组 171 帧，其中 114 帧沿用复验组。逐条回放建议，检查提议没有写入事实或关单。复算依赖本地已有输出。脚本不含录像、逐例模型输出、检查点或工单数据库。汇总中的 `check` 是复验，`matched` 是同车干扰，`posthoc` 是额外配对和预算分析，`inventory` 是删除回放。

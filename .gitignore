@@ -40,6 +40,7 @@
 !/wheel_matched.py
 !/wheel_matched_score.py
 !/wheel_guard.py
+!/wheel_visibility.py
 !/wheel_audit.py
 !/test_wheels.py
 !/reports/wheels.md

@@ -1,6 +1,7 @@
 """Small synthetic tests of the evidence path, including candidate/order leakage."""
 import json
 import io
+import csv
 from pathlib import Path
 import sqlite3
 import tempfile
@@ -25,6 +26,7 @@ from wheel_review import verify_frames, query
 from wheel_stress import windows, agree, action
 from wheel_guard import snapshot, checked
 from wheel_audit import diagnostics
+from wheel_visibility import FIELDS, prepare, score
 
 
 def fixture():
@@ -42,6 +44,40 @@ def fixture():
 
 
 class WheelTest(unittest.TestCase):
+    def test_visibility_no_gold_and_no_empty_votes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            out = root/"review"
+            m = {"hidden1": {"side": "rear"}, "hidden2": {"side": "other"}}
+            with zipfile.ZipFile(root/"matched.zip", "x") as z:
+                for tag in m:
+                    frames = [(tag+str(i)).encode() for i in range(1, 4)]
+                    m[tag]["views"] = {"hand": [sha(x) for x in frames]}
+                    for x in frames:
+                        z.writestr(sha(x)+".png", x)
+                z.writestr("plan.json", json.dumps({k: v["views"]["hand"] for k, v in m.items()}))
+            (root/"matched_key.json").write_text(json.dumps(m))
+            prepare(root, out)
+            with self.assertRaises(ValueError):
+                score(root, out)
+            ids = json.loads((out/"mapping.json").read_bytes())
+            for person, table in ids.items():
+                form = out/person/"复核.csv"
+                self.assertNotIn("hidden1", form.read_text(encoding="utf-8-sig"))
+                with form.open("w", encoding="utf-8-sig", newline="") as fp:
+                    writer = csv.writer(fp)
+                    writer.writerow(FIELDS)
+                    for key, tag in table.items():
+                        writer.writerow([key, "装轮", "双梁", "1", ""] if tag == "hidden1"
+                                        else [key, "不清楚", "不适用", "0", "遮挡"])
+            counts = score(root, out)
+            self.assertEqual(counts["action_agreement"], 2)
+            self.assertEqual(counts["same_judgment_matches_event"], 1)
+            self.assertEqual(counts["action_unknown_either"], 1)
+            (out/"A"/"A001"/"2.png").write_bytes(b"tampered")
+            with self.assertRaisesRegex(ValueError, "input changed"):
+                score(root, out)
+
     def test_calibration_uses_other_people_only(self):
         meta, signals = fixture()
         scores = {t: [v["clip"]+1, v["clip"]-2] for t, v in signals.items()}
