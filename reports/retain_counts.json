@@ -1,0 +1,2693 @@
+{
+ "alerts": {
+  "on_screen": {
+   "1": {
+    "anchored": {
+     "beats_hold": 24,
+     "mean": 32.58,
+     "median": 26.95,
+     "n": 138
+    },
+    "hold": {
+     "beats_hold": 0,
+     "mean": 15.9,
+     "median": 6.58,
+     "n": 138
+    },
+    "original": {
+     "beats_hold": 2,
+     "mean": 222.45,
+     "median": 208.23,
+     "n": 138
+    },
+    "velocity": {
+     "beats_hold": 70,
+     "mean": 15.78,
+     "median": 8.74,
+     "n": 138
+    }
+   },
+   "2": {
+    "anchored": {
+     "beats_hold": 22,
+     "mean": 49.79,
+     "median": 47.39,
+     "n": 126
+    },
+    "hold": {
+     "beats_hold": 0,
+     "mean": 25.3,
+     "median": 13.59,
+     "n": 126
+    },
+    "original": {
+     "beats_hold": 2,
+     "mean": 211.36,
+     "median": 191.67,
+     "n": 126
+    },
+    "velocity": {
+     "beats_hold": 56,
+     "mean": 35.37,
+     "median": 19.58,
+     "n": 126
+    }
+   },
+   "4": {
+    "anchored": {
+     "beats_hold": 16,
+     "mean": 71.8,
+     "median": 67.86,
+     "n": 112
+    },
+    "hold": {
+     "beats_hold": 0,
+     "mean": 37.14,
+     "median": 23.61,
+     "n": 112
+    },
+    "original": {
+     "beats_hold": 4,
+     "mean": 191.14,
+     "median": 177.06,
+     "n": 112
+    },
+    "velocity": {
+     "beats_hold": 30,
+     "mean": 64.5,
+     "median": 38.72,
+     "n": 112
+    }
+   }
+  },
+  "support": {
+   "0": 28,
+   "1": 36,
+   "2": 161
+  },
+  "warning": {
+   "auto": {
+    "arrival": {
+     "alerts": {
+      "anchored": {
+       "fp": 0,
+       "mse": 0.0785,
+       "tp": 0
+      },
+      "hold": {
+       "fp": 0,
+       "mse": 0.0939,
+       "tp": 0
+      },
+      "original": {
+       "fp": 3,
+       "mse": 0.1228,
+       "tp": 0
+      },
+      "velocity": {
+       "fp": 6,
+       "mse": 0.1243,
+       "tp": 0
+      }
+     },
+     "n": 86,
+     "positives": 8
+    },
+    "cover": {
+     "alerts": {
+      "anchored": {
+       "fp": 0,
+       "mse": 0.0225,
+       "tp": 0
+      },
+      "hold": {
+       "fp": 2,
+       "mse": 0.0543,
+       "tp": 0
+      },
+      "original": {
+       "fp": 2,
+       "mse": 0.0512,
+       "tp": 0
+      },
+      "velocity": {
+       "fp": 2,
+       "mse": 0.0524,
+       "tp": 0
+      }
+     },
+     "n": 62,
+     "positives": 1
+    },
+    "lost": {
+     "alerts": {
+      "anchored": {
+       "fp": 0,
+       "mse": 0.1743,
+       "tp": 0
+      },
+      "hold": {
+       "fp": 2,
+       "mse": 0.1942,
+       "tp": 0
+      },
+      "original": {
+       "fp": 2,
+       "mse": 0.1683,
+       "tp": 1
+      },
+      "velocity": {
+       "fp": 2,
+       "mse": 0.1884,
+       "tp": 1
+      }
+     },
+     "n": 65,
+     "positives": 11
+    },
+    "near": {
+     "alerts": {
+      "anchored": {
+       "fp": 8,
+       "mse": 0.244,
+       "tp": 12
+      },
+      "hold": {
+       "fp": 42,
+       "mse": 0.2206,
+       "tp": 52
+      },
+      "original": {
+       "fp": 8,
+       "mse": 0.365,
+       "tp": 1
+      },
+      "velocity": {
+       "fp": 30,
+       "mse": 0.2062,
+       "tp": 41
+      }
+     },
+     "n": 180,
+     "positives": 60
+    },
+    "tags": {
+     "cover": 1,
+     "other": 7,
+     "stable": 54,
+     "unknown": 3
+    }
+   },
+   "point": {
+    "arrival": {
+     "alerts": {
+      "anchored": {
+       "fp": 1,
+       "mse": 0.1224,
+       "tp": 1
+      },
+      "hold": {
+       "fp": 0,
+       "mse": 0.1213,
+       "tp": 0
+      },
+      "original": {
+       "fp": 8,
+       "mse": 0.1865,
+       "tp": 0
+      },
+      "velocity": {
+       "fp": 9,
+       "mse": 0.1548,
+       "tp": 2
+      }
+     },
+     "n": 90,
+     "positives": 10
+    },
+    "cover": {
+     "alerts": {
+      "anchored": {
+       "fp": 1,
+       "mse": 0.0279,
+       "tp": 0
+      },
+      "hold": {
+       "fp": 2,
+       "mse": 0.0645,
+       "tp": 0
+      },
+      "original": {
+       "fp": 5,
+       "mse": 0.0847,
+       "tp": 0
+      },
+      "velocity": {
+       "fp": 3,
+       "mse": 0.065,
+       "tp": 0
+      }
+     },
+     "n": 62,
+     "positives": 1
+    },
+    "lost": {
+     "alerts": {
+      "anchored": {
+       "fp": 1,
+       "mse": 0.1773,
+       "tp": 0
+      },
+      "hold": {
+       "fp": 2,
+       "mse": 0.1899,
+       "tp": 1
+      },
+      "original": {
+       "fp": 5,
+       "mse": 0.199,
+       "tp": 1
+      },
+      "velocity": {
+       "fp": 2,
+       "mse": 0.1736,
+       "tp": 2
+      }
+     },
+     "n": 65,
+     "positives": 11
+    },
+    "near": {
+     "alerts": {
+      "anchored": {
+       "fp": 5,
+       "mse": 0.2533,
+       "tp": 13
+      },
+      "hold": {
+       "fp": 36,
+       "mse": 0.2173,
+       "tp": 54
+      },
+      "original": {
+       "fp": 11,
+       "mse": 0.4011,
+       "tp": 1
+      },
+      "velocity": {
+       "fp": 27,
+       "mse": 0.1926,
+       "tp": 41
+      }
+     },
+     "n": 180,
+     "positives": 64
+    },
+    "tags": {
+     "cover": 1,
+     "other": 7,
+     "stable": 54,
+     "unknown": 3
+    }
+   }
+  },
+  "wrists": {
+   "1": {
+    "anchored": {
+     "beats_hold": 85,
+     "mean": 47.49,
+     "median": 34.54,
+     "n": 342
+    },
+    "hold": {
+     "beats_hold": 0,
+     "mean": 32.97,
+     "median": 13.27,
+     "n": 342
+    },
+    "original": {
+     "beats_hold": 10,
+     "mean": 246.21,
+     "median": 224.47,
+     "n": 342
+    },
+    "velocity": {
+     "beats_hold": 196,
+     "mean": 28.97,
+     "median": 11.09,
+     "n": 342
+    }
+   },
+   "2": {
+    "anchored": {
+     "beats_hold": 86,
+     "mean": 73.84,
+     "median": 55.07,
+     "n": 330
+    },
+    "hold": {
+     "beats_hold": 0,
+     "mean": 52.11,
+     "median": 23.49,
+     "n": 330
+    },
+    "original": {
+     "beats_hold": 12,
+     "mean": 232.74,
+     "median": 211.73,
+     "n": 330
+    },
+    "velocity": {
+     "beats_hold": 163,
+     "mean": 54.27,
+     "median": 24.36,
+     "n": 330
+    }
+   },
+   "4": {
+    "anchored": {
+     "beats_hold": 89,
+     "mean": 101.38,
+     "median": 81.1,
+     "n": 319
+    },
+    "hold": {
+     "beats_hold": 0,
+     "mean": 76.64,
+     "median": 44.15,
+     "n": 319
+    },
+    "original": {
+     "beats_hold": 16,
+     "mean": 227.68,
+     "median": 201.54,
+     "n": 319
+    },
+    "velocity": {
+     "beats_hold": 106,
+     "mean": 106.18,
+     "median": 55.18,
+     "n": 319
+    }
+   }
+  }
+ },
+ "cache": {
+  "auto": {
+   "short": {
+    "methods": {
+     "anchored": {
+      "changed_vs_quality": 7,
+      "p12": 16,
+      "p20": 16,
+      "p8": 14,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 13
+     },
+     "dense": {
+      "p12": 17,
+      "p20": 17,
+      "p8": 15,
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "without_dev": 14
+     },
+     "first": {
+      "changed_vs_quality": 21,
+      "p12": 10,
+      "p20": 10,
+      "p8": 9,
+      "vs_hold": {
+       "loss": 5,
+       "people_down": 4,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 6,
+       "people_down": 5,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 7
+     },
+     "fixed8": {
+      "changed_vs_quality": 19,
+      "p12": 13,
+      "p20": 15,
+      "p8": 11,
+      "vs_hold": {
+       "loss": 3,
+       "people_down": 3,
+       "people_tied": 11,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 3,
+       "people_down": 3,
+       "people_tied": 12,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 11
+     },
+     "future_tips": {
+      "changed_vs_quality": 14,
+      "p12": 13,
+      "p20": 13,
+      "p8": 11,
+      "vs_hold": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 13,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 3,
+       "people_down": 3,
+       "people_tied": 12,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 10
+     },
+     "hold": {
+      "changed_vs_quality": 9,
+      "p12": 15,
+      "p20": 16,
+      "p8": 13,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 12
+     },
+     "last": {
+      "changed_vs_quality": 19,
+      "p12": 15,
+      "p20": 15,
+      "p8": 13,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 13,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 12
+     },
+     "oracle": {
+      "changed_vs_quality": 16,
+      "p12": 16,
+      "p20": 17,
+      "p8": 15,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 13
+     },
+     "original": {
+      "changed_vs_quality": 5,
+      "p12": 15,
+      "p20": 15,
+      "p8": 13,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 13,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 12
+     },
+     "quality": {
+      "changed_vs_quality": 0,
+      "p12": 16,
+      "p20": 16,
+      "p8": 14,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 13
+     },
+     "velocity": {
+      "changed_vs_quality": 12,
+      "p12": 14,
+      "p20": 14,
+      "p8": 11,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 13,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 11
+     }
+    },
+    "n": 24,
+    "n_without_dev": 20,
+    "ref": "quality"
+   },
+   "switch": {
+    "methods": {
+     "anchored": {
+      "changed_vs_quality": 4,
+      "classes": {
+       "elsewhere": 4,
+       "old": 7
+      },
+      "p12": 7,
+      "p20": 7,
+      "p8": 5,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 5
+     },
+     "first": {
+      "changed_vs_quality": 7,
+      "classes": {
+       "elsewhere": 4,
+       "old": 7
+      },
+      "p12": 7,
+      "p20": 7,
+      "p8": 5,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 9,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 6
+     },
+     "fixed8": {
+      "changed_vs_quality": 11,
+      "classes": {
+       "elsewhere": 4,
+       "old": 7
+      },
+      "p12": 7,
+      "p20": 8,
+      "p8": 5,
+      "vs_hold": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 7,
+       "people_up": 2,
+       "win": 2
+      },
+      "vs_ref": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 8,
+       "people_up": 1,
+       "win": 1
+      },
+      "without_dev": 6
+     },
+     "future_tips": {
+      "changed_vs_quality": 1,
+      "classes": {
+       "elsewhere": 3,
+       "old": 8
+      },
+      "p12": 8,
+      "p20": 8,
+      "p8": 5,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 6
+     },
+     "hold": {
+      "changed_vs_quality": 4,
+      "classes": {
+       "elsewhere": 4,
+       "old": 7
+      },
+      "p12": 7,
+      "p20": 7,
+      "p8": 5,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 5
+     },
+     "last": {
+      "changed_vs_quality": 8,
+      "classes": {
+       "elsewhere": 4,
+       "new": 1,
+       "old": 6
+      },
+      "p12": 6,
+      "p20": 6,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 9,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 4
+     },
+     "oracle": {
+      "changed_vs_quality": 7,
+      "classes": {
+       "elsewhere": 2,
+       "old": 9
+      },
+      "p12": 9,
+      "p20": 9,
+      "p8": 8,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 9,
+       "people_up": 2,
+       "win": 2
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "without_dev": 7
+     },
+     "original": {
+      "changed_vs_quality": 1,
+      "classes": {
+       "elsewhere": 3,
+       "old": 8
+      },
+      "p12": 8,
+      "p20": 8,
+      "p8": 6,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 6
+     },
+     "quality": {
+      "changed_vs_quality": 0,
+      "classes": {
+       "elsewhere": 3,
+       "old": 8
+      },
+      "p12": 8,
+      "p20": 8,
+      "p8": 6,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 6
+     },
+     "velocity": {
+      "changed_vs_quality": 6,
+      "classes": {
+       "elsewhere": 3,
+       "old": 8
+      },
+      "p12": 8,
+      "p20": 8,
+      "p8": 7,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 6
+     }
+    },
+    "n": 11,
+    "n_without_dev": 9,
+    "ref": "quality"
+   }
+  },
+  "point": {
+   "short": {
+    "methods": {
+     "anchored": {
+      "changed_vs_quality": 6,
+      "p12": 20,
+      "p20": 20,
+      "p8": 19,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 13,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 16
+     },
+     "dense": {
+      "p12": 21,
+      "p20": 21,
+      "p8": 20,
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 13,
+       "people_up": 1,
+       "win": 1
+      },
+      "without_dev": 17
+     },
+     "first": {
+      "changed_vs_quality": 20,
+      "p12": 14,
+      "p20": 14,
+      "p8": 14,
+      "vs_hold": {
+       "loss": 6,
+       "people_down": 5,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 7,
+       "people_down": 6,
+       "people_tied": 9,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 10
+     },
+     "fixed8": {
+      "changed_vs_quality": 22,
+      "p12": 19,
+      "p20": 20,
+      "p8": 17,
+      "vs_hold": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 12,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 13,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 15
+     },
+     "future_tips": {
+      "changed_vs_quality": 13,
+      "p12": 18,
+      "p20": 18,
+      "p8": 17,
+      "vs_hold": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 13,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 3,
+       "people_down": 3,
+       "people_tied": 12,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 14
+     },
+     "hold": {
+      "changed_vs_quality": 14,
+      "p12": 20,
+      "p20": 21,
+      "p8": 18,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 16
+     },
+     "last": {
+      "changed_vs_quality": 18,
+      "p12": 19,
+      "p20": 19,
+      "p8": 17,
+      "vs_hold": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 12,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 2,
+       "people_down": 2,
+       "people_tied": 13,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 15
+     },
+     "oracle": {
+      "changed_vs_quality": 14,
+      "p12": 21,
+      "p20": 22,
+      "p8": 20,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 17
+     },
+     "original": {
+      "changed_vs_quality": 5,
+      "p12": 21,
+      "p20": 21,
+      "p8": 18,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 17
+     },
+     "quality": {
+      "changed_vs_quality": 0,
+      "p12": 21,
+      "p20": 21,
+      "p8": 18,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 14,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 17
+     },
+     "velocity": {
+      "changed_vs_quality": 11,
+      "p12": 20,
+      "p20": 20,
+      "p8": 17,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 15,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 14,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 16
+     }
+    },
+    "n": 24,
+    "n_without_dev": 20,
+    "ref": "quality"
+   },
+   "switch": {
+    "methods": {
+     "anchored": {
+      "changed_vs_quality": 2,
+      "classes": {
+       "elsewhere": 6,
+       "new": 1,
+       "old": 4
+      },
+      "p12": 4,
+      "p20": 5,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 3
+     },
+     "first": {
+      "changed_vs_quality": 8,
+      "classes": {
+       "elsewhere": 5,
+       "new": 2,
+       "old": 4
+      },
+      "p12": 4,
+      "p20": 5,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 3
+     },
+     "fixed8": {
+      "changed_vs_quality": 11,
+      "classes": {
+       "elsewhere": 4,
+       "old": 7
+      },
+      "p12": 7,
+      "p20": 7,
+      "p8": 6,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 8,
+       "people_up": 3,
+       "win": 3
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 8,
+       "people_up": 3,
+       "win": 3
+      },
+      "without_dev": 6
+     },
+     "future_tips": {
+      "changed_vs_quality": 4,
+      "classes": {
+       "elsewhere": 6,
+       "new": 1,
+       "old": 4
+      },
+      "p12": 4,
+      "p20": 5,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 3
+     },
+     "hold": {
+      "changed_vs_quality": 3,
+      "classes": {
+       "elsewhere": 5,
+       "new": 2,
+       "old": 4
+      },
+      "p12": 4,
+      "p20": 5,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 3
+     },
+     "last": {
+      "changed_vs_quality": 7,
+      "classes": {
+       "elsewhere": 8,
+       "old": 3
+      },
+      "p12": 3,
+      "p20": 5,
+      "p8": 3,
+      "vs_hold": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 1,
+       "people_down": 1,
+       "people_tied": 10,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 3
+     },
+     "oracle": {
+      "changed_vs_quality": 10,
+      "classes": {
+       "elsewhere": 2,
+       "old": 9
+      },
+      "p12": 9,
+      "p20": 9,
+      "p8": 8,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 6,
+       "people_up": 5,
+       "win": 5
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 6,
+       "people_up": 5,
+       "win": 5
+      },
+      "without_dev": 7
+     },
+     "original": {
+      "changed_vs_quality": 2,
+      "classes": {
+       "elsewhere": 5,
+       "new": 1,
+       "old": 5
+      },
+      "p12": 5,
+      "p20": 6,
+      "p8": 5,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "without_dev": 4
+     },
+     "quality": {
+      "changed_vs_quality": 0,
+      "classes": {
+       "elsewhere": 6,
+       "new": 1,
+       "old": 4
+      },
+      "p12": 4,
+      "p20": 5,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 11,
+       "people_up": 0,
+       "win": 0
+      },
+      "without_dev": 3
+     },
+     "velocity": {
+      "changed_vs_quality": 5,
+      "classes": {
+       "elsewhere": 4,
+       "new": 2,
+       "old": 5
+      },
+      "p12": 5,
+      "p20": 5,
+      "p8": 4,
+      "vs_hold": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "vs_ref": {
+       "loss": 0,
+       "people_down": 0,
+       "people_tied": 10,
+       "people_up": 1,
+       "win": 1
+      },
+      "without_dev": 4
+     }
+    },
+    "n": 11,
+    "n_without_dev": 9,
+    "ref": "quality"
+   }
+  }
+ },
+ "candidates": 182,
+ "controls": {
+  "0": {
+   "lk": {
+    "both": 3,
+    "end": 6,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 8,
+    "old": 4,
+    "win": 0,
+    "wrong_old": 3
+   },
+   "static": {
+    "both": 0,
+    "end": 5,
+    "loss": 1,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 7,
+    "old": 1,
+    "win": 0,
+    "wrong_old": 4
+   },
+   "tracker": {
+    "both": 4,
+    "end": 7,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 9,
+    "old": 7,
+    "win": 1,
+    "wrong_old": 2
+   }
+  },
+  "12": {
+   "lk": {
+    "both": 2,
+    "end": 7,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 9,
+    "old": 3,
+    "win": 1,
+    "wrong_old": 1
+   },
+   "static": {
+    "both": 0,
+    "end": 6,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 8,
+    "old": 1,
+    "win": 0,
+    "wrong_old": 2
+   },
+   "tracker": {
+    "both": 5,
+    "end": 7,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 9,
+    "old": 6,
+    "win": 1,
+    "wrong_old": 1
+   }
+  },
+  "16": {
+   "lk": {
+    "both": 1,
+    "end": 7,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 9,
+    "old": 2,
+    "win": 1,
+    "wrong_old": 1
+   },
+   "static": {
+    "both": 0,
+    "end": 6,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 8,
+    "old": 1,
+    "win": 0,
+    "wrong_old": 2
+   },
+   "tracker": {
+    "both": 5,
+    "end": 7,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 9,
+    "old": 6,
+    "win": 1,
+    "wrong_old": 1
+   }
+  },
+  "4": {
+   "lk": {
+    "both": 1,
+    "end": 6,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 8,
+    "old": 2,
+    "win": 0,
+    "wrong_old": 3
+   },
+   "static": {
+    "both": 0,
+    "end": 6,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 8,
+    "old": 1,
+    "win": 0,
+    "wrong_old": 3
+   },
+   "tracker": {
+    "both": 5,
+    "end": 8,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 10,
+    "old": 8,
+    "win": 2,
+    "wrong_old": 0
+   }
+  },
+  "8": {
+   "lk": {
+    "both": 2,
+    "end": 7,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 9,
+    "old": 4,
+    "win": 1,
+    "wrong_old": 1
+   },
+   "static": {
+    "both": 0,
+    "end": 6,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 8,
+    "old": 1,
+    "win": 0,
+    "wrong_old": 2
+   },
+   "tracker": {
+    "both": 5,
+    "end": 8,
+    "loss": 0,
+    "n_end": 13,
+    "n_new": 14,
+    "n_old": 11,
+    "new": 10,
+    "old": 7,
+    "win": 2,
+    "wrong_old": 0
+   }
+  }
+ },
+ "failures": {
+  "exclude_fixed8": {
+   "candidate_missing": 2,
+   "correct_start_missed_end": 2,
+   "hit": 25,
+   "recoverable_by_reranking": 2,
+   "wrong_start_no_track_hits": 1
+  },
+  "exclude_quality": {
+   "candidate_missing": 2,
+   "correct_start_missed_end": 2,
+   "hit": 24,
+   "recoverable_by_reranking": 3,
+   "wrong_start_no_track_hits": 1
+  },
+  "fingers": {
+   "candidate_missing": 2,
+   "correct_start_missed_end": 1,
+   "hit": 20,
+   "recoverable_by_reranking": 7,
+   "wrong_start_no_track_hits": 2
+  },
+  "joint": {
+   "candidate_missing": 2,
+   "correct_start_missed_end": 2,
+   "hit": 23,
+   "recoverable_by_reranking": 4,
+   "wrong_start_no_track_hits": 1
+  }
+ },
+ "people": 15,
+ "radius": 12,
+ "reference": {
+  "dense": {
+   "fingers": 20,
+   "glm": 8,
+   "hand": 16,
+   "joint": 23,
+   "point": 29,
+   "ring": 20
+  },
+  "eligible": {
+   "coverage": 30,
+   "fingers": 21,
+   "glm": 8,
+   "hand": 16,
+   "joint": 25,
+   "late": 24,
+   "pinch_device": 22,
+   "pinch_rgb": 23,
+   "relative": 25,
+   "ring": 21
+  },
+  "source": {
+   "coverage": 40,
+   "fingers": 29,
+   "glm": 13,
+   "hand": 24,
+   "joint": 34,
+   "late": 33,
+   "pinch_device": 29,
+   "pinch_rgb": 32,
+   "relative": 34,
+   "ring": 30
+  }
+ },
+ "replica_max_px": 24.98939,
+ "selections": {
+  "dense": {
+   "all": {
+    "hits": {
+     "exclude_anchored": 24,
+     "exclude_fixed8": 25,
+     "exclude_hold": 24,
+     "exclude_original": 24,
+     "exclude_quality": 24,
+     "exclude_velocity": 24,
+     "fingers": 20,
+     "joint": 23,
+     "late": 22,
+     "oracle": 27,
+     "patch": 19,
+     "patch_pinch_device": 22,
+     "patch_pinch_rgb": 22,
+     "pinch_device": 20,
+     "pinch_rgb": 20,
+     "relative": 23,
+     "ring": 20
+    },
+    "n": 32
+   },
+   "nine": {
+    "hits": {
+     "exclude_anchored": 5,
+     "exclude_fixed8": 6,
+     "exclude_hold": 5,
+     "exclude_original": 5,
+     "exclude_quality": 5,
+     "exclude_velocity": 5,
+     "fingers": 0,
+     "joint": 4,
+     "late": 5,
+     "oracle": 7,
+     "patch": 4,
+     "patch_pinch_device": 3,
+     "patch_pinch_rgb": 5,
+     "pinch_device": 1,
+     "pinch_rgb": 5,
+     "relative": 5,
+     "ring": 3
+    },
+    "n": 9
+   },
+   "other_people": {
+    "hits": {
+     "exclude_anchored": 15,
+     "exclude_fixed8": 15,
+     "exclude_hold": 15,
+     "exclude_original": 15,
+     "exclude_quality": 15,
+     "exclude_velocity": 15,
+     "fingers": 15,
+     "joint": 15,
+     "late": 14,
+     "oracle": 15,
+     "patch": 12,
+     "patch_pinch_device": 15,
+     "patch_pinch_rgb": 13,
+     "pinch_device": 15,
+     "pinch_rgb": 11,
+     "relative": 14,
+     "ring": 14
+    },
+    "n": 17
+   },
+   "others": {
+    "hits": {
+     "exclude_anchored": 19,
+     "exclude_fixed8": 19,
+     "exclude_hold": 19,
+     "exclude_original": 19,
+     "exclude_quality": 19,
+     "exclude_velocity": 19,
+     "fingers": 20,
+     "joint": 19,
+     "late": 17,
+     "oracle": 20,
+     "patch": 15,
+     "patch_pinch_device": 19,
+     "patch_pinch_rgb": 17,
+     "pinch_device": 19,
+     "pinch_rgb": 15,
+     "relative": 18,
+     "ring": 17
+    },
+    "n": 23
+   },
+   "thresholds": {
+    "exclude_anchored": [
+     21,
+     24,
+     24
+    ],
+    "exclude_fixed8": [
+     22,
+     25,
+     25
+    ],
+    "exclude_hold": [
+     21,
+     24,
+     24
+    ],
+    "exclude_original": [
+     21,
+     24,
+     24
+    ],
+    "exclude_quality": [
+     21,
+     24,
+     24
+    ],
+    "exclude_velocity": [
+     21,
+     24,
+     24
+    ],
+    "fingers": [
+     19,
+     20,
+     20
+    ],
+    "joint": [
+     20,
+     23,
+     23
+    ],
+    "late": [
+     19,
+     22,
+     22
+    ],
+    "oracle": [
+     24,
+     27,
+     27
+    ],
+    "patch": [
+     16,
+     19,
+     19
+    ],
+    "patch_pinch_device": [
+     19,
+     22,
+     22
+    ],
+    "patch_pinch_rgb": [
+     19,
+     22,
+     22
+    ],
+    "pinch_device": [
+     19,
+     20,
+     20
+    ],
+    "pinch_rgb": [
+     17,
+     20,
+     20
+    ],
+    "relative": [
+     20,
+     23,
+     23
+    ],
+    "ring": [
+     17,
+     20,
+     20
+    ]
+   },
+   "without_dev": {
+    "hits": {
+     "exclude_anchored": 19,
+     "exclude_fixed8": 20,
+     "exclude_hold": 19,
+     "exclude_original": 19,
+     "exclude_quality": 19,
+     "exclude_velocity": 19,
+     "fingers": 18,
+     "joint": 19,
+     "late": 18,
+     "oracle": 22,
+     "patch": 14,
+     "patch_pinch_device": 19,
+     "patch_pinch_rgb": 18,
+     "pinch_device": 18,
+     "pinch_rgb": 16,
+     "relative": 19,
+     "ring": 16
+    },
+    "n": 27
+   }
+  },
+  "start": {
+   "all": {
+    "hits": {
+     "exclude_anchored": 35,
+     "exclude_fixed8": 36,
+     "exclude_hold": 35,
+     "exclude_original": 35,
+     "exclude_quality": 35,
+     "exclude_velocity": 35,
+     "fingers": 29,
+     "joint": 34,
+     "late": 33,
+     "patch": 29,
+     "patch_pinch_device": 32,
+     "patch_pinch_rgb": 33,
+     "pinch_device": 29,
+     "pinch_rgb": 32,
+     "relative": 34,
+     "ring": 30
+    },
+    "n": 44
+   },
+   "nine": {
+    "hits": {
+     "exclude_anchored": 6,
+     "exclude_fixed8": 7,
+     "exclude_hold": 6,
+     "exclude_original": 6,
+     "exclude_quality": 6,
+     "exclude_velocity": 6,
+     "fingers": 0,
+     "joint": 5,
+     "late": 6,
+     "patch": 5,
+     "patch_pinch_device": 3,
+     "patch_pinch_rgb": 6,
+     "pinch_device": 2,
+     "pinch_rgb": 7,
+     "relative": 6,
+     "ring": 4
+    },
+    "n": 9
+   },
+   "other_people": {
+    "hits": {
+     "exclude_anchored": 21,
+     "exclude_fixed8": 21,
+     "exclude_hold": 21,
+     "exclude_original": 21,
+     "exclude_quality": 21,
+     "exclude_velocity": 21,
+     "fingers": 21,
+     "joint": 21,
+     "late": 20,
+     "patch": 17,
+     "patch_pinch_device": 21,
+     "patch_pinch_rgb": 19,
+     "pinch_device": 20,
+     "pinch_rgb": 17,
+     "relative": 20,
+     "ring": 19
+    },
+    "n": 23
+   },
+   "others": {
+    "hits": {
+     "exclude_anchored": 29,
+     "exclude_fixed8": 29,
+     "exclude_hold": 29,
+     "exclude_original": 29,
+     "exclude_quality": 29,
+     "exclude_velocity": 29,
+     "fingers": 29,
+     "joint": 29,
+     "late": 27,
+     "patch": 24,
+     "patch_pinch_device": 29,
+     "patch_pinch_rgb": 27,
+     "pinch_device": 27,
+     "pinch_rgb": 25,
+     "relative": 28,
+     "ring": 26
+    },
+    "n": 35
+   },
+   "thresholds": {
+    "exclude_anchored": [
+     34,
+     35,
+     36
+    ],
+    "exclude_fixed8": [
+     35,
+     36,
+     37
+    ],
+    "exclude_hold": [
+     34,
+     35,
+     36
+    ],
+    "exclude_original": [
+     34,
+     35,
+     36
+    ],
+    "exclude_quality": [
+     34,
+     35,
+     36
+    ],
+    "exclude_velocity": [
+     34,
+     35,
+     36
+    ],
+    "fingers": [
+     28,
+     29,
+     30
+    ],
+    "joint": [
+     33,
+     34,
+     35
+    ],
+    "late": [
+     32,
+     33,
+     33
+    ],
+    "patch": [
+     28,
+     29,
+     30
+    ],
+    "patch_pinch_device": [
+     31,
+     32,
+     33
+    ],
+    "patch_pinch_rgb": [
+     32,
+     33,
+     34
+    ],
+    "pinch_device": [
+     28,
+     29,
+     29
+    ],
+    "pinch_rgb": [
+     31,
+     32,
+     32
+    ],
+    "relative": [
+     33,
+     34,
+     35
+    ],
+    "ring": [
+     29,
+     30,
+     31
+    ]
+   },
+   "without_dev": {
+    "hits": {
+     "exclude_anchored": 29,
+     "exclude_fixed8": 30,
+     "exclude_hold": 29,
+     "exclude_original": 29,
+     "exclude_quality": 29,
+     "exclude_velocity": 29,
+     "fingers": 27,
+     "joint": 29,
+     "late": 28,
+     "patch": 23,
+     "patch_pinch_device": 28,
+     "patch_pinch_rgb": 28,
+     "pinch_device": 27,
+     "pinch_rgb": 27,
+     "relative": 29,
+     "ring": 25
+    },
+    "n": 38
+   }
+  }
+ },
+ "switch": {
+  "fingers": {
+   "all": {
+    "methods": {
+     "anchored": {
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "p12": 8
+     },
+     "fixed8": {
+      "changed": 2,
+      "fallback": 0,
+      "matched": 7,
+      "p12": 7
+     },
+     "hold": {
+      "changed": 3,
+      "fallback": 0,
+      "matched": 7,
+      "p12": 8
+     },
+     "original": {
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "p12": 8
+     },
+     "quality": {
+      "changed": 3,
+      "fallback": 0,
+      "matched": 9,
+      "p12": 8
+     },
+     "reverse": {
+      "p12": 4
+     },
+     "top": {
+      "p12": 6
+     },
+     "velocity": {
+      "changed": 3,
+      "fallback": 1,
+      "matched": 10,
+      "p12": 8
+     }
+    },
+    "n": 14
+   },
+   "dual": {
+    "methods": {
+     "anchored": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 10,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "fixed8": {
+      "both": 5,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 9,
+      "p12": 5,
+      "picked_old_for_new": 1
+     },
+     "given_old": {
+      "both": 6,
+      "changed": 3,
+      "fallback": 0,
+      "matched": 10,
+      "old_hits": 10,
+      "p12": 6,
+      "picked_old_for_new": 0
+     },
+     "hold": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 10,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "original": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 9,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "quality": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 9,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "reverse": {
+      "both": 2,
+      "old_hits": 3,
+      "p12": 3,
+      "picked_old_for_new": 4
+     },
+     "top": {
+      "both": 4,
+      "old_hits": 4,
+      "p12": 4,
+      "picked_old_for_new": 3
+     },
+     "velocity": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 7,
+      "old_hits": 10,
+      "p12": 6,
+      "picked_old_for_new": 1
+     }
+    },
+    "n": 10
+   },
+   "forced_pair": {
+    "n": 10,
+    "prefer_new": 5
+   },
+   "known": {
+    "methods": {
+     "anchored": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 11,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "fixed8": {
+      "both": 5,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 7,
+      "old_hits": 10,
+      "p12": 5,
+      "picked_old_for_new": 1
+     },
+     "given_old": {
+      "both": 6,
+      "changed": 3,
+      "fallback": 0,
+      "matched": 11,
+      "old_hits": 11,
+      "p12": 6,
+      "picked_old_for_new": 0
+     },
+     "hold": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 11,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "original": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 10,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "quality": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 10,
+      "p12": 6,
+      "picked_old_for_new": 1
+     },
+     "reverse": {
+      "both": 2,
+      "old_hits": 3,
+      "p12": 3,
+      "picked_old_for_new": 5
+     },
+     "top": {
+      "both": 4,
+      "old_hits": 5,
+      "p12": 4,
+      "picked_old_for_new": 3
+     },
+     "velocity": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 11,
+      "p12": 6,
+      "picked_old_for_new": 1
+     }
+    },
+    "n": 11
+   },
+   "other": {
+    "methods": {
+     "anchored": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 4,
+      "old_hits": 9,
+      "p12": 4,
+      "picked_old_for_new": 1
+     },
+     "fixed8": {
+      "both": 4,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 8,
+      "p12": 4,
+      "picked_old_for_new": 0
+     },
+     "given_old": {
+      "both": 4,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 9,
+      "old_hits": 9,
+      "p12": 4,
+      "picked_old_for_new": 0
+     },
+     "hold": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 4,
+      "old_hits": 9,
+      "p12": 4,
+      "picked_old_for_new": 1
+     },
+     "original": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 8,
+      "p12": 4,
+      "picked_old_for_new": 1
+     },
+     "quality": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 8,
+      "p12": 4,
+      "picked_old_for_new": 1
+     },
+     "reverse": {
+      "both": 0,
+      "old_hits": 1,
+      "p12": 1,
+      "picked_old_for_new": 5
+     },
+     "top": {
+      "both": 4,
+      "old_hits": 5,
+      "p12": 4,
+      "picked_old_for_new": 1
+     },
+     "velocity": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 9,
+      "p12": 4,
+      "picked_old_for_new": 1
+     }
+    },
+    "n": 9
+   }
+  },
+  "joint": {
+   "all": {
+    "methods": {
+     "anchored": {
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "p12": 9
+     },
+     "fixed8": {
+      "changed": 3,
+      "fallback": 0,
+      "matched": 7,
+      "p12": 10
+     },
+     "hold": {
+      "changed": 2,
+      "fallback": 0,
+      "matched": 7,
+      "p12": 9
+     },
+     "original": {
+      "changed": 1,
+      "fallback": 0,
+      "matched": 8,
+      "p12": 9
+     },
+     "quality": {
+      "changed": 2,
+      "fallback": 0,
+      "matched": 9,
+      "p12": 9
+     },
+     "reverse": {
+      "p12": 5
+     },
+     "top": {
+      "p12": 8
+     },
+     "velocity": {
+      "changed": 3,
+      "fallback": 1,
+      "matched": 10,
+      "p12": 9
+     }
+    },
+    "n": 14
+   },
+   "dual": {
+    "methods": {
+     "anchored": {
+      "both": 7,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 10,
+      "p12": 7,
+      "picked_old_for_new": 1
+     },
+     "fixed8": {
+      "both": 7,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 9,
+      "p12": 8,
+      "picked_old_for_new": 0
+     },
+     "given_old": {
+      "both": 8,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 10,
+      "old_hits": 10,
+      "p12": 8,
+      "picked_old_for_new": 0
+     },
+     "hold": {
+      "both": 7,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 10,
+      "p12": 7,
+      "picked_old_for_new": 1
+     },
+     "original": {
+      "both": 6,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 9,
+      "p12": 7,
+      "picked_old_for_new": 1
+     },
+     "quality": {
+      "both": 6,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 9,
+      "p12": 7,
+      "picked_old_for_new": 1
+     },
+     "reverse": {
+      "both": 2,
+      "old_hits": 2,
+      "p12": 4,
+      "picked_old_for_new": 6
+     },
+     "top": {
+      "both": 6,
+      "old_hits": 6,
+      "p12": 6,
+      "picked_old_for_new": 2
+     },
+     "velocity": {
+      "both": 7,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 7,
+      "old_hits": 10,
+      "p12": 7,
+      "picked_old_for_new": 1
+     }
+    },
+    "n": 10
+   },
+   "forced_pair": {
+    "n": 10,
+    "prefer_new": 8
+   },
+   "known": {
+    "methods": {
+     "anchored": {
+      "both": 7,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 11,
+      "p12": 7,
+      "picked_old_for_new": 2
+     },
+     "fixed8": {
+      "both": 7,
+      "changed": 3,
+      "fallback": 0,
+      "matched": 7,
+      "old_hits": 10,
+      "p12": 8,
+      "picked_old_for_new": 0
+     },
+     "given_old": {
+      "both": 8,
+      "changed": 3,
+      "fallback": 0,
+      "matched": 11,
+      "old_hits": 11,
+      "p12": 8,
+      "picked_old_for_new": 0
+     },
+     "hold": {
+      "both": 7,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 11,
+      "p12": 7,
+      "picked_old_for_new": 2
+     },
+     "original": {
+      "both": 6,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 10,
+      "p12": 7,
+      "picked_old_for_new": 2
+     },
+     "quality": {
+      "both": 6,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 10,
+      "p12": 7,
+      "picked_old_for_new": 2
+     },
+     "reverse": {
+      "both": 2,
+      "old_hits": 3,
+      "p12": 4,
+      "picked_old_for_new": 6
+     },
+     "top": {
+      "both": 6,
+      "old_hits": 6,
+      "p12": 6,
+      "picked_old_for_new": 3
+     },
+     "velocity": {
+      "both": 7,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 8,
+      "old_hits": 11,
+      "p12": 7,
+      "picked_old_for_new": 1
+     }
+    },
+    "n": 11
+   },
+   "other": {
+    "methods": {
+     "anchored": {
+      "both": 5,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 4,
+      "old_hits": 9,
+      "p12": 5,
+      "picked_old_for_new": 2
+     },
+     "fixed8": {
+      "both": 5,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 8,
+      "p12": 6,
+      "picked_old_for_new": 0
+     },
+     "given_old": {
+      "both": 6,
+      "changed": 2,
+      "fallback": 0,
+      "matched": 9,
+      "old_hits": 9,
+      "p12": 6,
+      "picked_old_for_new": 0
+     },
+     "hold": {
+      "both": 5,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 4,
+      "old_hits": 9,
+      "p12": 5,
+      "picked_old_for_new": 2
+     },
+     "original": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 8,
+      "p12": 5,
+      "picked_old_for_new": 2
+     },
+     "quality": {
+      "both": 4,
+      "changed": 0,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 8,
+      "p12": 5,
+      "picked_old_for_new": 2
+     },
+     "reverse": {
+      "both": 1,
+      "old_hits": 2,
+      "p12": 3,
+      "picked_old_for_new": 5
+     },
+     "top": {
+      "both": 5,
+      "old_hits": 5,
+      "p12": 5,
+      "picked_old_for_new": 2
+     },
+     "velocity": {
+      "both": 5,
+      "changed": 1,
+      "fallback": 0,
+      "matched": 6,
+      "old_hits": 9,
+      "p12": 5,
+      "picked_old_for_new": 1
+     }
+    },
+    "n": 9
+   }
+  }
+ },
+ "threshold_order": [
+  8,
+  12,
+  20
+ ],
+ "vs_fingers": {
+  "exclude_fixed8": {
+   "dense": {
+    "loss": 1,
+    "people_down": 1,
+    "people_tied": 9,
+    "people_up": 5,
+    "win": 6
+   },
+   "start": {
+    "loss": 1,
+    "people_down": 1,
+    "people_tied": 8,
+    "people_up": 6,
+    "win": 8
+   }
+  },
+  "exclude_quality": {
+   "dense": {
+    "loss": 1,
+    "people_down": 1,
+    "people_tied": 10,
+    "people_up": 4,
+    "win": 5
+   },
+   "start": {
+    "loss": 1,
+    "people_down": 1,
+    "people_tied": 9,
+    "people_up": 5,
+    "win": 7
+   }
+  },
+  "fingers": {
+   "dense": {
+    "loss": 0,
+    "people_down": 0,
+    "people_tied": 15,
+    "people_up": 0,
+    "win": 0
+   },
+   "start": {
+    "loss": 0,
+    "people_down": 0,
+    "people_tied": 15,
+    "people_up": 0,
+    "win": 0
+   }
+  },
+  "joint": {
+   "dense": {
+    "loss": 1,
+    "people_down": 1,
+    "people_tied": 11,
+    "people_up": 3,
+    "win": 4
+   },
+   "start": {
+    "loss": 1,
+    "people_down": 1,
+    "people_tied": 9,
+    "people_up": 5,
+    "win": 6
+   }
+  }
+ },
+ "windows": 45
+}
