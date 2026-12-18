@@ -7,6 +7,16 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/binding_glm.py
+!/binding_box.py
+!/binding_views.py
+!/binding_rgb.py
+!/binding_score.py
+!/binding_zh.py
+!/binding_shift.py
+!/test_binding.py
+!/reports/binding.md
+!/reports/binding_counts.json
 !/agent.py
 !/kit_audit.py
 !/kit_frames.py
