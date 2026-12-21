@@ -2718,6 +2718,384 @@
     }
    }
   },
+  "interventions": {
+   "reverse_all": {
+    "axis": {
+     "abstain": 16,
+     "all_ok": 0,
+     "correct": 26,
+     "estimated": 0,
+     "front": 15,
+     "hit": 3,
+     "joint": 0,
+     "missing": 6,
+     "reverse": 0,
+     "used": 34,
+     "wrong": 3
+    },
+    "baseline": {
+     "abstain": 15,
+     "all_ok": 0,
+     "correct": 26,
+     "estimated": 0,
+     "front": 16,
+     "hit": 4,
+     "joint": 0,
+     "missing": 9,
+     "reverse": 0,
+     "used": 0,
+     "wrong": 3
+    },
+    "clear_p": {
+     "abstain": 15,
+     "all_ok": 0,
+     "correct": 26,
+     "estimated": 0,
+     "front": 16,
+     "hit": 4,
+     "joint": 0,
+     "missing": 9,
+     "reverse": 0,
+     "used": 36,
+     "wrong": 3
+    },
+    "clear_q": {
+     "abstain": 15,
+     "all_ok": 0,
+     "correct": 26,
+     "estimated": 0,
+     "front": 16,
+     "hit": 4,
+     "joint": 0,
+     "missing": 9,
+     "reverse": 0,
+     "used": 9,
+     "wrong": 3
+    },
+    "clips": 11,
+    "p": {
+     "abstain": 15,
+     "all_ok": 0,
+     "correct": 26,
+     "estimated": 5,
+     "front": 16,
+     "hit": 4,
+     "joint": 0,
+     "missing": 9,
+     "reverse": 0,
+     "used": 41,
+     "wrong": 3
+    },
+    "pq": {
+     "abstain": 13,
+     "all_ok": 4,
+     "correct": 32,
+     "estimated": 32,
+     "front": 20,
+     "hit": 9,
+     "joint": 4,
+     "missing": 9,
+     "reverse": 0,
+     "used": 77,
+     "wrong": 0
+    },
+    "q": {
+     "abstain": 13,
+     "all_ok": 3,
+     "correct": 31,
+     "estimated": 27,
+     "front": 20,
+     "hit": 8,
+     "joint": 3,
+     "missing": 9,
+     "reverse": 0,
+     "used": 36,
+     "wrong": 1
+    }
+   },
+   "reverse_full": {
+    "axis": {
+     "abstain": 2,
+     "all_ok": 0,
+     "correct": 11,
+     "estimated": 0,
+     "front": 5,
+     "hit": 3,
+     "joint": 0,
+     "missing": 0,
+     "reverse": 0,
+     "used": 15,
+     "wrong": 3
+    },
+    "baseline": {
+     "abstain": 2,
+     "all_ok": 0,
+     "correct": 11,
+     "estimated": 0,
+     "front": 5,
+     "hit": 3,
+     "joint": 0,
+     "missing": 0,
+     "reverse": 0,
+     "used": 0,
+     "wrong": 3
+    },
+    "clear_p": {
+     "abstain": 2,
+     "all_ok": 0,
+     "correct": 11,
+     "estimated": 0,
+     "front": 5,
+     "hit": 3,
+     "joint": 0,
+     "missing": 0,
+     "reverse": 0,
+     "used": 13,
+     "wrong": 3
+    },
+    "clear_q": {
+     "abstain": 2,
+     "all_ok": 0,
+     "correct": 11,
+     "estimated": 0,
+     "front": 5,
+     "hit": 3,
+     "joint": 0,
+     "missing": 0,
+     "reverse": 0,
+     "used": 3,
+     "wrong": 3
+    },
+    "clips": 4,
+    "p": {
+     "abstain": 2,
+     "all_ok": 0,
+     "correct": 11,
+     "estimated": 3,
+     "front": 5,
+     "hit": 3,
+     "joint": 0,
+     "missing": 0,
+     "reverse": 0,
+     "used": 16,
+     "wrong": 3
+    },
+    "pq": {
+     "abstain": 0,
+     "all_ok": 4,
+     "correct": 16,
+     "estimated": 16,
+     "front": 8,
+     "hit": 8,
+     "joint": 4,
+     "missing": 0,
+     "reverse": 0,
+     "used": 32,
+     "wrong": 0
+    },
+    "q": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 15,
+     "estimated": 13,
+     "front": 8,
+     "hit": 7,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 16,
+     "wrong": 1
+    }
+   },
+   "same_all": {
+    "axis": {
+     "abstain": 2,
+     "all_ok": 3,
+     "correct": 17,
+     "estimated": 0,
+     "front": 10,
+     "hit": 7,
+     "joint": 3,
+     "missing": 1,
+     "reverse": 0,
+     "used": 18,
+     "wrong": 1
+    },
+    "baseline": {
+     "abstain": 3,
+     "all_ok": 3,
+     "correct": 16,
+     "estimated": 0,
+     "front": 9,
+     "hit": 7,
+     "joint": 3,
+     "missing": 3,
+     "reverse": 0,
+     "used": 0,
+     "wrong": 0
+    },
+    "clear_p": {
+     "abstain": 3,
+     "all_ok": 3,
+     "correct": 16,
+     "estimated": 0,
+     "front": 9,
+     "hit": 7,
+     "joint": 3,
+     "missing": 3,
+     "reverse": 0,
+     "used": 17,
+     "wrong": 0
+    },
+    "clear_q": {
+     "abstain": 3,
+     "all_ok": 3,
+     "correct": 17,
+     "estimated": 0,
+     "front": 9,
+     "hit": 7,
+     "joint": 3,
+     "missing": 3,
+     "reverse": 0,
+     "used": 5,
+     "wrong": 0
+    },
+    "clips": 5,
+    "p": {
+     "abstain": 3,
+     "all_ok": 3,
+     "correct": 16,
+     "estimated": 3,
+     "front": 9,
+     "hit": 7,
+     "joint": 3,
+     "missing": 3,
+     "reverse": 0,
+     "used": 20,
+     "wrong": 0
+    },
+    "pq": {
+     "abstain": 3,
+     "all_ok": 2,
+     "correct": 16,
+     "estimated": 17,
+     "front": 8,
+     "hit": 6,
+     "joint": 2,
+     "missing": 3,
+     "reverse": 0,
+     "used": 39,
+     "wrong": 1
+    },
+    "q": {
+     "abstain": 3,
+     "all_ok": 3,
+     "correct": 17,
+     "estimated": 14,
+     "front": 9,
+     "hit": 7,
+     "joint": 3,
+     "missing": 3,
+     "reverse": 0,
+     "used": 19,
+     "wrong": 0
+    }
+   },
+   "same_full": {
+    "axis": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 12,
+     "estimated": 0,
+     "front": 6,
+     "hit": 6,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 11,
+     "wrong": 0
+    },
+    "baseline": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 12,
+     "estimated": 0,
+     "front": 6,
+     "hit": 6,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 0,
+     "wrong": 0
+    },
+    "clear_p": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 12,
+     "estimated": 0,
+     "front": 6,
+     "hit": 6,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 11,
+     "wrong": 0
+    },
+    "clear_q": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 12,
+     "estimated": 0,
+     "front": 6,
+     "hit": 6,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 2,
+     "wrong": 0
+    },
+    "clips": 3,
+    "p": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 12,
+     "estimated": 1,
+     "front": 6,
+     "hit": 6,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 12,
+     "wrong": 0
+    },
+    "pq": {
+     "abstain": 0,
+     "all_ok": 2,
+     "correct": 11,
+     "estimated": 10,
+     "front": 5,
+     "hit": 5,
+     "joint": 2,
+     "missing": 0,
+     "reverse": 0,
+     "used": 23,
+     "wrong": 1
+    },
+    "q": {
+     "abstain": 0,
+     "all_ok": 3,
+     "correct": 12,
+     "estimated": 9,
+     "front": 6,
+     "hit": 6,
+     "joint": 3,
+     "missing": 0,
+     "reverse": 0,
+     "used": 11,
+     "wrong": 0
+    }
+   }
+  },
   "joint_points": {
    "hands": {
     "clear": {
@@ -4131,6 +4509,40 @@
      "abstain": 0,
      "hit": 1,
      "wrong": 2
+    }
+   },
+   "head_read_to_pair": {
+    "abstain": {
+     "abstain": 18,
+     "hit": 3,
+     "wrong": 0
+    },
+    "hit": {
+     "abstain": 0,
+     "hit": 8,
+     "wrong": 0
+    },
+    "wrong": {
+     "abstain": 0,
+     "hit": 0,
+     "wrong": 3
+    }
+   },
+   "nut_read_to_pair": {
+    "abstain": {
+     "abstain": 16,
+     "hit": 4,
+     "wrong": 1
+    },
+    "hit": {
+     "abstain": 2,
+     "hit": 6,
+     "wrong": 1
+    },
+    "wrong": {
+     "abstain": 0,
+     "hit": 1,
+     "wrong": 1
     }
    },
    "pair_to_movie": {

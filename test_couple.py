@@ -6,7 +6,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from couple_controls import consistent_pick, joint_points, paired_queries, same_color
+from couple_controls import consistent_pick, interventions, joint_points, paired_queries, same_color
 from couple_cv import frame_axes, handcue, location, separate
 from couple_glm import render as rings
 from couple_inputs import hands_by_frame
@@ -142,7 +142,8 @@ class Readout(unittest.TestCase):
         rows={}
         for s in ORDER:
             x=1 if s in ("17","15") else -1
-            v=dict(rgb_pair=x,rgb_direct=x,rgb_q=None if s=="18" else x,rgb_movie=1)
+            v=dict(rgb_pair=x,rgb_direct=x,rgb_q=None if s=="18" else x,rgb_movie=1,
+                   rgb_nut_read=x,rgb_head_read=x)
             rows[s]=dict(k="one",s=s,values=dict(auto=v))
         result=paired_queries(rows)
         self.assertEqual(result["q_to_pair"]["abstain"]["hit"],2)
@@ -150,6 +151,22 @@ class Readout(unittest.TestCase):
         del rows["17"]
         with self.assertRaises(ValueError):
             paired_queries(rows)
+
+    def test_reviewed_counterfactual_respects_quality_and_keeps_predictions(self):
+        rows={}
+        for s in ORDER:
+            ref=dict(a=[0,0],b=[10,0],pitch=1,side="base")
+            xy=[20 if s in ("17","15") else 30,0]
+            mark=dict(p=xy,q=xy,axis=None,p_grade=2,q_grade=1)
+            pair=dict(p=xy,q=[40,0] if s=="17" else xy)
+            rows[s]=dict(k="clip",s=s,same_order=False,cv=dict(axis=ref),mark=mark,
+                         method=dict(rgb_pair=pair))
+        out=interventions(rows)["reverse_full"]
+        self.assertEqual((out["baseline"]["joint"],out["clear_q"]["used"]),(0,0))
+        self.assertEqual((out["q"]["joint"],out["q"]["estimated"]),(1,4))
+        self.assertEqual(rows["17"]["method"]["rgb_pair"]["q"],[40,0])
+        rows["17"]["cv"]["axis"]=None
+        self.assertNotIn("reverse_full",interventions(rows))
 
     def test_role_and_brace_need_opposite_answers(self):
         hit={k:decode(dict(gap=[2,-3]),False) for k in ("movie","still")}

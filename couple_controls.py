@@ -155,7 +155,8 @@ def paired_queries(rows):
             pick=match(x,a,b)
             yield "abstain" if pick is None else ("hit" if pick==i else "wrong")
     out={}
-    for left,right in (("q","pair"),("direct","pair"),("pair","movie")):
+    for left,right in (("q","pair"),("direct","pair"),("pair","movie"),
+                       ("head_read","pair"),("nut_read","pair")):
         table={k:dict.fromkeys(states,0) for k in states}
         for clip in clips.values():
             require(set(clip)==set(ORDER))
@@ -163,6 +164,48 @@ def paired_queries(rows):
                 table[a][b]+=1
         out[left+"_to_"+right]=table
     return out
+
+
+def interventions(rows):
+    """Post-hoc diagnostic on fixed clips, never a selectable method. Keep missing references fixed."""
+    clips=defaultdict(dict)
+    for r in rows.values():
+        clips[r["k"]][r["s"]]=r
+    for group in clips.values():
+        require(set(group)==set(ORDER) and len({r["same_order"] for r in group.values()})==1)
+    output={}
+    for same in (False,True):
+        for shared in (False,True):
+            selected=[v for v in clips.values() if v[ORDER[0]]["same_order"]==same and
+                      (not shared or all(r["cv"]["axis"] for r in v.values()))]
+            if not selected:
+                continue
+            label=("same" if same else "reverse")+("_full" if shared else "_all")
+            results=output[label]={"clips":len(selected)}
+            for mode in ("baseline","clear_p","clear_q","p","q","pq","axis"):
+                scores=[]
+                used=estimated=0
+                for group in selected:
+                    seq=[]
+                    for s in ORDER:
+                        r=group[s]
+                        m=r["mark"]
+                        ref=r["cv"]["axis"]
+                        pair=r["method"]["rgb_pair"]
+                        if mode=="axis" and m["axis"]:
+                            ref=m["axis"]
+                            used+=1
+                        elif mode not in ("baseline","axis") and pair:
+                            pair=dict(pair)
+                            for k in mode.split("_")[-1]:
+                                if m[k] and m[k+"_grade"] >= (2 if mode.startswith("clear_") else 1):
+                                    pair[k]=m[k]
+                                    used+=1
+                                    estimated+=int(m[k+"_grade"]==1)
+                        seq.append(location(pair,"both",ref))
+                    scores.append(position(seq,ORDER))
+                results[mode]=dict(used=used,estimated=estimated,**totals(scores))
+    return output
 
 
 def aligned_ends(rows):
@@ -213,6 +256,7 @@ def run(root):
                            rgb=replay(group,"rgb",split),hands=replay(group,"hands",split))
         if split=="maintenance":
             public[split]["transitions"]=paired_queries(group)
+            public[split]["interventions"]=interventions(group)
             for name,stages in (("loosen",ORDER[:2]),("tighten",ORDER[2:])):
                 part=[r for r in group.values() if r["s"] in stages and usable(r["mark"],"p",True)]
                 cv=[correct(r["method"]["rgb_pair"],r["mark"],"p") for r in part]
