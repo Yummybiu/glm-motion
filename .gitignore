@@ -7,6 +7,17 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/reveal_plan.py
+!/reveal_glm.py
+!/reveal_cv.py
+!/reveal_score.py
+!/reveal_direct.py
+!/reveal_tool.py
+!/reveal_controls.py
+!/test_reveal.py
+!/reports/reveal_counts.json
+!/reports/reveal_controls.json
+!/reports/reveal.md
 !/couple_controls.py
 !/couple_cv.py
 !/couple_glm.py
