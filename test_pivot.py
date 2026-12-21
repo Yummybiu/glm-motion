@@ -14,7 +14,7 @@ from pivot_cache import picks
 from pivot_language import suffix, name_only, receipts, links
 from pivot_plan import clocks, prepare
 from pivot_score import grade, match, noisy
-from pivot_shaft import adjusted
+from pivot_shaft import adjusted, common_middle
 from pivot_tasks import tasks, route, ORDER
 from retain_forecast import history, forecasts
 
@@ -95,6 +95,30 @@ class PivotTests(unittest.TestCase):
         self.assertEqual(adjusted(m, None, "both"), [3, 4])
         self.assertIsNone(adjusted(m, None, "only"))
         self.assertEqual(noisy([[m]*4], n=8)[1], [0])
+
+    def test_common_middle_does_not_filter_by_prediction(self):
+        _, _, marks = fixture()
+        frames = [dict(sha=h, mark=m) for h, m in marks.items()]
+        pairs = {h: dict(p=m["point"], q=m["point"], grade=2) for h, m in marks.items()}
+        pairs["4"].update(p=[25, 0], q=[35, 0], grade=1)
+        stats = common_middle([frames], pairs)
+        all_rows = stats["projectable"]
+        self.assertEqual((all_rows["views"], all_rows["complete"]), (4, 1))
+        self.assertEqual(all_rows["methods"]["initial"]["joint"], 1)
+        self.assertEqual(all_rows["methods"]["p"]["correct"], 3)
+        self.assertEqual(all_rows["methods"]["both"]["joint"], 0)
+        self.assertEqual((stats["firm"]["views"], stats["firm"]["complete"]), (3, 0))
+
+    def test_common_middle_no_fallback_or_missing_anchor(self):
+        _, _, marks = fixture()
+        frames = [dict(sha=h, mark=m) for h, m in marks.items()]
+        pairs = {h: dict(p=m["point"], q=m["point"], grade=2) for h, m in marks.items()}
+        del pairs["4"]
+        marks["3"]["axis"] = None
+        marks["2"]["point"] = None
+        r = common_middle([frames], pairs)["projectable"]
+        self.assertEqual((r["views"], r["rear"], r["complete"]), (1, 1, 0))
+        self.assertTrue(all(m["correct"] == 1 and m["joint"] == 0 for m in r["methods"].values()))
 
     def test_cache_respects_tie_rule_and_score_tradeoff(self):
         f = {t: dict(quality=quality, risks=dict(hold=r))

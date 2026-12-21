@@ -3356,6 +3356,80 @@
   }
  },
  "shaft": {
+  "common_middle": {
+   "firm": {
+    "complete": 0,
+    "front": 2,
+    "methods": {
+     "both": {
+      "correct": 12,
+      "four": 0,
+      "front": 2,
+      "joint": 0,
+      "rear": 10
+     },
+     "initial": {
+      "correct": 6,
+      "four": 0,
+      "front": 2,
+      "joint": 0,
+      "rear": 4
+     },
+     "p": {
+      "correct": 10,
+      "four": 0,
+      "front": 2,
+      "joint": 0,
+      "rear": 8
+     },
+     "q": {
+      "correct": 12,
+      "four": 0,
+      "front": 2,
+      "joint": 0,
+      "rear": 10
+     }
+    },
+    "rear": 10,
+    "views": 12
+   },
+   "projectable": {
+    "complete": 4,
+    "front": 16,
+    "methods": {
+     "both": {
+      "correct": 30,
+      "four": 3,
+      "front": 15,
+      "joint": 3,
+      "rear": 15
+     },
+     "initial": {
+      "correct": 23,
+      "four": 1,
+      "front": 16,
+      "joint": 1,
+      "rear": 7
+     },
+     "p": {
+      "correct": 27,
+      "four": 2,
+      "front": 15,
+      "joint": 2,
+      "rear": 12
+     },
+     "q": {
+      "correct": 29,
+      "four": 3,
+      "front": 15,
+      "joint": 3,
+      "rear": 14
+     }
+    },
+    "rear": 15,
+    "views": 31
+   }
+  },
   "groups": {
    "all": {
     "both": {

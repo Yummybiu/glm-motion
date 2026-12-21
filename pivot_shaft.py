@@ -3,7 +3,7 @@ import argparse
 from pathlib import Path
 import numpy as np
 from contact_track import read, require, save
-from pivot_score import ORDER, bundle, grade, totals, noisy
+from pivot_score import FRONT, ORDER, bundle, grade, totals, noisy
 from rail_inputs import signed
 
 
@@ -17,6 +17,42 @@ def adjusted(m, pair, method):
     if method == "high" and pair["grade"] < 2:
         return m["point"]
     return np.mean([pair["p"], pair["q"]], axis=0).tolist()
+
+
+def common_middle(mid, pairs):
+    """Condition on visibility, never correctness. No fallback, same axis and same frames."""
+    methods = ("initial", "p", "q", "both")
+    result = {}
+    for name, firm in (("projectable", False), ("firm", True)):
+        counts = {m: dict(correct=0, front=0, rear=0, joint=0, four=0) for m in methods}
+        n = front = complete = 0
+        for frames in mid:
+            require(len(frames) == len(FRONT))
+            values = {m: [] for m in methods}
+            for frame, is_front in zip(frames, FRONT):
+                mark = frame["mark"]
+                ends = pairs.get(frame["sha"])
+                if not ends or (firm and ends["grade"] != 2):
+                    continue
+                if mark["axis"] is None or mark["point"] is None:
+                    continue
+                n += 1
+                front += int(is_front)
+                for m in methods:
+                    point = mark["point"] if m == "initial" else adjusted(mark, ends, m)
+                    value = signed(point, mark["axis"])
+                    values[m].append(value)
+                    if value != 0 and (value > 0) == is_front:
+                        counts[m]["correct"] += 1
+                        counts[m]["front" if is_front else "rear"] += 1
+            if len(values["initial"]) == len(FRONT):
+                complete += 1
+                for m in methods:
+                    g = grade(values[m])
+                    for metric in ("joint", "four"):
+                        counts[m][metric] += g[metric]
+        result[name] = dict(views=n, front=front, rear=n-front, complete=complete, methods=counts)
+    return result
 
 
 def report(data, pairs):
@@ -67,7 +103,9 @@ def report(data, pairs):
     noise, freq = noisy(mid)
     for k, n in zip(data, freq):
         details[k]["joint_jitter"] = n
-    return dict(groups=agg, paired=paired, noise=noise, selected=len(selected), pairs=len(pairs)), details
+    fixed = [[z["seg"][s][z["picks"][s]["middle"]] for s in ORDER] for z in data.values()]
+    return dict(groups=agg, paired=paired, noise=noise, selected=len(selected), pairs=len(pairs),
+                common_middle=common_middle(fixed, pairs)), details
 
 
 if __name__ == "__main__":
