@@ -1,0 +1,497 @@
+{
+ "encoder_stable": {
+  "post": 51,
+  "pre": 51
+ },
+ "event_delta": {
+  "gain": 5,
+  "loss": 11
+ },
+ "first_choice": 102,
+ "groups": {
+  "multi": {
+   "agreement": {
+    "correct": 10,
+    "positive": 5,
+    "retain": 15,
+    "same_calls": 8,
+    "total": 21
+   },
+   "cv": {
+    "auc": 0.71429,
+    "balanced": 0.60714,
+    "correct": 12,
+    "different_hit": 7,
+    "n": 21,
+    "paired": 18,
+    "paired_both": 6,
+    "paired_ties": 0,
+    "paired_wins": 15,
+    "positive": 7,
+    "same_hit": 5
+   },
+   "cv_binding": {
+    "both_right": 8,
+    "both_wrong": 4,
+    "one_wrong": 9
+   },
+   "delta": {
+    "gain": 4,
+    "loss": 2
+   },
+   "glm": {
+    "auc": 0.68367,
+    "balanced": 0.67857,
+    "correct": 14,
+    "different_hit": 9,
+    "n": 21,
+    "paired": 18,
+    "paired_both": 8,
+    "paired_ties": 0,
+    "paired_wins": 14,
+    "positive": 7,
+    "same_hit": 5
+   },
+   "glm_binding": {
+    "both_right": 7,
+    "both_wrong": 7,
+    "one_wrong": 7
+   },
+   "order_control": {
+    "guess_56_both": 11,
+    "guess_56_relation": 14,
+    "other": 10,
+    "other_both": {
+     "cv": 5,
+     "glm": 4,
+     "post": 5,
+     "pre": 4
+    },
+    "transitions": {
+     "55": 6,
+     "56": 11,
+     "65": 3,
+     "66": 1
+    }
+   },
+   "post": {
+    "auc": 0.57143,
+    "balanced": 0.5,
+    "correct": 11,
+    "different_hit": 8,
+    "n": 21,
+    "paired": 18,
+    "paired_both": 4,
+    "paired_ties": 0,
+    "paired_wins": 9,
+    "positive": 7,
+    "same_hit": 3
+   },
+   "post_binding": {
+    "both_right": 8,
+    "both_wrong": 3,
+    "one_wrong": 10
+   },
+   "pre": {
+    "auc": 0.46939,
+    "balanced": 0.39286,
+    "correct": 9,
+    "different_hit": 7,
+    "n": 21,
+    "paired": 18,
+    "paired_both": 2,
+    "paired_ties": 0,
+    "paired_wins": 6,
+    "positive": 7,
+    "same_hit": 2
+   },
+   "pre_binding": {
+    "both_right": 6,
+    "both_wrong": 3,
+    "one_wrong": 12
+   },
+   "strict_delta": {
+    "cv": {
+     "gain": 2,
+     "loss": 3
+    },
+    "post": {
+     "gain": 2,
+     "loss": 3
+    },
+    "pre": {
+     "gain": 4,
+     "loss": 3
+    }
+   },
+   "without_glm_ties": {
+    "cv": {
+     "both_right": 6,
+     "both_wrong": 4,
+     "one_wrong": 9
+    },
+    "glm": {
+     "both_right": 5,
+     "both_wrong": 7,
+     "one_wrong": 7
+    },
+    "post": {
+     "both_right": 7,
+     "both_wrong": 3,
+     "one_wrong": 9
+    },
+    "pre": {
+     "both_right": 5,
+     "both_wrong": 3,
+     "one_wrong": 11
+    }
+   }
+  },
+  "previous": {
+   "agreement": {
+    "correct": 5,
+    "positive": 4,
+    "retain": 11,
+    "same_calls": 8,
+    "total": 20
+   },
+   "cv": {
+    "auc": 0.56,
+    "balanced": 0.6,
+    "correct": 10,
+    "different_hit": 6,
+    "n": 20,
+    "paired": 1,
+    "paired_both": 1,
+    "paired_ties": 0,
+    "paired_wins": 1,
+    "positive": 5,
+    "same_hit": 4
+   },
+   "cv_binding": {
+    "both_right": 9,
+    "both_wrong": 1,
+    "one_wrong": 10
+   },
+   "delta": {
+    "gain": 4,
+    "loss": 5
+   },
+   "glm": {
+    "auc": 0.36667,
+    "balanced": 0.5,
+    "correct": 9,
+    "different_hit": 6,
+    "n": 20,
+    "paired": 1,
+    "paired_both": 1,
+    "paired_ties": 0,
+    "paired_wins": 1,
+    "positive": 5,
+    "same_hit": 3
+   },
+   "glm_binding": {
+    "both_right": 6,
+    "both_wrong": 3,
+    "one_wrong": 11
+   },
+   "order_control": {
+    "guess_56_both": 15,
+    "guess_56_relation": 15,
+    "other": 5,
+    "other_both": {
+     "cv": 3,
+     "glm": 1,
+     "post": 0,
+     "pre": 0
+    },
+    "transitions": {
+     "55": 5,
+     "56": 15
+    }
+   },
+   "post": {
+    "auc": 0.38667,
+    "balanced": 0.43333,
+    "correct": 9,
+    "different_hit": 7,
+    "n": 20,
+    "paired": 1,
+    "paired_both": 0,
+    "paired_ties": 0,
+    "paired_wins": 0,
+    "positive": 5,
+    "same_hit": 2
+   },
+   "post_binding": {
+    "both_right": 4,
+    "both_wrong": 5,
+    "one_wrong": 11
+   },
+   "pre": {
+    "auc": 0.33333,
+    "balanced": 0.4,
+    "correct": 6,
+    "different_hit": 3,
+    "n": 20,
+    "paired": 1,
+    "paired_both": 0,
+    "paired_ties": 0,
+    "paired_wins": 0,
+    "positive": 5,
+    "same_hit": 3
+   },
+   "pre_binding": {
+    "both_right": 2,
+    "both_wrong": 4,
+    "one_wrong": 14
+   },
+   "strict_delta": {
+    "cv": {
+     "gain": 3,
+     "loss": 6
+    },
+    "post": {
+     "gain": 5,
+     "loss": 3
+    },
+    "pre": {
+     "gain": 6,
+     "loss": 2
+    }
+   },
+   "without_glm_ties": {
+    "cv": {
+     "both_right": 7,
+     "both_wrong": 1,
+     "one_wrong": 10
+    },
+    "glm": {
+     "both_right": 5,
+     "both_wrong": 2,
+     "one_wrong": 11
+    },
+    "post": {
+     "both_right": 4,
+     "both_wrong": 4,
+     "one_wrong": 10
+    },
+    "pre": {
+     "both_right": 2,
+     "both_wrong": 3,
+     "one_wrong": 13
+    }
+   }
+  },
+  "union": {
+   "agreement": {
+    "correct": 12,
+    "positive": 6,
+    "retain": 22,
+    "same_calls": 14,
+    "total": 37
+   },
+   "cv": {
+    "auc": 0.64683,
+    "balanced": 0.60317,
+    "correct": 19,
+    "different_hit": 12,
+    "n": 37,
+    "paired": 18,
+    "paired_both": 6,
+    "paired_ties": 0,
+    "paired_wins": 15,
+    "positive": 9,
+    "same_hit": 7
+   },
+   "cv_binding": {
+    "both_right": 15,
+    "both_wrong": 4,
+    "one_wrong": 18
+   },
+   "delta": {
+    "gain": 8,
+    "loss": 7
+   },
+   "glm": {
+    "auc": 0.5496,
+    "balanced": 0.58333,
+    "correct": 20,
+    "different_hit": 14,
+    "n": 37,
+    "paired": 18,
+    "paired_both": 8,
+    "paired_ties": 0,
+    "paired_wins": 14,
+    "positive": 9,
+    "same_hit": 6
+   },
+   "glm_binding": {
+    "both_right": 11,
+    "both_wrong": 9,
+    "one_wrong": 17
+   },
+   "order_control": {
+    "guess_56_both": 25,
+    "guess_56_relation": 28,
+    "other": 12,
+    "other_both": {
+     "cv": 7,
+     "glm": 4,
+     "post": 5,
+     "pre": 4
+    },
+    "transitions": {
+     "55": 8,
+     "56": 25,
+     "65": 3,
+     "66": 1
+    }
+   },
+   "post": {
+    "auc": 0.51587,
+    "balanced": 0.49008,
+    "correct": 19,
+    "different_hit": 15,
+    "n": 37,
+    "paired": 18,
+    "paired_both": 4,
+    "paired_ties": 0,
+    "paired_wins": 9,
+    "positive": 9,
+    "same_hit": 4
+   },
+   "post_binding": {
+    "both_right": 12,
+    "both_wrong": 7,
+    "one_wrong": 18
+   },
+   "pre": {
+    "auc": 0.41667,
+    "balanced": 0.40079,
+    "correct": 14,
+    "different_hit": 10,
+    "n": 37,
+    "paired": 18,
+    "paired_both": 2,
+    "paired_ties": 0,
+    "paired_wins": 6,
+    "positive": 9,
+    "same_hit": 4
+   },
+   "pre_binding": {
+    "both_right": 8,
+    "both_wrong": 6,
+    "one_wrong": 23
+   },
+   "strict_delta": {
+    "cv": {
+     "gain": 5,
+     "loss": 9
+    },
+    "post": {
+     "gain": 5,
+     "loss": 6
+    },
+    "pre": {
+     "gain": 8,
+     "loss": 5
+    }
+   },
+   "without_glm_ties": {
+    "cv": {
+     "both_right": 12,
+     "both_wrong": 4,
+     "one_wrong": 18
+    },
+    "glm": {
+     "both_right": 9,
+     "both_wrong": 8,
+     "one_wrong": 17
+    },
+    "post": {
+     "both_right": 11,
+     "both_wrong": 6,
+     "one_wrong": 17
+    },
+    "pre": {
+     "both_right": 7,
+     "both_wrong": 5,
+     "one_wrong": 22
+    }
+   }
+  }
+ },
+ "median_s": 0.9379,
+ "positions": {
+  "cv": {
+   "balanced": 0.63095,
+   "by_slot": {
+    "5": [
+     25,
+     30
+    ],
+    "6": [
+     9,
+     21
+    ]
+   },
+   "hits": 34,
+   "n": 51,
+   "ties": 0
+  },
+  "glm": {
+   "balanced": 0.52381,
+   "by_slot": {
+    "5": [
+     20,
+     30
+    ],
+    "6": [
+     8,
+     21
+    ]
+   },
+   "hits": 28,
+   "n": 51,
+   "ties": 2
+  },
+  "post": {
+   "balanced": 0.55238,
+   "by_slot": {
+    "5": [
+     16,
+     30
+    ],
+    "6": [
+     12,
+     21
+    ]
+   },
+   "hits": 28,
+   "n": 51,
+   "ties": 0
+  },
+  "pre": {
+   "balanced": 0.51905,
+   "by_slot": {
+    "5": [
+     14,
+     30
+    ],
+    "6": [
+     12,
+     21
+    ]
+   },
+   "hits": 26,
+   "n": 51,
+   "ties": 0
+  }
+ },
+ "stable": 0,
+ "visual_tokens": [
+  896
+ ],
+ "vocab_ab": 102
+}
