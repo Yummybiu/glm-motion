@@ -1,0 +1,5883 @@
+{
+ "earlier": {
+  "auto_point": {
+   "median_px": 3.0,
+   "overlap": 21
+  },
+  "changes": {
+   "back_clip_axis_back_clip_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "back_clip_axis_back_glm_axis": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "back_clip_path_back_glm_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "back_clip_shuffle_back_clip_path": {
+    "drop_subject_range": [
+     -1,
+     2
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "centre_axis_centre_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 2,
+    "net": 0,
+    "wins": 2
+   },
+   "centre_point_centre_axis": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "centre_rgb_centre_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 2,
+    "net": 0,
+    "wins": 2
+   },
+   "centre_rgb_centre_point": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "centre_shuffle_centre_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 1,
+    "net": 0,
+    "wins": 1
+   },
+   "clip_axis_clip_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "clip_point_clip_axis": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "clip_rgb_clip_path": {
+    "drop_subject_range": [
+     1,
+     2
+    ],
+    "losses": 0,
+    "net": 2,
+    "wins": 2
+   },
+   "clip_rgb_clip_point": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "clip_shuffle_clip_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "color_centre_axis_color_centre_path": {
+    "drop_subject_range": [
+     2,
+     3
+    ],
+    "losses": 0,
+    "net": 3,
+    "wins": 3
+   },
+   "color_centre_shuffle_color_centre_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "color_centre_swap_color_centre_path": {
+    "drop_subject_range": [
+     1,
+     2
+    ],
+    "losses": 0,
+    "net": 2,
+    "wins": 2
+   },
+   "color_fixed_shuffle_color_centre_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 2,
+    "net": 0,
+    "wins": 2
+   },
+   "color_fixed_swap_color_centre_path": {
+    "drop_subject_range": [
+     1,
+     2
+    ],
+    "losses": 0,
+    "net": 2,
+    "wins": 2
+   },
+   "color_geo_axis_color_geo_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "color_geo_axis_color_glm_axis": {
+    "drop_subject_range": [
+     -9,
+     -4
+    ],
+    "losses": 10,
+    "net": -10,
+    "wins": 0
+   },
+   "color_geo_axis_geo_axis": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "color_geo_shuffle_color_geo_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 1,
+    "net": 0,
+    "wins": 1
+   },
+   "color_geo_swap_color_geo_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "color_glm_shuffle_color_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "color_glm_swap_color_glm_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "default_support_centre_scalar": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "geo_axis_centre_scalar": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "geo_axis_geo_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "geo_axis_glm_axis": {
+    "drop_subject_range": [
+     -9,
+     -4
+    ],
+    "losses": 10,
+    "net": -10,
+    "wins": 0
+   },
+   "geo_path_glm_path": {
+    "drop_subject_range": [
+     -8,
+     -3
+    ],
+    "losses": 9,
+    "net": -9,
+    "wins": 0
+   },
+   "geo_shuffle_geo_path": {
+    "drop_subject_range": [
+     -1,
+     2
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "glm_axis_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "glm_point_glm_axis": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "glm_rgb_glm_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "glm_rgb_glm_point": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "glm_shuffle_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "pinch_color_geo_axis": {
+    "drop_subject_range": [
+     0,
+     4
+    ],
+    "losses": 0,
+    "net": 4,
+    "wins": 4
+   },
+   "pinch_geo_axis": {
+    "drop_subject_range": [
+     0,
+     4
+    ],
+    "losses": 0,
+    "net": 4,
+    "wins": 4
+   }
+  },
+  "color_run": {
+   "calls": 96,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    220,
+    440
+   ],
+   "letters": 96,
+   "median_ms": 250,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19956.27,
+   "positive": 72,
+   "seconds": 22.37,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "direct_run": {
+   "calls": 384,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    220,
+    440
+   ],
+   "letters": 384,
+   "median_ms": 174,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19956.27,
+   "positive": 277,
+   "seconds": 76.78,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "negative_run": {
+   "calls": 96,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    440
+   ],
+   "letters": 96,
+   "median_ms": 273,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19954.56,
+   "positive": 67,
+   "seconds": 26.26,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "ranking": {
+   "axis": {
+    "auc": 0.4375,
+    "maximum": 2.6875,
+    "minimum": 0.625,
+    "order_agree": 7
+   },
+   "diagram": {
+    "auc": 0.4896,
+    "maximum": 2.0625,
+    "minimum": 0.1875,
+    "order_agree": 3
+   },
+   "only": {
+    "auc": 0.5382,
+    "maximum": 2.25,
+    "minimum": 0.75,
+    "order_agree": 1
+   },
+   "path": {
+    "auc": 0.5035,
+    "maximum": 2.375,
+    "minimum": 0.125,
+    "order_agree": 11
+   },
+   "point": {
+    "auc": 0.2708,
+    "maximum": 3.875,
+    "minimum": -1.9375,
+    "order_agree": 21
+   },
+   "rgb": {
+    "auc": 0.4583,
+    "maximum": 3.9375,
+    "minimum": -0.125,
+    "order_agree": 24
+   },
+   "scalar": {
+    "auc": 0.9861,
+    "maximum": 5.9375,
+    "minimum": -1.0,
+    "order_agree": 18
+   },
+   "shuffle": {
+    "auc": 0.5764,
+    "maximum": 2.4375,
+    "minimum": 0.375,
+    "order_agree": 9
+   }
+  },
+  "same_as_scalar_centre": {
+   "default_5": 21,
+   "default_6": 22,
+   "default_support": 22
+  },
+  "scores": {
+   "always_5": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "always_6": {
+    "available_events": 10,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 0,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "back_clip_axis": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 12,
+    "first": 12,
+    "forward": 5,
+    "front": 13,
+    "groups": 5,
+    "joint": 11,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 11,
+    "unknown": 0
+   },
+   "back_clip_path": {
+    "available_events": 20,
+    "complete": 9,
+    "complete_groups_joint": 7,
+    "covered": 12,
+    "first": 11,
+    "forward": 5,
+    "front": 14,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 11,
+    "unknown": 0
+   },
+   "back_clip_shuffle": {
+    "available_events": 19,
+    "complete": 8,
+    "complete_groups_joint": 6,
+    "covered": 12,
+    "first": 10,
+    "forward": 5,
+    "front": 15,
+    "groups": 3,
+    "joint": 9,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 4,
+    "second": 11,
+    "unknown": 0
+   },
+   "back_glm_axis": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 12,
+    "first": 12,
+    "forward": 4,
+    "front": 14,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 10,
+    "unknown": 0
+   },
+   "back_glm_path": {
+    "available_events": 20,
+    "complete": 9,
+    "complete_groups_joint": 7,
+    "covered": 12,
+    "first": 11,
+    "forward": 4,
+    "front": 15,
+    "groups": 3,
+    "joint": 9,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 10,
+    "unknown": 0
+   },
+   "back_glm_shuffle": {
+    "available_events": 19,
+    "complete": 8,
+    "complete_groups_joint": 6,
+    "covered": 12,
+    "first": 10,
+    "forward": 4,
+    "front": 16,
+    "groups": 2,
+    "joint": 8,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 4,
+    "second": 10,
+    "unknown": 0
+   },
+   "centre_axis": {
+    "available_events": 10,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 8,
+    "forward": 2,
+    "front": 12,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 0,
+    "second": 4,
+    "unknown": 0
+   },
+   "centre_diagram": {
+    "available_events": 10,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 3,
+    "forward": 1,
+    "front": 13,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 1,
+    "second": 8,
+    "unknown": 0
+   },
+   "centre_only": {
+    "available_events": 10,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 3,
+    "forward": 1,
+    "front": 12,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 1,
+    "second": 9,
+    "unknown": 0
+   },
+   "centre_path": {
+    "available_events": 10,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 4,
+    "forward": 1,
+    "front": 12,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 1,
+    "second": 8,
+    "unknown": 0
+   },
+   "centre_point": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 15,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 4,
+    "reverse": 1,
+    "second": 4,
+    "unknown": 0
+   },
+   "centre_rgb": {
+    "available_events": 12,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 9,
+    "forward": 1,
+    "front": 15,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 1,
+    "second": 4,
+    "unknown": 0
+   },
+   "centre_scalar": {
+    "available_events": 20,
+    "complete": 9,
+    "complete_groups_joint": 8,
+    "covered": 12,
+    "first": 11,
+    "forward": 4,
+    "front": 11,
+    "groups": 4,
+    "joint": 9,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 10,
+    "unknown": 0
+   },
+   "centre_shuffle": {
+    "available_events": 12,
+    "complete": 2,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 5,
+    "forward": 1,
+    "front": 10,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 9,
+    "unknown": 0
+   },
+   "clip_axis": {
+    "available_events": 10,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 18,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 1,
+    "second": 7,
+    "unknown": 0
+   },
+   "clip_diagram": {
+    "available_events": 11,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 4,
+    "forward": 0,
+    "front": 17,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 9,
+    "unknown": 0
+   },
+   "clip_only": {
+    "available_events": 12,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 8,
+    "forward": 3,
+    "front": 5,
+    "groups": 0,
+    "joint": 3,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 7,
+    "unknown": 0
+   },
+   "clip_path": {
+    "available_events": 12,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 7,
+    "forward": 2,
+    "front": 16,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 7,
+    "unknown": 0
+   },
+   "clip_point": {
+    "available_events": 7,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 4,
+    "forward": 0,
+    "front": 15,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 0,
+    "second": 5,
+    "unknown": 0
+   },
+   "clip_rgb": {
+    "available_events": 6,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 3,
+    "forward": 0,
+    "front": 9,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 5,
+    "reverse": 0,
+    "second": 4,
+    "unknown": 0
+   },
+   "clip_shuffle": {
+    "available_events": 11,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 17,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 7,
+    "unknown": 0
+   },
+   "color_centre_axis": {
+    "available_events": 9,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 7,
+    "forward": 1,
+    "front": 12,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 0,
+    "second": 3,
+    "unknown": 0
+   },
+   "color_centre_path": {
+    "available_events": 12,
+    "complete": 4,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 4,
+    "forward": 1,
+    "front": 12,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 3,
+    "second": 10,
+    "unknown": 0
+   },
+   "color_centre_shuffle": {
+    "available_events": 12,
+    "complete": 2,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 5,
+    "forward": 2,
+    "front": 9,
+    "groups": 0,
+    "joint": 3,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 10,
+    "unknown": 0
+   },
+   "color_centre_swap": {
+    "available_events": 12,
+    "complete": 2,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 9,
+    "forward": 1,
+    "front": 17,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 1,
+    "second": 4,
+    "unknown": 0
+   },
+   "color_fixed_shuffle": {
+    "available_events": 13,
+    "complete": 3,
+    "complete_groups_joint": 3,
+    "covered": 12,
+    "first": 7,
+    "forward": 3,
+    "front": 12,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 9,
+    "unknown": 0
+   },
+   "color_fixed_swap": {
+    "available_events": 12,
+    "complete": 2,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 9,
+    "forward": 1,
+    "front": 17,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 1,
+    "second": 4,
+    "unknown": 0
+   },
+   "color_geo_axis": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 10,
+    "first": 11,
+    "forward": 4,
+    "front": 11,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 10,
+    "unknown": 3
+   },
+   "color_geo_path": {
+    "available_events": 20,
+    "complete": 9,
+    "complete_groups_joint": 7,
+    "covered": 10,
+    "first": 10,
+    "forward": 4,
+    "front": 12,
+    "groups": 3,
+    "joint": 9,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 10,
+    "unknown": 3
+   },
+   "color_geo_shuffle": {
+    "available_events": 20,
+    "complete": 9,
+    "complete_groups_joint": 7,
+    "covered": 10,
+    "first": 10,
+    "forward": 4,
+    "front": 12,
+    "groups": 3,
+    "joint": 9,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 10,
+    "unknown": 3
+   },
+   "color_geo_swap": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 10,
+    "first": 11,
+    "forward": 4,
+    "front": 11,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 10,
+    "unknown": 3
+   },
+   "color_glm_axis": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "color_glm_path": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "color_glm_shuffle": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "color_glm_swap": {
+    "available_events": 12,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 23,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 6,
+    "unknown": 0
+   },
+   "default_5": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 12,
+    "first": 12,
+    "forward": 4,
+    "front": 14,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 10,
+    "unknown": 0
+   },
+   "default_6": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 12,
+    "first": 11,
+    "forward": 5,
+    "front": 11,
+    "groups": 5,
+    "joint": 11,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 12,
+    "unknown": 0
+   },
+   "default_support": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 11,
+    "first": 11,
+    "forward": 4,
+    "front": 11,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 11,
+    "unknown": 1
+   },
+   "force_axis": {
+    "available_events": 8,
+    "complete": 4,
+    "complete_groups_joint": 3,
+    "covered": 11,
+    "first": 5,
+    "forward": 3,
+    "front": 11,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 6,
+    "reverse": 2,
+    "second": 5,
+    "unknown": 2
+   },
+   "force_diagram": {
+    "available_events": 10,
+    "complete": 5,
+    "complete_groups_joint": 4,
+    "covered": 12,
+    "first": 5,
+    "forward": 3,
+    "front": 12,
+    "groups": 1,
+    "joint": 5,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 7,
+    "reverse": 2,
+    "second": 5,
+    "unknown": 0
+   },
+   "force_only": {
+    "available_events": 10,
+    "complete": 5,
+    "complete_groups_joint": 4,
+    "covered": 12,
+    "first": 5,
+    "forward": 2,
+    "front": 12,
+    "groups": 1,
+    "joint": 5,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 7,
+    "reverse": 3,
+    "second": 5,
+    "unknown": 0
+   },
+   "force_path": {
+    "available_events": 6,
+    "complete": 3,
+    "complete_groups_joint": 2,
+    "covered": 10,
+    "first": 4,
+    "forward": 3,
+    "front": 10,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 6,
+    "reverse": 1,
+    "second": 4,
+    "unknown": 4
+   },
+   "force_point": {
+    "available_events": 4,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 3,
+    "forward": 2,
+    "front": 12,
+    "groups": 1,
+    "joint": 3,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 9,
+    "reverse": 1,
+    "second": 3,
+    "unknown": 0
+   },
+   "force_rgb": {
+    "available_events": 11,
+    "complete": 5,
+    "complete_groups_joint": 4,
+    "covered": 12,
+    "first": 6,
+    "forward": 3,
+    "front": 12,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 6,
+    "reverse": 3,
+    "second": 6,
+    "unknown": 0
+   },
+   "force_scalar": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 12,
+    "first": 12,
+    "forward": 6,
+    "front": 12,
+    "groups": 6,
+    "joint": 12,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 12,
+    "unknown": 0
+   },
+   "force_shuffle": {
+    "available_events": 8,
+    "complete": 4,
+    "complete_groups_joint": 3,
+    "covered": 11,
+    "first": 5,
+    "forward": 3,
+    "front": 11,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 6,
+    "reverse": 2,
+    "second": 5,
+    "unknown": 2
+   },
+   "geo_axis": {
+    "available_events": 21,
+    "complete": 10,
+    "complete_groups_joint": 8,
+    "covered": 10,
+    "first": 11,
+    "forward": 4,
+    "front": 11,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 6,
+    "second": 10,
+    "unknown": 3
+   },
+   "geo_path": {
+    "available_events": 20,
+    "complete": 9,
+    "complete_groups_joint": 7,
+    "covered": 10,
+    "first": 10,
+    "forward": 4,
+    "front": 12,
+    "groups": 3,
+    "joint": 9,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 10,
+    "unknown": 3
+   },
+   "geo_shuffle": {
+    "available_events": 19,
+    "complete": 8,
+    "complete_groups_joint": 6,
+    "covered": 10,
+    "first": 9,
+    "forward": 4,
+    "front": 13,
+    "groups": 2,
+    "joint": 8,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 4,
+    "second": 10,
+    "unknown": 3
+   },
+   "glm_axis": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_diagram": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_only": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_path": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_point": {
+    "available_events": 9,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 22,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 0,
+    "second": 4,
+    "unknown": 0
+   },
+   "glm_rgb": {
+    "available_events": 12,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 23,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_scalar": {
+    "available_events": 12,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 23,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 1,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_shuffle": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "has_5": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 1,
+    "front": 21,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 8,
+    "unknown": 0
+   },
+   "has_6": {
+    "available_events": 10,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 3,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 0,
+    "second": 4,
+    "unknown": 0
+   },
+   "order_5": {
+    "available_events": 9,
+    "complete": 4,
+    "complete_groups_joint": 4,
+    "covered": 12,
+    "first": 6,
+    "forward": 6,
+    "front": 12,
+    "groups": 0,
+    "joint": 6,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 6,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "order_6": {
+    "available_events": 12,
+    "complete": 6,
+    "complete_groups_joint": 4,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 12,
+    "groups": 0,
+    "joint": 6,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 6,
+    "reverse": 6,
+    "second": 6,
+    "unknown": 0
+   },
+   "pinch": {
+    "available_events": 15,
+    "complete": 6,
+    "complete_groups_joint": 4,
+    "covered": 7,
+    "first": 7,
+    "forward": 1,
+    "front": 9,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 8,
+    "unknown": 7
+   }
+  },
+  "selection": {
+   "available": 21,
+   "complete": 10,
+   "complete_forward": 4,
+   "complete_groups": 4,
+   "files": 84,
+   "first_missing": 1,
+   "gap_auc": 0.4861,
+   "max_difference": 7,
+   "max_observed": 29,
+   "min_observed": 4,
+   "missing_back": 2,
+   "n_axes": 21,
+   "n_blocks": 6,
+   "n_points": 23,
+   "observed": 230,
+   "pairs": {
+    "55": 5,
+    "56": 68,
+    "65": 11,
+    "66": 1
+   },
+   "people": 9,
+   "possible": 408,
+   "timestamps": 204
+  },
+  "sensitivity": {
+   "1": {
+    "covered": 10,
+    "first": 11,
+    "front": 11,
+    "joint": 10,
+    "n": 12,
+    "opposite": 0,
+    "second": 10,
+    "unknown": 3
+   },
+   "2": {
+    "covered": 9,
+    "first": 10,
+    "front": 11,
+    "joint": 9,
+    "n": 12,
+    "opposite": 0,
+    "second": 10,
+    "unknown": 4
+   },
+   "4": {
+    "covered": 7,
+    "first": 8,
+    "front": 9,
+    "joint": 7,
+    "n": 12,
+    "opposite": 0,
+    "second": 10,
+    "unknown": 6
+   },
+   "8": {
+    "covered": 3,
+    "first": 5,
+    "front": 8,
+    "joint": 3,
+    "n": 12,
+    "opposite": 0,
+    "second": 9,
+    "unknown": 10
+   }
+  }
+ },
+ "original": {
+  "auto_point": {
+   "median_px": 3.606,
+   "overlap": 17
+  },
+  "changes": {
+   "back_clip_axis_back_clip_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 1,
+    "net": 0,
+    "wins": 1
+   },
+   "back_clip_axis_back_glm_axis": {
+    "drop_subject_range": [
+     -2,
+     1
+    ],
+    "losses": 2,
+    "net": -1,
+    "wins": 1
+   },
+   "back_clip_path_back_glm_path": {
+    "drop_subject_range": [
+     -2,
+     0
+    ],
+    "losses": 3,
+    "net": -2,
+    "wins": 1
+   },
+   "back_clip_shuffle_back_clip_path": {
+    "drop_subject_range": [
+     -3,
+     -1
+    ],
+    "losses": 3,
+    "net": -3,
+    "wins": 0
+   },
+   "centre_axis_centre_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "centre_point_centre_axis": {
+    "drop_subject_range": [
+     2,
+     4
+    ],
+    "losses": 1,
+    "net": 4,
+    "wins": 5
+   },
+   "centre_rgb_centre_path": {
+    "drop_subject_range": [
+     2,
+     3
+    ],
+    "losses": 2,
+    "net": 3,
+    "wins": 5
+   },
+   "centre_rgb_centre_point": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 1,
+    "net": 0,
+    "wins": 1
+   },
+   "centre_shuffle_centre_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "clip_axis_clip_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "clip_point_clip_axis": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "clip_rgb_clip_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "clip_rgb_clip_point": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "clip_shuffle_clip_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 2,
+    "net": -1,
+    "wins": 1
+   },
+   "color_centre_axis_color_centre_path": {
+    "drop_subject_range": [
+     1,
+     4
+    ],
+    "losses": 2,
+    "net": 3,
+    "wins": 5
+   },
+   "color_centre_shuffle_color_centre_path": {
+    "drop_subject_range": [
+     -1,
+     2
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "color_centre_swap_color_centre_path": {
+    "drop_subject_range": [
+     -2,
+     1
+    ],
+    "losses": 3,
+    "net": -1,
+    "wins": 2
+   },
+   "color_fixed_shuffle_color_centre_path": {
+    "drop_subject_range": [
+     -1,
+     1
+    ],
+    "losses": 1,
+    "net": 0,
+    "wins": 1
+   },
+   "color_fixed_swap_color_centre_path": {
+    "drop_subject_range": [
+     -2,
+     1
+    ],
+    "losses": 3,
+    "net": -1,
+    "wins": 2
+   },
+   "color_geo_axis_color_geo_path": {
+    "drop_subject_range": [
+     -2,
+     -1
+    ],
+    "losses": 2,
+    "net": -2,
+    "wins": 0
+   },
+   "color_geo_axis_color_glm_axis": {
+    "drop_subject_range": [
+     -6,
+     -2
+    ],
+    "losses": 6,
+    "net": -6,
+    "wins": 0
+   },
+   "color_geo_axis_geo_axis": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "color_geo_shuffle_color_geo_path": {
+    "drop_subject_range": [
+     -2,
+     -1
+    ],
+    "losses": 2,
+    "net": -2,
+    "wins": 0
+   },
+   "color_geo_swap_color_geo_path": {
+    "drop_subject_range": [
+     -2,
+     -1
+    ],
+    "losses": 2,
+    "net": -2,
+    "wins": 0
+   },
+   "color_glm_shuffle_color_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "color_glm_swap_color_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "default_support_centre_scalar": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "geo_axis_centre_scalar": {
+    "drop_subject_range": [
+     3,
+     6
+    ],
+    "losses": 0,
+    "net": 6,
+    "wins": 6
+   },
+   "geo_axis_geo_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "geo_axis_glm_axis": {
+    "drop_subject_range": [
+     -5,
+     -2
+    ],
+    "losses": 5,
+    "net": -5,
+    "wins": 0
+   },
+   "geo_path_glm_path": {
+    "drop_subject_range": [
+     -4,
+     -1
+    ],
+    "losses": 4,
+    "net": -4,
+    "wins": 0
+   },
+   "geo_shuffle_geo_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "glm_axis_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "glm_point_glm_axis": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "glm_rgb_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "glm_rgb_glm_point": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "glm_shuffle_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "glm_swap_glm_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "match_c_axis_match_c_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "match_c_axis_match_g_axis": {
+    "drop_subject_range": [
+     0,
+     2
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "match_c_diagram_match_g_diagram": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "match_c_only_match_g_only": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "match_c_path_match_g_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "match_c_point_match_c_axis": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "match_c_point_match_g_point": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "match_c_rgb_match_c_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "match_c_rgb_match_c_point": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "match_c_rgb_match_g_rgb": {
+    "drop_subject_range": [
+     1,
+     2
+    ],
+    "losses": 0,
+    "net": 2,
+    "wins": 2
+   },
+   "match_c_shuffle_match_c_path": {
+    "drop_subject_range": [
+     -2,
+     -1
+    ],
+    "losses": 2,
+    "net": -2,
+    "wins": 0
+   },
+   "match_c_shuffle_match_g_shuffle": {
+    "drop_subject_range": [
+     -2,
+     -1
+    ],
+    "losses": 2,
+    "net": -2,
+    "wins": 0
+   },
+   "match_c_swap_match_c_path": {
+    "drop_subject_range": [
+     0,
+     0
+    ],
+    "losses": 0,
+    "net": 0,
+    "wins": 0
+   },
+   "match_c_swap_match_g_swap": {
+    "drop_subject_range": [
+     1,
+     2
+    ],
+    "losses": 0,
+    "net": 2,
+    "wins": 2
+   },
+   "match_g_axis_match_g_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "match_g_point_match_g_axis": {
+    "drop_subject_range": [
+     0,
+     2
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   },
+   "match_g_rgb_match_g_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "match_g_rgb_match_g_point": {
+    "drop_subject_range": [
+     -2,
+     0
+    ],
+    "losses": 2,
+    "net": -1,
+    "wins": 1
+   },
+   "match_g_shuffle_match_g_path": {
+    "drop_subject_range": [
+     0,
+     1
+    ],
+    "losses": 0,
+    "net": 1,
+    "wins": 1
+   },
+   "match_g_swap_match_g_path": {
+    "drop_subject_range": [
+     -1,
+     0
+    ],
+    "losses": 1,
+    "net": -1,
+    "wins": 0
+   },
+   "pinch_color_geo_axis": {
+    "drop_subject_range": [
+     0,
+     2
+    ],
+    "losses": 0,
+    "net": 2,
+    "wins": 2
+   },
+   "pinch_geo_axis": {
+    "drop_subject_range": [
+     0,
+     2
+    ],
+    "losses": 1,
+    "net": 1,
+    "wins": 2
+   }
+  },
+  "color_run": {
+   "calls": 96,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    220,
+    440
+   ],
+   "letters": 96,
+   "median_ms": 240,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19961.5,
+   "positive": 75,
+   "seconds": 21.98,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "direct_run": {
+   "calls": 640,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    220,
+    440
+   ],
+   "letters": 640,
+   "median_ms": 187,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19966.02,
+   "positive": 458,
+   "seconds": 137.08,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "intervention": {
+   "bare": {
+    "both": 0,
+    "changed": 0,
+    "direction": 9,
+    "identical": 0,
+    "n": 17
+   },
+   "scene": {
+    "both": 0,
+    "changed": 0,
+    "direction": 10,
+    "identical": 1,
+    "n": 17
+   },
+   "swap_changes": 0
+  },
+  "match_run": {
+   "calls": 608,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    560,
+    1120
+   ],
+   "letters": 608,
+   "median_ms": 272,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 20257.64,
+   "positive": 562,
+   "seconds": 217.69,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "negative_run": {
+   "calls": 96,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    440
+   ],
+   "letters": 96,
+   "median_ms": 274,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19959.47,
+   "positive": 65,
+   "seconds": 26.94,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "probe_run": {
+   "calls": 184,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "grids": [
+    220,
+    440
+   ],
+   "letters": 184,
+   "median_ms": 177,
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 19961.5,
+   "positive": 160,
+   "seconds": 37.52,
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "ranking": {
+   "axis": {
+    "auc": 0.5521,
+    "maximum": 2.5,
+    "minimum": 1.0,
+    "order_agree": 5
+   },
+   "diagram": {
+    "auc": 0.7361,
+    "maximum": 2.125,
+    "minimum": 0.0625,
+    "order_agree": 5
+   },
+   "only": {
+    "auc": 0.6215,
+    "maximum": 2.125,
+    "minimum": 0.75,
+    "order_agree": 1
+   },
+   "path": {
+    "auc": 0.6181,
+    "maximum": 2.25,
+    "minimum": 0.375,
+    "order_agree": 12
+   },
+   "point": {
+    "auc": 0.4062,
+    "maximum": 3.375,
+    "minimum": -1.3125,
+    "order_agree": 18
+   },
+   "rgb": {
+    "auc": 0.5035,
+    "maximum": 4.4375,
+    "minimum": 0.1875,
+    "order_agree": 21
+   },
+   "scalar": {
+    "auc": 0.9722,
+    "maximum": 5.9375,
+    "minimum": 0.3125,
+    "order_agree": 18
+   },
+   "shuffle": {
+    "auc": 0.6285,
+    "maximum": 2.4375,
+    "minimum": 0.5625,
+    "order_agree": 12
+   }
+  },
+  "repeat_by_type": {
+   "always_5": {
+    "55": 5,
+    "66": 0
+   },
+   "always_6": {
+    "55": 0,
+    "66": 1
+   },
+   "back_clip_axis": {
+    "55": 4,
+    "66": 1
+   },
+   "back_clip_path": {
+    "55": 4,
+    "66": 1
+   },
+   "back_clip_shuffle": {
+    "55": 3,
+    "66": 1
+   },
+   "back_glm_axis": {
+    "55": 4,
+    "66": 1
+   },
+   "back_glm_path": {
+    "55": 5,
+    "66": 1
+   },
+   "back_glm_shuffle": {
+    "55": 4,
+    "66": 1
+   },
+   "centre_axis": {
+    "55": 2,
+    "66": 0
+   },
+   "centre_diagram": {
+    "55": 3,
+    "66": 0
+   },
+   "centre_only": {
+    "55": 3,
+    "66": 0
+   },
+   "centre_path": {
+    "55": 3,
+    "66": 0
+   },
+   "centre_point": {
+    "55": 1,
+    "66": 0
+   },
+   "centre_rgb": {
+    "55": 1,
+    "66": 0
+   },
+   "centre_scalar": {
+    "55": 3,
+    "66": 1
+   },
+   "centre_shuffle": {
+    "55": 2,
+    "66": 0
+   },
+   "clip_axis": {
+    "55": 5,
+    "66": 0
+   },
+   "clip_diagram": {
+    "55": 3,
+    "66": 0
+   },
+   "clip_only": {
+    "55": 0,
+    "66": 1
+   },
+   "clip_path": {
+    "55": 3,
+    "66": 0
+   },
+   "clip_point": {
+    "55": 5,
+    "66": 0
+   },
+   "clip_rgb": {
+    "55": 5,
+    "66": 0
+   },
+   "clip_shuffle": {
+    "55": 2,
+    "66": 0
+   },
+   "default_5": {
+    "55": 4,
+    "66": 1
+   },
+   "default_6": {
+    "55": 3,
+    "66": 1
+   },
+   "default_support": {
+    "55": 3,
+    "66": 1
+   },
+   "force_axis": {
+    "55": 0,
+    "66": 0
+   },
+   "force_diagram": {
+    "55": 0,
+    "66": 0
+   },
+   "force_only": {
+    "55": 0,
+    "66": 0
+   },
+   "force_path": {
+    "55": 0,
+    "66": 0
+   },
+   "force_point": {
+    "55": 0,
+    "66": 0
+   },
+   "force_rgb": {
+    "55": 0,
+    "66": 0
+   },
+   "force_scalar": {
+    "55": 0,
+    "66": 0
+   },
+   "force_shuffle": {
+    "55": 0,
+    "66": 0
+   },
+   "geo_axis": {
+    "55": 3,
+    "66": 1
+   },
+   "geo_path": {
+    "55": 4,
+    "66": 1
+   },
+   "geo_shuffle": {
+    "55": 3,
+    "66": 1
+   },
+   "glm_axis": {
+    "55": 5,
+    "66": 0
+   },
+   "glm_diagram": {
+    "55": 5,
+    "66": 0
+   },
+   "glm_only": {
+    "55": 5,
+    "66": 0
+   },
+   "glm_path": {
+    "55": 5,
+    "66": 0
+   },
+   "glm_point": {
+    "55": 3,
+    "66": 0
+   },
+   "glm_rgb": {
+    "55": 4,
+    "66": 0
+   },
+   "glm_scalar": {
+    "55": 5,
+    "66": 0
+   },
+   "glm_shuffle": {
+    "55": 5,
+    "66": 0
+   },
+   "has_5": {
+    "55": 4,
+    "66": 0
+   },
+   "has_6": {
+    "55": 0,
+    "66": 1
+   },
+   "match_c_axis": {
+    "55": 5,
+    "66": 0
+   },
+   "match_c_diagram": {
+    "55": 3,
+    "66": 0
+   },
+   "match_c_only": {
+    "55": 3,
+    "66": 0
+   },
+   "match_c_path": {
+    "55": 5,
+    "66": 0
+   },
+   "match_c_point": {
+    "55": 5,
+    "66": 0
+   },
+   "match_c_rgb": {
+    "55": 5,
+    "66": 0
+   },
+   "match_c_shuffle": {
+    "55": 5,
+    "66": 0
+   },
+   "match_g_axis": {
+    "55": 2,
+    "66": 0
+   },
+   "match_g_diagram": {
+    "55": 2,
+    "66": 0
+   },
+   "match_g_only": {
+    "55": 5,
+    "66": 0
+   },
+   "match_g_path": {
+    "55": 4,
+    "66": 0
+   },
+   "match_g_point": {
+    "55": 4,
+    "66": 0
+   },
+   "match_g_rgb": {
+    "55": 3,
+    "66": 0
+   },
+   "match_g_shuffle": {
+    "55": 5,
+    "66": 0
+   },
+   "order_5": {
+    "55": 0,
+    "66": 0
+   },
+   "order_6": {
+    "55": 0,
+    "66": 0
+   },
+   "pinch": {
+    "55": 2,
+    "66": 1
+   }
+  },
+  "same_as_scalar_centre": {
+   "default_5": 17,
+   "default_6": 24,
+   "default_support": 24
+  },
+  "scores": {
+   "always_5": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "always_6": {
+    "available_events": 6,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 0,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 0,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 1,
+     "front": 0,
+     "joint": 1,
+     "n": 6,
+     "opposite": 5,
+     "second": 1,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "back_clip_axis": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 11,
+    "forward": 3,
+    "front": 15,
+    "groups": 3,
+    "joint": 7,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 9,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 4,
+    "second": 8,
+    "unknown": 0
+   },
+   "back_clip_path": {
+    "available_events": 15,
+    "complete": 4,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 9,
+    "forward": 4,
+    "front": 13,
+    "groups": 2,
+    "joint": 7,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 9,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 3,
+    "second": 10,
+    "unknown": 0
+   },
+   "back_clip_shuffle": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 12,
+    "forward": 5,
+    "front": 12,
+    "groups": 4,
+    "joint": 10,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 2,
+     "joint": 1,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 8,
+     "joint": 4,
+     "n": 6,
+     "opposite": 0,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 10,
+    "unknown": 0
+   },
+   "back_glm_axis": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 11,
+    "forward": 1,
+    "front": 18,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 9,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 7,
+    "unknown": 0
+   },
+   "back_glm_path": {
+    "available_events": 15,
+    "complete": 4,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 9,
+    "forward": 1,
+    "front": 18,
+    "groups": 1,
+    "joint": 5,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 10,
+     "joint": 6,
+     "n": 6,
+     "opposite": 0,
+     "second": 6,
+     "unknown": 0
+    },
+    "reverse": 4,
+    "second": 7,
+    "unknown": 0
+   },
+   "back_glm_shuffle": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 11,
+    "forward": 1,
+    "front": 18,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 3,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 9,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 7,
+    "unknown": 0
+   },
+   "centre_axis": {
+    "available_events": 10,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 7,
+    "forward": 5,
+    "front": 12,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 4,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 3,
+     "front": 9,
+     "joint": 2,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 7,
+    "unknown": 0
+   },
+   "centre_diagram": {
+    "available_events": 9,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 4,
+    "front": 13,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 10,
+     "joint": 3,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 10,
+    "unknown": 0
+   },
+   "centre_only": {
+    "available_events": 9,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 8,
+    "forward": 2,
+    "front": 13,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 9,
+     "joint": 3,
+     "n": 6,
+     "opposite": 0,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 5,
+    "unknown": 0
+   },
+   "centre_path": {
+    "available_events": 11,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 4,
+    "front": 12,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 3,
+     "front": 9,
+     "joint": 3,
+     "n": 6,
+     "opposite": 2,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 10,
+    "unknown": 0
+   },
+   "centre_point": {
+    "available_events": 7,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 14,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 4,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 8,
+     "joint": 1,
+     "n": 6,
+     "opposite": 1,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 2,
+    "second": 5,
+    "unknown": 0
+   },
+   "centre_rgb": {
+    "available_events": 8,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 16,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 4,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 2,
+     "front": 7,
+     "joint": 1,
+     "n": 6,
+     "opposite": 2,
+     "second": 3,
+     "unknown": 0
+    },
+    "reverse": 2,
+    "second": 4,
+    "unknown": 0
+   },
+   "centre_scalar": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 12,
+    "forward": 6,
+    "front": 11,
+    "groups": 5,
+    "joint": 11,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 7,
+     "joint": 4,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 11,
+    "unknown": 0
+   },
+   "centre_shuffle": {
+    "available_events": 11,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 4,
+    "front": 12,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 3,
+     "front": 8,
+     "joint": 2,
+     "n": 6,
+     "opposite": 2,
+     "second": 3,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 10,
+    "unknown": 0
+   },
+   "clip_axis": {
+    "available_events": 10,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 4,
+    "forward": 1,
+    "front": 18,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 3,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 8,
+    "unknown": 0
+   },
+   "clip_diagram": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 5,
+    "front": 18,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 10,
+     "joint": 3,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 10,
+    "unknown": 0
+   },
+   "clip_only": {
+    "available_events": 5,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 4,
+    "forward": 0,
+    "front": 2,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 2,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 0,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 6,
+     "opposite": 4,
+     "second": 1,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "clip_path": {
+    "available_events": 10,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 4,
+    "forward": 1,
+    "front": 12,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 2,
+     "joint": 1,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 9,
+     "joint": 3,
+     "n": 6,
+     "opposite": 2,
+     "second": 3,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 10,
+    "unknown": 0
+   },
+   "clip_point": {
+    "available_events": 9,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 4,
+    "forward": 0,
+    "front": 21,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 7,
+    "unknown": 0
+   },
+   "clip_rgb": {
+    "available_events": 10,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 20,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 7,
+    "unknown": 0
+   },
+   "clip_shuffle": {
+    "available_events": 10,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 3,
+    "front": 13,
+    "groups": 0,
+    "joint": 3,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 0,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 7,
+     "joint": 2,
+     "n": 6,
+     "opposite": 1,
+     "second": 3,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 9,
+    "unknown": 0
+   },
+   "color_centre_axis": {
+    "available_events": 9,
+    "complete": 2,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 11,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 2,
+    "second": 4,
+    "unknown": 0
+   },
+   "color_centre_path": {
+    "available_events": 9,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 11,
+    "first": 6,
+    "forward": 4,
+    "front": 10,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 1,
+    "second": 9,
+    "unknown": 1
+   },
+   "color_centre_shuffle": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 2,
+    "front": 8,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 2,
+    "reverse": 2,
+    "second": 9,
+    "unknown": 0
+   },
+   "color_centre_swap": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 5,
+    "front": 11,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 7,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 1,
+    "second": 8,
+    "unknown": 0
+   },
+   "color_fixed_shuffle": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 3,
+    "front": 10,
+    "groups": 0,
+    "joint": 5,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 2,
+    "second": 8,
+    "unknown": 0
+   },
+   "color_fixed_swap": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 5,
+    "front": 11,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 7,
+    "n": 12,
+    "opposite": 3,
+    "reverse": 1,
+    "second": 8,
+    "unknown": 0
+   },
+   "color_geo_axis": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 6,
+    "first": 12,
+    "forward": 1,
+    "front": 11,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 6,
+    "unknown": 6
+   },
+   "color_geo_path": {
+    "available_events": 14,
+    "complete": 3,
+    "complete_groups_joint": 1,
+    "covered": 6,
+    "first": 10,
+    "forward": 0,
+    "front": 12,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 4,
+    "second": 5,
+    "unknown": 6
+   },
+   "color_geo_shuffle": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 6,
+    "first": 12,
+    "forward": 1,
+    "front": 11,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 6,
+    "unknown": 6
+   },
+   "color_geo_swap": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 6,
+    "first": 12,
+    "forward": 1,
+    "front": 11,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 5,
+    "second": 6,
+    "unknown": 6
+   },
+   "color_glm_axis": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "color_glm_path": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "color_glm_shuffle": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "color_glm_swap": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "default_5": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 11,
+    "forward": 1,
+    "front": 18,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 9,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 7,
+    "unknown": 0
+   },
+   "default_6": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 12,
+    "forward": 6,
+    "front": 11,
+    "groups": 5,
+    "joint": 11,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 8,
+     "joint": 4,
+     "n": 6,
+     "opposite": 0,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 11,
+    "unknown": 0
+   },
+   "default_support": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 12,
+    "forward": 6,
+    "front": 11,
+    "groups": 5,
+    "joint": 11,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 8,
+     "joint": 4,
+     "n": 6,
+     "opposite": 0,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 5,
+    "second": 11,
+    "unknown": 0
+   },
+   "force_axis": {
+    "available_events": 8,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 5,
+    "front": 12,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 6,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 3,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 3,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 6,
+    "unknown": 0
+   },
+   "force_diagram": {
+    "available_events": 10,
+    "complete": 3,
+    "complete_groups_joint": 1,
+    "covered": 9,
+    "first": 7,
+    "forward": 5,
+    "front": 9,
+    "groups": 2,
+    "joint": 7,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 2,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 2,
+    "second": 7,
+    "unknown": 6
+   },
+   "force_only": {
+    "available_events": 10,
+    "complete": 3,
+    "complete_groups_joint": 1,
+    "covered": 10,
+    "first": 7,
+    "forward": 4,
+    "front": 10,
+    "groups": 3,
+    "joint": 7,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 3,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 2,
+     "joint": 1,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 3,
+    "second": 7,
+    "unknown": 4
+   },
+   "force_path": {
+    "available_events": 9,
+    "complete": 2,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 7,
+    "forward": 5,
+    "front": 12,
+    "groups": 1,
+    "joint": 7,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 5,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 4,
+     "front": 5,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 2
+    },
+    "reverse": 2,
+    "second": 7,
+    "unknown": 0
+   },
+   "force_point": {
+    "available_events": 11,
+    "complete": 4,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 7,
+    "forward": 3,
+    "front": 12,
+    "groups": 2,
+    "joint": 7,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 5,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 4,
+    "second": 7,
+    "unknown": 0
+   },
+   "force_rgb": {
+    "available_events": 10,
+    "complete": 4,
+    "complete_groups_joint": 2,
+    "covered": 11,
+    "first": 6,
+    "forward": 2,
+    "front": 11,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 5,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 4,
+    "second": 6,
+    "unknown": 2
+   },
+   "force_scalar": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 12,
+    "first": 12,
+    "forward": 6,
+    "front": 12,
+    "groups": 6,
+    "joint": 12,
+    "missing_events": 7,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "reverse": 6,
+    "second": 12,
+    "unknown": 0
+   },
+   "force_shuffle": {
+    "available_events": 11,
+    "complete": 3,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 8,
+    "forward": 5,
+    "front": 12,
+    "groups": 2,
+    "joint": 8,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 4,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 3,
+    "second": 8,
+    "unknown": 0
+   },
+   "geo_axis": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 5,
+    "first": 11,
+    "forward": 1,
+    "front": 11,
+    "groups": 1,
+    "joint": 5,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 1,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 1
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 6,
+     "front": 8,
+     "joint": 4,
+     "n": 6,
+     "opposite": 0,
+     "second": 4,
+     "unknown": 1
+    },
+    "reverse": 4,
+    "second": 6,
+    "unknown": 7
+   },
+   "geo_path": {
+    "available_events": 15,
+    "complete": 4,
+    "complete_groups_joint": 2,
+    "covered": 5,
+    "first": 9,
+    "forward": 1,
+    "front": 11,
+    "groups": 1,
+    "joint": 4,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 1,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 1
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 6,
+     "front": 9,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 1
+    },
+    "reverse": 3,
+    "second": 6,
+    "unknown": 7
+   },
+   "geo_shuffle": {
+    "available_events": 17,
+    "complete": 5,
+    "complete_groups_joint": 2,
+    "covered": 5,
+    "first": 11,
+    "forward": 1,
+    "front": 11,
+    "groups": 1,
+    "joint": 5,
+    "missing_events": 0,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 1,
+     "first": 1,
+     "front": 2,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 1
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 6,
+     "front": 8,
+     "joint": 4,
+     "n": 6,
+     "opposite": 0,
+     "second": 4,
+     "unknown": 1
+    },
+    "reverse": 4,
+    "second": 6,
+    "unknown": 7
+   },
+   "glm_axis": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_diagram": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_only": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_path": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_point": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 11,
+    "first": 6,
+    "forward": 0,
+    "front": 18,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 10,
+     "joint": 3,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 4,
+    "unknown": 1
+   },
+   "glm_rgb": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 11,
+     "joint": 4,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_scalar": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 3,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 6,
+     "front": 11,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_shuffle": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "glm_swap": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 24,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "has_5": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 5,
+    "front": 17,
+    "groups": 1,
+    "joint": 6,
+    "missing_events": 6,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 11,
+     "joint": 4,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 10,
+    "unknown": 0
+   },
+   "has_6": {
+    "available_events": 6,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 7,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 6,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 1,
+     "front": 1,
+     "joint": 1,
+     "n": 6,
+     "opposite": 4,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 2,
+    "unknown": 0
+   },
+   "match_c_axis": {
+    "available_events": 7,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 3,
+    "forward": 0,
+    "front": 18,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 5,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 5,
+    "unknown": 0
+   },
+   "match_c_diagram": {
+    "available_events": 7,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 2,
+    "front": 15,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 5,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 8,
+     "joint": 3,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 4,
+    "unknown": 0
+   },
+   "match_c_only": {
+    "available_events": 7,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 13,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 1,
+     "joint": 0,
+     "n": 2,
+     "opposite": 1,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 7,
+     "joint": 3,
+     "n": 6,
+     "opposite": 2,
+     "second": 3,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "match_c_path": {
+    "available_events": 8,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 4,
+    "forward": 0,
+    "front": 19,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 3,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 5,
+    "unknown": 0
+   },
+   "match_c_point": {
+    "available_events": 8,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 3,
+    "forward": 0,
+    "front": 20,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 7,
+    "unknown": 0
+   },
+   "match_c_rgb": {
+    "available_events": 9,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 4,
+    "forward": 0,
+    "front": 22,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 2,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "match_c_shuffle": {
+    "available_events": 9,
+    "complete": 2,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 16,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 4,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 11,
+     "joint": 5,
+     "n": 6,
+     "opposite": 0,
+     "second": 6,
+     "unknown": 0
+    },
+    "reverse": 2,
+    "second": 5,
+    "unknown": 0
+   },
+   "match_c_swap": {
+    "available_events": 9,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 5,
+    "forward": 0,
+    "front": 21,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "match_g_axis": {
+    "available_events": 9,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 11,
+    "first": 6,
+    "forward": 1,
+    "front": 16,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 2,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 2,
+     "front": 8,
+     "joint": 2,
+     "n": 6,
+     "opposite": 2,
+     "second": 4,
+     "unknown": 1
+    },
+    "reverse": 1,
+    "second": 5,
+    "unknown": 1
+   },
+   "match_g_diagram": {
+    "available_events": 8,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 6,
+    "forward": 2,
+    "front": 11,
+    "groups": 1,
+    "joint": 3,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 4,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 4,
+     "front": 6,
+     "joint": 2,
+     "n": 6,
+     "opposite": 2,
+     "second": 2,
+     "unknown": 0
+    },
+    "reverse": 1,
+    "second": 5,
+    "unknown": 0
+   },
+   "match_g_only": {
+    "available_events": 8,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 3,
+    "forward": 0,
+    "front": 14,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 4,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 9,
+    "unknown": 0
+   },
+   "match_g_path": {
+    "available_events": 9,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 11,
+    "first": 6,
+    "forward": 1,
+    "front": 14,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 1,
+    "other": {
+     "covered": 1,
+     "first": 0,
+     "front": 3,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 1
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 5,
+     "front": 11,
+     "joint": 4,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 1
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 1
+   },
+   "match_g_point": {
+    "available_events": 12,
+    "complete": 1,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 23,
+    "groups": 0,
+    "joint": 1,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 5,
+     "front": 11,
+     "joint": 4,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 1
+    },
+    "reverse": 1,
+    "second": 6,
+    "unknown": 0
+   },
+   "match_g_rgb": {
+    "available_events": 5,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 9,
+    "first": 4,
+    "forward": 1,
+    "front": 13,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 3,
+    "n": 12,
+    "opposite": 3,
+    "other": {
+     "covered": 2,
+     "first": 1,
+     "front": 3,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 4,
+     "front": 10,
+     "joint": 3,
+     "n": 6,
+     "opposite": 1,
+     "second": 4,
+     "unknown": 1
+    },
+    "reverse": 1,
+    "second": 4,
+    "unknown": 3
+   },
+   "match_g_shuffle": {
+    "available_events": 11,
+    "complete": 0,
+    "complete_groups_joint": 0,
+    "covered": 12,
+    "first": 7,
+    "forward": 0,
+    "front": 22,
+    "groups": 0,
+    "joint": 0,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 4,
+     "joint": 0,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 12,
+     "joint": 5,
+     "n": 6,
+     "opposite": 1,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 5,
+    "unknown": 0
+   },
+   "match_g_swap": {
+    "available_events": 10,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 11,
+    "first": 6,
+    "forward": 1,
+    "front": 15,
+    "groups": 0,
+    "joint": 2,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 1,
+    "reverse": 1,
+    "second": 6,
+    "unknown": 1
+   },
+   "order_5": {
+    "available_events": 7,
+    "complete": 1,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 6,
+    "front": 12,
+    "groups": 0,
+    "joint": 6,
+    "missing_events": 5,
+    "n": 12,
+    "opposite": 6,
+    "other": {
+     "covered": 2,
+     "first": 0,
+     "front": 2,
+     "joint": 0,
+     "n": 2,
+     "opposite": 2,
+     "second": 0,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 5,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 0
+    },
+    "reverse": 0,
+    "second": 6,
+    "unknown": 0
+   },
+   "order_6": {
+    "available_events": 10,
+    "complete": 4,
+    "complete_groups_joint": 1,
+    "covered": 12,
+    "first": 6,
+    "forward": 0,
+    "front": 12,
+    "groups": 0,
+    "joint": 6,
+    "missing_events": 2,
+    "n": 12,
+    "opposite": 6,
+    "other": {
+     "covered": 2,
+     "first": 2,
+     "front": 2,
+     "joint": 2,
+     "n": 2,
+     "opposite": 0,
+     "second": 2,
+     "unknown": 0
+    },
+    "repeat": {
+     "covered": 6,
+     "first": 1,
+     "front": 6,
+     "joint": 0,
+     "n": 6,
+     "opposite": 0,
+     "second": 5,
+     "unknown": 0
+    },
+    "reverse": 6,
+    "second": 6,
+    "unknown": 0
+   },
+   "pinch": {
+    "available_events": 10,
+    "complete": 3,
+    "complete_groups_joint": 1,
+    "covered": 5,
+    "first": 5,
+    "forward": 0,
+    "front": 8,
+    "groups": 0,
+    "joint": 4,
+    "missing_events": 1,
+    "n": 12,
+    "opposite": 0,
+    "other": {
+     "covered": 1,
+     "first": 2,
+     "front": 1,
+     "joint": 1,
+     "n": 2,
+     "opposite": 0,
+     "second": 1,
+     "unknown": 1
+    },
+    "repeat": {
+     "covered": 5,
+     "first": 6,
+     "front": 7,
+     "joint": 3,
+     "n": 6,
+     "opposite": 0,
+     "second": 3,
+     "unknown": 1
+    },
+    "reverse": 4,
+    "second": 6,
+    "unknown": 8
+   }
+  },
+  "selection": {
+   "available": 17,
+   "complete": 5,
+   "complete_forward": 1,
+   "complete_groups": 1,
+   "files": 84,
+   "first_missing": 1,
+   "gap_auc": 0.4861,
+   "max_difference": 7,
+   "max_observed": 32,
+   "min_observed": 4,
+   "missing_back": 6,
+   "n_axes": 18,
+   "n_blocks": 6,
+   "n_points": 23,
+   "observed": 233,
+   "pairs": {
+    "55": 5,
+    "56": 68,
+    "65": 11,
+    "66": 1
+   },
+   "people": 9,
+   "possible": 408,
+   "timestamps": 204
+  },
+  "sensitivity": {
+   "1": {
+    "covered": 5,
+    "first": 11,
+    "front": 11,
+    "joint": 5,
+    "n": 12,
+    "opposite": 0,
+    "second": 6,
+    "unknown": 7
+   },
+   "2": {
+    "covered": 5,
+    "first": 11,
+    "front": 11,
+    "joint": 5,
+    "n": 12,
+    "opposite": 0,
+    "second": 6,
+    "unknown": 7
+   },
+   "4": {
+    "covered": 4,
+    "first": 10,
+    "front": 11,
+    "joint": 4,
+    "n": 12,
+    "opposite": 0,
+    "second": 6,
+    "unknown": 8
+   },
+   "8": {
+    "covered": 3,
+    "first": 8,
+    "front": 9,
+    "joint": 3,
+    "n": 12,
+    "opposite": 0,
+    "second": 6,
+    "unknown": 10
+   }
+  }
+ },
+ "time_change": {
+  "always_5": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "always_6": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "back_clip_axis": {
+   "drop_subject_range": [
+    2,
+    4
+   ],
+   "losses": 0,
+   "net": 4,
+   "wins": 4
+  },
+  "back_clip_path": {
+   "drop_subject_range": [
+    1,
+    3
+   ],
+   "losses": 0,
+   "net": 3,
+   "wins": 3
+  },
+  "back_clip_shuffle": {
+   "drop_subject_range": [
+    -2,
+    1
+   ],
+   "losses": 2,
+   "net": -1,
+   "wins": 1
+  },
+  "back_glm_axis": {
+   "drop_subject_range": [
+    1,
+    4
+   ],
+   "losses": 0,
+   "net": 4,
+   "wins": 4
+  },
+  "back_glm_path": {
+   "drop_subject_range": [
+    1,
+    4
+   ],
+   "losses": 1,
+   "net": 4,
+   "wins": 5
+  },
+  "back_glm_shuffle": {
+   "drop_subject_range": [
+    1,
+    2
+   ],
+   "losses": 1,
+   "net": 2,
+   "wins": 3
+  },
+  "centre_axis": {
+   "drop_subject_range": [
+    -4,
+    -2
+   ],
+   "losses": 4,
+   "net": -4,
+   "wins": 0
+  },
+  "centre_diagram": {
+   "drop_subject_range": [
+    -2,
+    -1
+   ],
+   "losses": 3,
+   "net": -2,
+   "wins": 1
+  },
+  "centre_only": {
+   "drop_subject_range": [
+    -2,
+    1
+   ],
+   "losses": 2,
+   "net": 0,
+   "wins": 2
+  },
+  "centre_path": {
+   "drop_subject_range": [
+    -4,
+    -2
+   ],
+   "losses": 5,
+   "net": -3,
+   "wins": 2
+  },
+  "centre_point": {
+   "drop_subject_range": [
+    -1,
+    0
+   ],
+   "losses": 1,
+   "net": -1,
+   "wins": 0
+  },
+  "centre_rgb": {
+   "drop_subject_range": [
+    -1,
+    1
+   ],
+   "losses": 2,
+   "net": 0,
+   "wins": 2
+  },
+  "centre_scalar": {
+   "drop_subject_range": [
+    -3,
+    0
+   ],
+   "losses": 3,
+   "net": -2,
+   "wins": 1
+  },
+  "centre_shuffle": {
+   "drop_subject_range": [
+    -4,
+    -1
+   ],
+   "losses": 5,
+   "net": -3,
+   "wins": 2
+  },
+  "clip_axis": {
+   "drop_subject_range": [
+    -1,
+    1
+   ],
+   "losses": 1,
+   "net": 0,
+   "wins": 1
+  },
+  "clip_diagram": {
+   "drop_subject_range": [
+    -4,
+    -2
+   ],
+   "losses": 5,
+   "net": -4,
+   "wins": 1
+  },
+  "clip_only": {
+   "drop_subject_range": [
+    2,
+    3
+   ],
+   "losses": 0,
+   "net": 3,
+   "wins": 3
+  },
+  "clip_path": {
+   "drop_subject_range": [
+    -1,
+    1
+   ],
+   "losses": 2,
+   "net": 0,
+   "wins": 2
+  },
+  "clip_point": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "clip_rgb": {
+   "drop_subject_range": [
+    -1,
+    0
+   ],
+   "losses": 1,
+   "net": -1,
+   "wins": 0
+  },
+  "clip_shuffle": {
+   "drop_subject_range": [
+    -3,
+    0
+   ],
+   "losses": 3,
+   "net": -2,
+   "wins": 1
+  },
+  "color_centre_axis": {
+   "drop_subject_range": [
+    -2,
+    0
+   ],
+   "losses": 2,
+   "net": -1,
+   "wins": 1
+  },
+  "color_centre_path": {
+   "drop_subject_range": [
+    -2,
+    1
+   ],
+   "losses": 4,
+   "net": -1,
+   "wins": 3
+  },
+  "color_centre_shuffle": {
+   "drop_subject_range": [
+    -2,
+    0
+   ],
+   "losses": 3,
+   "net": -1,
+   "wins": 2
+  },
+  "color_centre_swap": {
+   "drop_subject_range": [
+    -5,
+    -2
+   ],
+   "losses": 5,
+   "net": -4,
+   "wins": 1
+  },
+  "color_fixed_shuffle": {
+   "drop_subject_range": [
+    -2,
+    0
+   ],
+   "losses": 3,
+   "net": -1,
+   "wins": 2
+  },
+  "color_fixed_swap": {
+   "drop_subject_range": [
+    -5,
+    -2
+   ],
+   "losses": 5,
+   "net": -4,
+   "wins": 1
+  },
+  "color_geo_axis": {
+   "drop_subject_range": [
+    2,
+    4
+   ],
+   "losses": 0,
+   "net": 4,
+   "wins": 4
+  },
+  "color_geo_path": {
+   "drop_subject_range": [
+    2,
+    5
+   ],
+   "losses": 0,
+   "net": 5,
+   "wins": 5
+  },
+  "color_geo_shuffle": {
+   "drop_subject_range": [
+    1,
+    3
+   ],
+   "losses": 1,
+   "net": 3,
+   "wins": 4
+  },
+  "color_geo_swap": {
+   "drop_subject_range": [
+    2,
+    4
+   ],
+   "losses": 0,
+   "net": 4,
+   "wins": 4
+  },
+  "color_glm_axis": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "color_glm_path": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "color_glm_shuffle": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "color_glm_swap": {
+   "drop_subject_range": [
+    0,
+    1
+   ],
+   "losses": 0,
+   "net": 1,
+   "wins": 1
+  },
+  "default_5": {
+   "drop_subject_range": [
+    1,
+    4
+   ],
+   "losses": 0,
+   "net": 4,
+   "wins": 4
+  },
+  "default_6": {
+   "drop_subject_range": [
+    -1,
+    1
+   ],
+   "losses": 1,
+   "net": 0,
+   "wins": 1
+  },
+  "default_support": {
+   "drop_subject_range": [
+    -2,
+    0
+   ],
+   "losses": 2,
+   "net": -1,
+   "wins": 1
+  },
+  "force_axis": {
+   "drop_subject_range": [
+    -2,
+    0
+   ],
+   "losses": 4,
+   "net": -1,
+   "wins": 3
+  },
+  "force_diagram": {
+   "drop_subject_range": [
+    -3,
+    0
+   ],
+   "losses": 3,
+   "net": -2,
+   "wins": 1
+  },
+  "force_only": {
+   "drop_subject_range": [
+    -3,
+    0
+   ],
+   "losses": 3,
+   "net": -2,
+   "wins": 1
+  },
+  "force_path": {
+   "drop_subject_range": [
+    -3,
+    -1
+   ],
+   "losses": 5,
+   "net": -3,
+   "wins": 2
+  },
+  "force_point": {
+   "drop_subject_range": [
+    -5,
+    -1
+   ],
+   "losses": 5,
+   "net": -4,
+   "wins": 1
+  },
+  "force_rgb": {
+   "drop_subject_range": [
+    -1,
+    1
+   ],
+   "losses": 2,
+   "net": 0,
+   "wins": 2
+  },
+  "force_scalar": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "force_shuffle": {
+   "drop_subject_range": [
+    -3,
+    -1
+   ],
+   "losses": 5,
+   "net": -3,
+   "wins": 2
+  },
+  "geo_axis": {
+   "drop_subject_range": [
+    2,
+    5
+   ],
+   "losses": 0,
+   "net": 5,
+   "wins": 5
+  },
+  "geo_path": {
+   "drop_subject_range": [
+    2,
+    5
+   ],
+   "losses": 0,
+   "net": 5,
+   "wins": 5
+  },
+  "geo_shuffle": {
+   "drop_subject_range": [
+    1,
+    3
+   ],
+   "losses": 1,
+   "net": 3,
+   "wins": 4
+  },
+  "glm_axis": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "glm_diagram": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "glm_only": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "glm_path": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "glm_point": {
+   "drop_subject_range": [
+    -1,
+    0
+   ],
+   "losses": 1,
+   "net": -1,
+   "wins": 0
+  },
+  "glm_rgb": {
+   "drop_subject_range": [
+    0,
+    1
+   ],
+   "losses": 0,
+   "net": 1,
+   "wins": 1
+  },
+  "glm_scalar": {
+   "drop_subject_range": [
+    0,
+    1
+   ],
+   "losses": 0,
+   "net": 1,
+   "wins": 1
+  },
+  "glm_shuffle": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "has_5": {
+   "drop_subject_range": [
+    -5,
+    -2
+   ],
+   "losses": 5,
+   "net": -5,
+   "wins": 0
+  },
+  "has_6": {
+   "drop_subject_range": [
+    -1,
+    0
+   ],
+   "losses": 1,
+   "net": -1,
+   "wins": 0
+  },
+  "order_5": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "order_6": {
+   "drop_subject_range": [
+    0,
+    0
+   ],
+   "losses": 0,
+   "net": 0,
+   "wins": 0
+  },
+  "pinch": {
+   "drop_subject_range": [
+    0,
+    3
+   ],
+   "losses": 1,
+   "net": 2,
+   "wins": 3
+  }
+ }
+}
