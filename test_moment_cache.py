@@ -52,6 +52,27 @@ class CacheAuditTests(unittest.TestCase):
         self.assertAlmostEqual(compact["cached_total_s"],
                                compact["hot_s"] + compact["layout_s"] + compact["build_s"], places=4)
 
+    def test_seven_source_accounting(self):
+        report = json.loads((Path(__file__).parent / "reports" / "visual_cache.json").read_bytes())
+        audit = report["seven_source_audit"]
+        self.assertEqual(len(audit["queries_per_video"]), audit["videos"])
+        requests = audit["windows_per_video"] * sum(audit["queries_per_video"])
+        self.assertEqual(requests, 432)
+        self.assertEqual([c["mode"] for c in audit["comparisons"]],
+                         [c["mode"] for c in report["comparisons"]])
+        for case in audit["comparisons"]:
+            self.assertEqual(case["requests"], requests)
+            self.assertEqual(case["videos"], 7)
+            self.assertAlmostEqual(case["cached_total_s"],
+                                   case["hot_s"] + case["layout_s"] + case["build_s"], places=4)
+        single, matched, compact = audit["comparisons"]
+        self.assertEqual(single["flips"], 5)
+        for case in (matched, compact):
+            self.assertEqual((case["all_four_equal"], case["flips"]), (requests, 0))
+        self.assertEqual(compact["cpu_mib"] * 2, matched["cpu_mib"])
+        self.assertEqual(compact["faster_sources"], 7)
+        self.assertEqual(round(100 * (1 - compact["cached_total_s"] / compact["normal_s"]), 1), 32.2)
+
 
 if __name__ == "__main__":
     unittest.main()

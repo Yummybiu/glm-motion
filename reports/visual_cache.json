@@ -57,5 +57,69 @@
       "cached_total_s": 11.075422,
       "cpu_mib": 45.0
     }
-  ]
+  ],
+  "seven_source_audit": {
+    "videos": 7,
+    "windows_per_video": 24,
+    "queries_per_video": [
+      2,
+      2,
+      2,
+      3,
+      3,
+      3,
+      3
+    ],
+    "includes_initial_video": true,
+    "comparisons": [
+      {
+        "mode": "per_frame",
+        "requests": 432,
+        "all_four_equal": 5,
+        "flips": 5,
+        "normal_s": 104.951168,
+        "hot_s": 49.489046,
+        "build_s": 13.342757,
+        "layout_s": 0.461816,
+        "cached_total_s": 63.293618,
+        "cpu_mib": 315.0,
+        "videos": 7,
+        "normal_ms": 238.0123,
+        "hot_ms": 111.02105,
+        "faster_sources": 7
+      },
+      {
+        "mode": "matched",
+        "requests": 432,
+        "all_four_equal": 432,
+        "flips": 0,
+        "normal_s": 107.826299,
+        "hot_s": 47.456098,
+        "build_s": 22.223332,
+        "layout_s": 0.391081,
+        "cached_total_s": 70.07051,
+        "cpu_mib": 630.0,
+        "videos": 7,
+        "normal_ms": 247.30735,
+        "hot_ms": 107.6664,
+        "faster_sources": 7
+      },
+      {
+        "mode": "matched_compact",
+        "requests": 432,
+        "all_four_equal": 432,
+        "flips": 0,
+        "normal_s": 104.521899,
+        "hot_s": 48.686106,
+        "build_s": 21.809463,
+        "layout_s": 0.390743,
+        "cached_total_s": 70.886312,
+        "cpu_mib": 315.0,
+        "videos": 7,
+        "normal_ms": 238.6495,
+        "hot_ms": 111.2075,
+        "faster_sources": 7
+      }
+    ]
+  }
 }
