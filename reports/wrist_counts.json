@@ -1,0 +1,1770 @@
+{
+ "engine": {
+  "extra": {
+   "attention": "sdpa",
+   "batch": 4,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 22000,
+   "rgb": {
+    "prompts": 1152,
+    "same_a": 426,
+    "same_b": 88,
+    "seconds": 213.652,
+    "stable": 56,
+    "tied": 6,
+    "trials": 288,
+    "valid_token": 1152,
+    "vision_per_prompt": 392
+   },
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "primary": {
+   "attention": "sdpa",
+   "batch": 4,
+   "gpu": "NVIDIA GeForce RTX 4090",
+   "model": "GLM-4.6V-Flash",
+   "peak_mib": 22000,
+   "points": {
+    "prompts": 384,
+    "same_a": 118,
+    "same_b": 30,
+    "seconds": 70.542,
+    "stable": 39,
+    "tied": 5,
+    "trials": 96,
+    "valid_token": 384,
+    "vision_per_prompt": 392
+   },
+   "rgb": {
+    "prompts": 384,
+    "same_a": 130,
+    "same_b": 40,
+    "seconds": 70.753,
+    "stable": 19,
+    "tied": 3,
+    "trials": 96,
+    "valid_token": 384,
+    "vision_per_prompt": 392
+   },
+   "torch": "2.6.0+cu124",
+   "transformers": "5.8.0"
+  },
+  "tool_seconds": {
+   "mask": 521.251,
+   "pose": 22.383,
+   "raft": 159.977
+  }
+ },
+ "groups": {
+  "all": {
+   "independent": {
+    "counts": {
+     "add": {
+      "available": 192,
+      "both": 86,
+      "individual": 181,
+      "missing": 0,
+      "same": 9,
+      "swapped": 1
+     },
+     "appearance": {
+      "available": 192,
+      "both": 74,
+      "individual": 166,
+      "missing": 0,
+      "same": 18,
+      "swapped": 4
+     },
+     "avg": {
+      "available": 191,
+      "both": 32,
+      "individual": 124,
+      "missing": 1,
+      "same": 60,
+      "swapped": 3
+     },
+     "both": {
+      "available": 189,
+      "both": 26,
+      "individual": 119,
+      "missing": 3,
+      "same": 66,
+      "swapped": 1
+     },
+     "color": {
+      "available": 192,
+      "both": 77,
+      "individual": 168,
+      "missing": 0,
+      "same": 14,
+      "swapped": 5
+     },
+     "cv": {
+      "available": 192,
+      "both": 89,
+      "individual": 184,
+      "missing": 0,
+      "same": 6,
+      "swapped": 1
+     },
+     "dense_add": {
+      "available": 192,
+      "both": 90,
+      "individual": 186,
+      "missing": 0,
+      "same": 6,
+      "swapped": 0
+     },
+     "dense_cv": {
+      "available": 192,
+      "both": 91,
+      "individual": 187,
+      "missing": 0,
+      "same": 5,
+      "swapped": 0
+     },
+     "dense_gate": {
+      "available": 191,
+      "both": 83,
+      "individual": 177,
+      "missing": 1,
+      "same": 11,
+      "swapped": 1
+     },
+     "dots": {
+      "available": 188,
+      "both": 6,
+      "individual": 92,
+      "missing": 4,
+      "same": 77,
+      "swapped": 9
+     },
+     "elbow": {
+      "available": 192,
+      "both": 28,
+      "individual": 116,
+      "missing": 0,
+      "same": 60,
+      "swapped": 8
+     },
+     "fallback": {
+      "available": 192,
+      "both": 89,
+      "individual": 185,
+      "missing": 0,
+      "same": 7,
+      "swapped": 0
+     },
+     "first": {
+      "available": 192,
+      "both": 28,
+      "individual": 92,
+      "missing": 0,
+      "same": 36,
+      "swapped": 32
+     },
+     "flow": {
+      "available": 66,
+      "both": 25,
+      "individual": 66,
+      "missing": 71,
+      "same": 0,
+      "swapped": 0
+     },
+     "gate": {
+      "available": 191,
+      "both": 85,
+      "individual": 179,
+      "missing": 1,
+      "same": 9,
+      "swapped": 1
+     },
+     "glm": {
+      "available": 187,
+      "both": 30,
+      "individual": 119,
+      "missing": 5,
+      "same": 56,
+      "swapped": 5
+     },
+     "left_right": {
+      "available": 192,
+      "both": 67,
+      "individual": 134,
+      "missing": 0,
+      "same": 0,
+      "swapped": 29
+     },
+     "length": {
+      "available": 192,
+      "both": 67,
+      "individual": 163,
+      "missing": 0,
+      "same": 29,
+      "swapped": 0
+     },
+     "mask": {
+      "available": 171,
+      "both": 54,
+      "individual": 137,
+      "missing": 16,
+      "same": 23,
+      "swapped": 3
+     },
+     "person": {
+      "available": 185,
+      "both": 17,
+      "individual": 108,
+      "missing": 7,
+      "same": 67,
+      "swapped": 5
+     },
+     "pose": {
+      "available": 192,
+      "both": 76,
+      "individual": 172,
+      "missing": 0,
+      "same": 20,
+      "swapped": 0
+     },
+     "previous": {
+      "available": 192,
+      "both": 73,
+      "individual": 167,
+      "missing": 0,
+      "same": 21,
+      "swapped": 2
+     },
+     "raft": {
+      "available": 192,
+      "both": 81,
+      "individual": 176,
+      "missing": 0,
+      "same": 14,
+      "swapped": 1
+     },
+     "reverse": {
+      "available": 189,
+      "both": 25,
+      "individual": 103,
+      "missing": 3,
+      "same": 51,
+      "swapped": 17
+     },
+     "right_left": {
+      "available": 192,
+      "both": 29,
+      "individual": 58,
+      "missing": 0,
+      "same": 0,
+      "swapped": 67
+     },
+     "skeleton": {
+      "available": 192,
+      "both": 89,
+      "individual": 185,
+      "missing": 0,
+      "same": 7,
+      "swapped": 0
+     },
+     "translation": {
+      "available": 192,
+      "both": 86,
+      "individual": 181,
+      "missing": 0,
+      "same": 9,
+      "swapped": 1
+     },
+     "wrist": {
+      "available": 184,
+      "both": 31,
+      "individual": 122,
+      "missing": 7,
+      "same": 55,
+      "swapped": 3
+     }
+    },
+    "n": 96,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 10,
+      "l": 5,
+      "net": -3,
+      "p": 0.453125,
+      "w": 2
+     },
+     "avg_vs_cv": {
+      "different": 63,
+      "l": 58,
+      "net": -57,
+      "p": 2.0816681711721685e-16,
+      "w": 1
+     },
+     "avg_vs_dense_cv": {
+      "different": 62,
+      "l": 59,
+      "net": -59,
+      "p": 3.469446951953614e-18,
+      "w": 0
+     },
+     "avg_vs_glm": {
+      "different": 26,
+      "l": 8,
+      "net": 2,
+      "p": 0.8145294189453125,
+      "w": 10
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 1,
+      "l": 1,
+      "net": -1,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_gate_vs_dense_cv": {
+      "different": 10,
+      "l": 8,
+      "net": -8,
+      "p": 0.0078125,
+      "w": 0
+     },
+     "gate_vs_cv": {
+      "different": 12,
+      "l": 6,
+      "net": -4,
+      "p": 0.2890625,
+      "w": 2
+     },
+     "glm_vs_appearance": {
+      "different": 65,
+      "l": 49,
+      "net": -44,
+      "p": 3.8913883226854296e-10,
+      "w": 5
+     },
+     "glm_vs_cv": {
+      "different": 67,
+      "l": 61,
+      "net": -59,
+      "p": 4.373671563806525e-16,
+      "w": 2
+     },
+     "glm_vs_dense_cv": {
+      "different": 64,
+      "l": 61,
+      "net": -61,
+      "p": 8.673617379884035e-19,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 46,
+      "l": 3,
+      "net": 24,
+      "p": 8.430331945419312e-06,
+      "w": 27
+     },
+     "glm_vs_elbow": {
+      "different": 58,
+      "l": 19,
+      "net": 2,
+      "p": 0.8746293123804207,
+      "w": 21
+     },
+     "glm_vs_flow": {
+      "different": 84,
+      "l": 14,
+      "net": 5,
+      "p": 0.48685024166479707,
+      "w": 19
+     },
+     "glm_vs_left_right": {
+      "different": 67,
+      "l": 42,
+      "net": -37,
+      "p": 2.4579776436439715e-08,
+      "w": 5
+     },
+     "glm_vs_mask": {
+      "different": 63,
+      "l": 31,
+      "net": -24,
+      "p": 0.00011616700794547796,
+      "w": 7
+     },
+     "glm_vs_pose": {
+      "different": 66,
+      "l": 51,
+      "net": -46,
+      "p": 1.170292474039769e-10,
+      "w": 5
+     },
+     "glm_vs_raft": {
+      "different": 63,
+      "l": 53,
+      "net": -51,
+      "p": 8.554268404736831e-14,
+      "w": 2
+     },
+     "glm_vs_skeleton": {
+      "different": 66,
+      "l": 62,
+      "net": -59,
+      "p": 2.4842324378160363e-15,
+      "w": 3
+     },
+     "glm_vs_translation": {
+      "different": 66,
+      "l": 58,
+      "net": -56,
+      "p": 3.1762786845135338e-15,
+      "w": 2
+     }
+    },
+    "sensitivity": {
+     "all_correct": 6,
+     "changed_both": 46,
+     "changed_person": 33,
+     "changed_wrist": 55,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 27
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": {
+      "available": 190,
+      "both": 92,
+      "individual": 184,
+      "missing": 1,
+      "same": 0,
+      "swapped": 3
+     },
+     "appearance": {
+      "available": 192,
+      "both": 88,
+      "individual": 176,
+      "missing": 0,
+      "same": 0,
+      "swapped": 8
+     },
+     "avg": {
+      "available": 192,
+      "both": 72,
+      "individual": 144,
+      "missing": 0,
+      "same": 0,
+      "swapped": 24
+     },
+     "both": {
+      "available": 186,
+      "both": 67,
+      "individual": 134,
+      "missing": 3,
+      "same": 0,
+      "swapped": 26
+     },
+     "color": {
+      "available": 192,
+      "both": 84,
+      "individual": 168,
+      "missing": 0,
+      "same": 0,
+      "swapped": 12
+     },
+     "cv": {
+      "available": 188,
+      "both": 92,
+      "individual": 184,
+      "missing": 2,
+      "same": 0,
+      "swapped": 2
+     },
+     "dense_add": {
+      "available": 192,
+      "both": 93,
+      "individual": 186,
+      "missing": 0,
+      "same": 0,
+      "swapped": 3
+     },
+     "dense_cv": {
+      "available": 192,
+      "both": 93,
+      "individual": 186,
+      "missing": 0,
+      "same": 0,
+      "swapped": 3
+     },
+     "dense_gate": {
+      "available": 190,
+      "both": 92,
+      "individual": 184,
+      "missing": 1,
+      "same": 0,
+      "swapped": 3
+     },
+     "dots": {
+      "available": 176,
+      "both": 44,
+      "individual": 88,
+      "missing": 8,
+      "same": 0,
+      "swapped": 44
+     },
+     "elbow": {
+      "available": 192,
+      "both": 82,
+      "individual": 164,
+      "missing": 0,
+      "same": 0,
+      "swapped": 14
+     },
+     "fallback": {
+      "available": 192,
+      "both": 96,
+      "individual": 192,
+      "missing": 0,
+      "same": 0,
+      "swapped": 0
+     },
+     "first": {
+      "available": 192,
+      "both": 48,
+      "individual": 96,
+      "missing": 0,
+      "same": 0,
+      "swapped": 48
+     },
+     "flow": {
+      "available": 82,
+      "both": 41,
+      "individual": 82,
+      "missing": 55,
+      "same": 0,
+      "swapped": 0
+     },
+     "gate": {
+      "available": 188,
+      "both": 92,
+      "individual": 184,
+      "missing": 2,
+      "same": 0,
+      "swapped": 2
+     },
+     "glm": {
+      "available": 190,
+      "both": 68,
+      "individual": 136,
+      "missing": 1,
+      "same": 0,
+      "swapped": 27
+     },
+     "left_right": {
+      "available": 192,
+      "both": 67,
+      "individual": 134,
+      "missing": 0,
+      "same": 0,
+      "swapped": 29
+     },
+     "length": {
+      "available": 192,
+      "both": 92,
+      "individual": 184,
+      "missing": 0,
+      "same": 0,
+      "swapped": 4
+     },
+     "mask": {
+      "available": 182,
+      "both": 76,
+      "individual": 152,
+      "missing": 5,
+      "same": 0,
+      "swapped": 15
+     },
+     "person": {
+      "available": 188,
+      "both": 59,
+      "individual": 118,
+      "missing": 2,
+      "same": 0,
+      "swapped": 35
+     },
+     "pose": {
+      "available": 192,
+      "both": 88,
+      "individual": 176,
+      "missing": 0,
+      "same": 0,
+      "swapped": 8
+     },
+     "previous": {
+      "available": 192,
+      "both": 90,
+      "individual": 180,
+      "missing": 0,
+      "same": 0,
+      "swapped": 6
+     },
+     "raft": {
+      "available": 192,
+      "both": 93,
+      "individual": 186,
+      "missing": 0,
+      "same": 0,
+      "swapped": 3
+     },
+     "reverse": {
+      "available": 192,
+      "both": 50,
+      "individual": 100,
+      "missing": 0,
+      "same": 0,
+      "swapped": 46
+     },
+     "right_left": {
+      "available": 192,
+      "both": 29,
+      "individual": 58,
+      "missing": 0,
+      "same": 0,
+      "swapped": 67
+     },
+     "skeleton": {
+      "available": 192,
+      "both": 96,
+      "individual": 192,
+      "missing": 0,
+      "same": 0,
+      "swapped": 0
+     },
+     "translation": {
+      "available": 192,
+      "both": 93,
+      "individual": 186,
+      "missing": 0,
+      "same": 0,
+      "swapped": 3
+     },
+     "wrist": {
+      "available": 186,
+      "both": 68,
+      "individual": 136,
+      "missing": 3,
+      "same": 0,
+      "swapped": 25
+     }
+    },
+    "n": 96,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 1,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "avg_vs_cv": {
+      "different": 24,
+      "l": 21,
+      "net": -20,
+      "p": 1.0967254638671875e-05,
+      "w": 1
+     },
+     "avg_vs_dense_cv": {
+      "different": 23,
+      "l": 22,
+      "net": -21,
+      "p": 5.7220458984375e-06,
+      "w": 1
+     },
+     "avg_vs_glm": {
+      "different": 14,
+      "l": 5,
+      "net": 4,
+      "p": 0.4239501953125,
+      "w": 9
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_gate_vs_dense_cv": {
+      "different": 1,
+      "l": 1,
+      "net": -1,
+      "p": 1.0,
+      "w": 0
+     },
+     "gate_vs_cv": {
+      "different": 2,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_appearance": {
+      "different": 26,
+      "l": 23,
+      "net": -20,
+      "p": 8.797645568847656e-05,
+      "w": 3
+     },
+     "glm_vs_cv": {
+      "different": 26,
+      "l": 24,
+      "net": -24,
+      "p": 1.1920928955078125e-07,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 25,
+      "l": 25,
+      "net": -25,
+      "p": 5.960464477539063e-08,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 38,
+      "l": 7,
+      "net": 24,
+      "p": 0.00011616700794547796,
+      "w": 31
+     },
+     "glm_vs_elbow": {
+      "different": 26,
+      "l": 20,
+      "net": -14,
+      "p": 0.009355306625366211,
+      "w": 6
+     },
+     "glm_vs_flow": {
+      "different": 68,
+      "l": 13,
+      "net": 27,
+      "p": 0.0002685401188191605,
+      "w": 40
+     },
+     "glm_vs_left_right": {
+      "different": 32,
+      "l": 15,
+      "net": 1,
+      "p": 1.0,
+      "w": 16
+     },
+     "glm_vs_mask": {
+      "different": 31,
+      "l": 18,
+      "net": -8,
+      "p": 0.1849333420395851,
+      "w": 10
+     },
+     "glm_vs_pose": {
+      "different": 29,
+      "l": 24,
+      "net": -20,
+      "p": 0.00017999112606048584,
+      "w": 4
+     },
+     "glm_vs_raft": {
+      "different": 25,
+      "l": 25,
+      "net": -25,
+      "p": 5.960464477539063e-08,
+      "w": 0
+     },
+     "glm_vs_skeleton": {
+      "different": 28,
+      "l": 28,
+      "net": -28,
+      "p": 7.450580596923828e-09,
+      "w": 0
+     },
+     "glm_vs_translation": {
+      "different": 27,
+      "l": 26,
+      "net": -25,
+      "p": 4.172325134277344e-07,
+      "w": 1
+     }
+    },
+    "sensitivity": {
+     "all_correct": 39,
+     "changed_both": 35,
+     "changed_person": 26,
+     "changed_wrist": 21,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 49
+    }
+   }
+  },
+  "archive": {
+   "independent": {
+    "counts": {
+     "add": 69,
+     "appearance": 57,
+     "avg": 25,
+     "both": 20,
+     "color": 61,
+     "cv": 71,
+     "dense_add": 72,
+     "dense_cv": 73,
+     "dense_gate": 66,
+     "dots": 4,
+     "elbow": 24,
+     "fallback": 71,
+     "first": 24,
+     "flow": 15,
+     "gate": 68,
+     "glm": 22,
+     "left_right": 55,
+     "length": 55,
+     "mask": 42,
+     "person": 13,
+     "pose": 62,
+     "previous": 56,
+     "raft": 63,
+     "reverse": 19,
+     "right_left": 23,
+     "skeleton": 71,
+     "translation": 68,
+     "wrist": 24
+    },
+    "n": 78,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 9,
+      "l": 4,
+      "net": -2,
+      "p": 0.6875,
+      "w": 2
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 1,
+      "l": 1,
+      "net": -1,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 57,
+      "l": 51,
+      "net": -49,
+      "p": 3.1796787425264483e-13,
+      "w": 2
+     },
+     "glm_vs_dense_cv": {
+      "different": 54,
+      "l": 51,
+      "net": -51,
+      "p": 8.881784197001252e-16,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 37,
+      "l": 2,
+      "net": 18,
+      "p": 0.00012111663818359375,
+      "w": 20
+     }
+    },
+    "sensitivity": {
+     "all_correct": 5,
+     "changed_both": 38,
+     "changed_person": 29,
+     "changed_wrist": 43,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 23
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 74,
+     "appearance": 70,
+     "avg": 59,
+     "both": 55,
+     "color": 66,
+     "cv": 74,
+     "dense_add": 75,
+     "dense_cv": 75,
+     "dense_gate": 74,
+     "dots": 35,
+     "elbow": 67,
+     "fallback": 78,
+     "first": 39,
+     "flow": 29,
+     "gate": 74,
+     "glm": 52,
+     "left_right": 55,
+     "length": 74,
+     "mask": 60,
+     "person": 47,
+     "pose": 71,
+     "previous": 72,
+     "raft": 75,
+     "reverse": 41,
+     "right_left": 23,
+     "skeleton": 78,
+     "translation": 75,
+     "wrist": 54
+    },
+    "n": 78,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 1,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 24,
+      "l": 22,
+      "net": -22,
+      "p": 4.76837158203125e-07,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 23,
+      "l": 23,
+      "net": -23,
+      "p": 2.384185791015625e-07,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 29,
+      "l": 6,
+      "net": 17,
+      "p": 0.002315700054168701,
+      "w": 23
+     }
+    },
+    "sensitivity": {
+     "all_correct": 30,
+     "changed_both": 29,
+     "changed_person": 20,
+     "changed_wrist": 17,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 39
+    }
+   }
+  },
+  "clean": {
+   "independent": {
+    "counts": {
+     "add": 17,
+     "appearance": 17,
+     "avg": 7,
+     "both": 6,
+     "color": 16,
+     "cv": 18,
+     "dense_add": 18,
+     "dense_cv": 18,
+     "dense_gate": 17,
+     "dots": 2,
+     "elbow": 4,
+     "fallback": 18,
+     "first": 4,
+     "flow": 10,
+     "gate": 17,
+     "glm": 8,
+     "left_right": 12,
+     "length": 12,
+     "mask": 12,
+     "person": 4,
+     "pose": 14,
+     "previous": 17,
+     "raft": 18,
+     "reverse": 6,
+     "right_left": 6,
+     "skeleton": 18,
+     "translation": 18,
+     "wrist": 7
+    },
+    "n": 18,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 1,
+      "l": 1,
+      "net": -1,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 10,
+      "l": 10,
+      "net": -10,
+      "p": 0.001953125,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 10,
+      "l": 10,
+      "net": -10,
+      "p": 0.001953125,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 9,
+      "l": 1,
+      "net": 6,
+      "p": 0.0703125,
+      "w": 7
+     }
+    },
+    "sensitivity": {
+     "all_correct": 1,
+     "changed_both": 8,
+     "changed_person": 4,
+     "changed_wrist": 12,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 4
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 18,
+     "appearance": 18,
+     "avg": 13,
+     "both": 12,
+     "color": 18,
+     "cv": 18,
+     "dense_add": 18,
+     "dense_cv": 18,
+     "dense_gate": 18,
+     "dots": 9,
+     "elbow": 15,
+     "fallback": 18,
+     "first": 9,
+     "flow": 12,
+     "gate": 18,
+     "glm": 16,
+     "left_right": 12,
+     "length": 18,
+     "mask": 16,
+     "person": 12,
+     "pose": 17,
+     "previous": 18,
+     "raft": 18,
+     "reverse": 9,
+     "right_left": 6,
+     "skeleton": 18,
+     "translation": 18,
+     "wrist": 14
+    },
+    "n": 18,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 2,
+      "l": 2,
+      "net": -2,
+      "p": 0.5,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 2,
+      "l": 2,
+      "net": -2,
+      "p": 0.5,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 9,
+      "l": 1,
+      "net": 7,
+      "p": 0.0390625,
+      "w": 8
+     }
+    },
+    "sensitivity": {
+     "all_correct": 9,
+     "changed_both": 6,
+     "changed_person": 6,
+     "changed_wrist": 4,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 10
+    }
+   }
+  },
+  "cross": {
+   "independent": {
+    "counts": {
+     "add": 27,
+     "appearance": 24,
+     "avg": 2,
+     "both": 4,
+     "color": 25,
+     "cv": 29,
+     "dense_add": 29,
+     "dense_cv": 30,
+     "dense_gate": 24,
+     "dots": 0,
+     "elbow": 11,
+     "fallback": 30,
+     "first": 5,
+     "flow": 8,
+     "gate": 26,
+     "glm": 5,
+     "left_right": 15,
+     "length": 20,
+     "mask": 10,
+     "person": 4,
+     "pose": 20,
+     "previous": 22,
+     "raft": 23,
+     "reverse": 8,
+     "right_left": 19,
+     "skeleton": 30,
+     "translation": 28,
+     "wrist": 2
+    },
+    "n": 34,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 6,
+      "l": 3,
+      "net": -2,
+      "p": 0.625,
+      "w": 1
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 1,
+      "l": 1,
+      "net": -1,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 29,
+      "l": 25,
+      "net": -24,
+      "p": 8.046627044677734e-07,
+      "w": 1
+     },
+     "glm_vs_dense_cv": {
+      "different": 27,
+      "l": 25,
+      "net": -25,
+      "p": 5.960464477539063e-08,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 12,
+      "l": 0,
+      "net": 5,
+      "p": 0.0625,
+      "w": 5
+     }
+    },
+    "sensitivity": {
+     "all_correct": 0,
+     "changed_both": 15,
+     "changed_person": 10,
+     "changed_wrist": 17,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 13
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 31,
+     "appearance": 30,
+     "avg": 17,
+     "both": 17,
+     "color": 27,
+     "cv": 31,
+     "dense_add": 32,
+     "dense_cv": 32,
+     "dense_gate": 31,
+     "dots": 12,
+     "elbow": 23,
+     "fallback": 34,
+     "first": 14,
+     "flow": 13,
+     "gate": 31,
+     "glm": 14,
+     "left_right": 15,
+     "length": 32,
+     "mask": 22,
+     "person": 13,
+     "pose": 28,
+     "previous": 31,
+     "raft": 32,
+     "reverse": 19,
+     "right_left": 19,
+     "skeleton": 34,
+     "translation": 32,
+     "wrist": 17
+    },
+    "n": 34,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 1,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 19,
+      "l": 17,
+      "net": -17,
+      "p": 1.52587890625e-05,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 18,
+      "l": 18,
+      "net": -18,
+      "p": 7.62939453125e-06,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 10,
+      "l": 4,
+      "net": 2,
+      "p": 0.75390625,
+      "w": 6
+     }
+    },
+    "sensitivity": {
+     "all_correct": 4,
+     "changed_both": 19,
+     "changed_person": 11,
+     "changed_wrist": 10,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 12
+    }
+   }
+  },
+  "flow_ok": {
+   "independent": {
+    "counts": {
+     "add": 25,
+     "appearance": 25,
+     "avg": 8,
+     "both": 5,
+     "color": 25,
+     "cv": 25,
+     "dense_add": 25,
+     "dense_cv": 25,
+     "dense_gate": 24,
+     "dots": 2,
+     "elbow": 6,
+     "fallback": 25,
+     "first": 7,
+     "flow": 25,
+     "gate": 24,
+     "glm": 11,
+     "left_right": 21,
+     "length": 21,
+     "mask": 15,
+     "person": 8,
+     "pose": 22,
+     "previous": 25,
+     "raft": 25,
+     "reverse": 6,
+     "right_left": 4,
+     "skeleton": 25,
+     "translation": 25,
+     "wrist": 8
+    },
+    "n": 25,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 14,
+      "l": 14,
+      "net": -14,
+      "p": 0.0001220703125,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 14,
+      "l": 14,
+      "net": -14,
+      "p": 0.0001220703125,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 15,
+      "l": 1,
+      "net": 9,
+      "p": 0.01171875,
+      "w": 10
+     }
+    },
+    "sensitivity": {
+     "all_correct": 3,
+     "changed_both": 12,
+     "changed_person": 5,
+     "changed_wrist": 13,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 10
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 25,
+     "appearance": 25,
+     "avg": 19,
+     "both": 16,
+     "color": 25,
+     "cv": 25,
+     "dense_add": 25,
+     "dense_cv": 25,
+     "dense_gate": 25,
+     "dots": 10,
+     "elbow": 22,
+     "fallback": 25,
+     "first": 13,
+     "flow": 25,
+     "gate": 25,
+     "glm": 19,
+     "left_right": 21,
+     "length": 25,
+     "mask": 21,
+     "person": 17,
+     "pose": 23,
+     "previous": 25,
+     "raft": 25,
+     "reverse": 14,
+     "right_left": 4,
+     "skeleton": 25,
+     "translation": 25,
+     "wrist": 20
+    },
+    "n": 25,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 6,
+      "l": 6,
+      "net": -6,
+      "p": 0.03125,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 6,
+      "l": 6,
+      "net": -6,
+      "p": 0.03125,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 13,
+      "l": 2,
+      "net": 9,
+      "p": 0.0224609375,
+      "w": 11
+     }
+    },
+    "sensitivity": {
+     "all_correct": 12,
+     "changed_both": 11,
+     "changed_person": 6,
+     "changed_wrist": 5,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 14
+    }
+   }
+  },
+  "near": {
+   "independent": {
+    "counts": {
+     "add": 59,
+     "appearance": 50,
+     "avg": 30,
+     "both": 22,
+     "color": 52,
+     "cv": 60,
+     "dense_add": 61,
+     "dense_cv": 61,
+     "dense_gate": 59,
+     "dots": 6,
+     "elbow": 17,
+     "fallback": 59,
+     "first": 23,
+     "flow": 17,
+     "gate": 59,
+     "glm": 25,
+     "left_right": 52,
+     "length": 47,
+     "mask": 44,
+     "person": 13,
+     "pose": 56,
+     "previous": 51,
+     "raft": 58,
+     "reverse": 17,
+     "right_left": 10,
+     "skeleton": 59,
+     "translation": 58,
+     "wrist": 29
+    },
+    "n": 62,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 4,
+      "l": 2,
+      "net": -1,
+      "p": 1.0,
+      "w": 1
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 38,
+      "l": 36,
+      "net": -35,
+      "p": 5.529727786779404e-10,
+      "w": 1
+     },
+     "glm_vs_dense_cv": {
+      "different": 37,
+      "l": 36,
+      "net": -36,
+      "p": 2.9103830456733704e-11,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 34,
+      "l": 3,
+      "net": 19,
+      "p": 0.00015652179718017578,
+      "w": 22
+     }
+    },
+    "sensitivity": {
+     "all_correct": 6,
+     "changed_both": 31,
+     "changed_person": 23,
+     "changed_wrist": 38,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 14
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 61,
+     "appearance": 58,
+     "avg": 55,
+     "both": 50,
+     "color": 57,
+     "cv": 61,
+     "dense_add": 61,
+     "dense_cv": 61,
+     "dense_gate": 61,
+     "dots": 32,
+     "elbow": 59,
+     "fallback": 62,
+     "first": 34,
+     "flow": 28,
+     "gate": 61,
+     "glm": 54,
+     "left_right": 52,
+     "length": 60,
+     "mask": 54,
+     "person": 46,
+     "pose": 60,
+     "previous": 59,
+     "raft": 61,
+     "reverse": 31,
+     "right_left": 10,
+     "skeleton": 62,
+     "translation": 61,
+     "wrist": 51
+    },
+    "n": 62,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 7,
+      "l": 7,
+      "net": -7,
+      "p": 0.015625,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 7,
+      "l": 7,
+      "net": -7,
+      "p": 0.015625,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 28,
+      "l": 3,
+      "net": 22,
+      "p": 2.744048833847046e-05,
+      "w": 25
+     }
+    },
+    "sensitivity": {
+     "all_correct": 35,
+     "changed_both": 16,
+     "changed_person": 15,
+     "changed_wrist": 11,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 37
+    }
+   }
+  },
+  "segmented": {
+   "independent": {
+    "counts": {
+     "add": 83,
+     "appearance": 72,
+     "avg": 31,
+     "both": 26,
+     "color": 74,
+     "cv": 86,
+     "dense_add": 87,
+     "dense_cv": 88,
+     "dense_gate": 80,
+     "dots": 5,
+     "elbow": 26,
+     "fallback": 85,
+     "first": 27,
+     "flow": 24,
+     "gate": 82,
+     "glm": 29,
+     "left_right": 65,
+     "length": 66,
+     "mask": 54,
+     "person": 16,
+     "pose": 74,
+     "previous": 71,
+     "raft": 79,
+     "reverse": 25,
+     "right_left": 26,
+     "skeleton": 85,
+     "translation": 83,
+     "wrist": 29
+    },
+    "n": 91,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 9,
+      "l": 5,
+      "net": -3,
+      "p": 0.453125,
+      "w": 2
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 1,
+      "l": 1,
+      "net": -1,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 63,
+      "l": 59,
+      "net": -57,
+      "p": 1.6410484082740595e-15,
+      "w": 2
+     },
+     "glm_vs_dense_cv": {
+      "different": 61,
+      "l": 59,
+      "net": -59,
+      "p": 3.469446951953614e-18,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 45,
+      "l": 3,
+      "net": 24,
+      "p": 8.430331945419312e-06,
+      "w": 27
+     }
+    },
+    "sensitivity": {
+     "all_correct": 6,
+     "changed_both": 42,
+     "changed_person": 32,
+     "changed_wrist": 51,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 27
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 89,
+     "appearance": 85,
+     "avg": 69,
+     "both": 65,
+     "color": 81,
+     "cv": 89,
+     "dense_add": 90,
+     "dense_cv": 90,
+     "dense_gate": 89,
+     "dots": 42,
+     "elbow": 77,
+     "fallback": 91,
+     "first": 46,
+     "flow": 40,
+     "gate": 89,
+     "glm": 65,
+     "left_right": 65,
+     "length": 88,
+     "mask": 76,
+     "person": 57,
+     "pose": 84,
+     "previous": 86,
+     "raft": 90,
+     "reverse": 47,
+     "right_left": 26,
+     "skeleton": 91,
+     "translation": 89,
+     "wrist": 65
+    },
+    "n": 91,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "dense_add_vs_dense_cv": {
+      "different": 0,
+      "l": 0,
+      "net": 0,
+      "p": 1.0,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 25,
+      "l": 24,
+      "net": -24,
+      "p": 1.1920928955078125e-07,
+      "w": 0
+     },
+     "glm_vs_dense_cv": {
+      "different": 25,
+      "l": 25,
+      "net": -25,
+      "p": 5.960464477539063e-08,
+      "w": 0
+     },
+     "glm_vs_dots": {
+      "different": 37,
+      "l": 7,
+      "net": 23,
+      "p": 0.00019107642583549023,
+      "w": 30
+     }
+    },
+    "sensitivity": {
+     "all_correct": 37,
+     "changed_both": 34,
+     "changed_person": 25,
+     "changed_wrist": 21,
+     "exclusive": 0,
+     "exclusive_without_dots": 0,
+     "invariant": 45
+    }
+   }
+  }
+ }
+}

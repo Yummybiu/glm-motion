@@ -1,0 +1,642 @@
+{
+ "groups": {
+  "all": {
+   "independent": {
+    "counts": {
+     "add": {
+      "available": 192,
+      "both": 78,
+      "individual": 171,
+      "missing": 0,
+      "same": 15,
+      "swapped": 3
+     },
+     "appearance": {
+      "available": 192,
+      "both": 22,
+      "individual": 104,
+      "missing": 0,
+      "same": 60,
+      "swapped": 14
+     },
+     "color": {
+      "available": 190,
+      "both": 27,
+      "individual": 110,
+      "missing": 2,
+      "same": 54,
+      "swapped": 13
+     },
+     "cv": {
+      "available": 192,
+      "both": 76,
+      "individual": 170,
+      "missing": 0,
+      "same": 18,
+      "swapped": 2
+     },
+     "dots": {
+      "available": 190,
+      "both": 12,
+      "individual": 97,
+      "missing": 1,
+      "same": 73,
+      "swapped": 10
+     },
+     "elbow": {
+      "available": 192,
+      "both": 28,
+      "individual": 116,
+      "missing": 0,
+      "same": 60,
+      "swapped": 8
+     },
+     "extension": {
+      "available": 192,
+      "both": 38,
+      "individual": 131,
+      "missing": 0,
+      "same": 55,
+      "swapped": 3
+     },
+     "gate": {
+      "available": 192,
+      "both": 65,
+      "individual": 160,
+      "missing": 0,
+      "same": 30,
+      "swapped": 1
+     },
+     "glm": {
+      "available": 189,
+      "both": 26,
+      "individual": 118,
+      "missing": 3,
+      "same": 63,
+      "swapped": 4
+     },
+     "mask": {
+      "available": 171,
+      "both": 54,
+      "individual": 137,
+      "missing": 16,
+      "same": 23,
+      "swapped": 3
+     },
+     "pose": {
+      "available": 192,
+      "both": 81,
+      "individual": 176,
+      "missing": 0,
+      "same": 14,
+      "swapped": 1
+     },
+     "prior_glm": {
+      "available": 187,
+      "both": 30,
+      "individual": 119,
+      "missing": 5,
+      "same": 56,
+      "swapped": 5
+     },
+     "ratio": {
+      "available": 192,
+      "both": 50,
+      "individual": 139,
+      "missing": 0,
+      "same": 39,
+      "swapped": 7
+     },
+     "shape": {
+      "available": 192,
+      "both": 47,
+      "individual": 140,
+      "missing": 0,
+      "same": 46,
+      "swapped": 3
+     }
+    },
+    "n": 96,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 12,
+      "l": 4,
+      "net": 2,
+      "p": 0.75390625,
+      "w": 6
+     },
+     "gate_vs_cv": {
+      "different": 32,
+      "l": 17,
+      "net": -11,
+      "p": 0.03468966484069824,
+      "w": 6
+     },
+     "glm_vs_cv": {
+      "different": 68,
+      "l": 52,
+      "net": -50,
+      "p": 1.6497914145929826e-13,
+      "w": 2
+     },
+     "glm_vs_dots": {
+      "different": 42,
+      "l": 7,
+      "net": 14,
+      "p": 0.012540951371192932,
+      "w": 21
+     },
+     "glm_vs_pose": {
+      "different": 66,
+      "l": 57,
+      "net": -55,
+      "p": 6.144390551909851e-15,
+      "w": 2
+     },
+     "glm_vs_shape": {
+      "different": 77,
+      "l": 33,
+      "net": -21,
+      "p": 0.0024589003220967243,
+      "w": 12
+     },
+     "prior_glm_vs_glm": {
+      "different": 24,
+      "l": 4,
+      "net": 4,
+      "p": 0.3876953125,
+      "w": 8
+     }
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": {
+      "available": 182,
+      "both": 88,
+      "individual": 176,
+      "missing": 5,
+      "same": 0,
+      "swapped": 3
+     },
+     "appearance": {
+      "available": 192,
+      "both": 51,
+      "individual": 102,
+      "missing": 0,
+      "same": 0,
+      "swapped": 45
+     },
+     "color": {
+      "available": 192,
+      "both": 58,
+      "individual": 116,
+      "missing": 0,
+      "same": 0,
+      "swapped": 38
+     },
+     "cv": {
+      "available": 172,
+      "both": 84,
+      "individual": 168,
+      "missing": 10,
+      "same": 0,
+      "swapped": 2
+     },
+     "dots": {
+      "available": 186,
+      "both": 46,
+      "individual": 92,
+      "missing": 3,
+      "same": 0,
+      "swapped": 47
+     },
+     "elbow": {
+      "available": 192,
+      "both": 82,
+      "individual": 164,
+      "missing": 0,
+      "same": 0,
+      "swapped": 14
+     },
+     "extension": {
+      "available": 192,
+      "both": 79,
+      "individual": 158,
+      "missing": 0,
+      "same": 0,
+      "swapped": 17
+     },
+     "gate": {
+      "available": 156,
+      "both": 77,
+      "individual": 154,
+      "missing": 18,
+      "same": 0,
+      "swapped": 1
+     },
+     "glm": {
+      "available": 186,
+      "both": 65,
+      "individual": 130,
+      "missing": 3,
+      "same": 0,
+      "swapped": 28
+     },
+     "mask": {
+      "available": 182,
+      "both": 76,
+      "individual": 152,
+      "missing": 5,
+      "same": 0,
+      "swapped": 15
+     },
+     "pose": {
+      "available": 192,
+      "both": 87,
+      "individual": 174,
+      "missing": 0,
+      "same": 0,
+      "swapped": 9
+     },
+     "prior_glm": {
+      "available": 190,
+      "both": 68,
+      "individual": 136,
+      "missing": 1,
+      "same": 0,
+      "swapped": 27
+     },
+     "ratio": {
+      "available": 192,
+      "both": 69,
+      "individual": 138,
+      "missing": 0,
+      "same": 0,
+      "swapped": 27
+     },
+     "shape": {
+      "available": 192,
+      "both": 83,
+      "individual": 166,
+      "missing": 0,
+      "same": 0,
+      "swapped": 13
+     }
+    },
+    "n": 96,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 5,
+      "l": 0,
+      "net": 4,
+      "p": 0.125,
+      "w": 4
+     },
+     "gate_vs_cv": {
+      "different": 10,
+      "l": 7,
+      "net": -7,
+      "p": 0.015625,
+      "w": 0
+     },
+     "glm_vs_cv": {
+      "different": 31,
+      "l": 22,
+      "net": -19,
+      "p": 0.00015652179718017578,
+      "w": 3
+     },
+     "glm_vs_dots": {
+      "different": 38,
+      "l": 9,
+      "net": 19,
+      "p": 0.0025632079923525453,
+      "w": 28
+     },
+     "glm_vs_pose": {
+      "different": 31,
+      "l": 26,
+      "net": -22,
+      "p": 5.947612226009369e-05,
+      "w": 4
+     },
+     "glm_vs_shape": {
+      "different": 32,
+      "l": 25,
+      "net": -18,
+      "p": 0.0021024015732109547,
+      "w": 7
+     },
+     "prior_glm_vs_glm": {
+      "different": 18,
+      "l": 6,
+      "net": 3,
+      "p": 0.60723876953125,
+      "w": 9
+     }
+    }
+   }
+  },
+  "archive": {
+   "independent": {
+    "counts": {
+     "add": 63,
+     "appearance": 14,
+     "color": 19,
+     "cv": 61,
+     "dots": 9,
+     "elbow": 24,
+     "extension": 32,
+     "gate": 52,
+     "glm": 17,
+     "mask": 42,
+     "pose": 64,
+     "prior_glm": 22,
+     "ratio": 41,
+     "shape": 41
+    },
+    "n": 78,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 10,
+      "l": 3,
+      "net": 2,
+      "p": 0.7265625,
+      "w": 5
+     },
+     "glm_vs_cv": {
+      "different": 60,
+      "l": 46,
+      "net": -44,
+      "p": 8.363087999896379e-12,
+      "w": 2
+     }
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 72,
+     "appearance": 39,
+     "color": 45,
+     "cv": 69,
+     "dots": 39,
+     "elbow": 67,
+     "extension": 64,
+     "gate": 63,
+     "glm": 52,
+     "mask": 60,
+     "pose": 69,
+     "prior_glm": 52,
+     "ratio": 56,
+     "shape": 69
+    },
+    "n": 78,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 4,
+      "l": 0,
+      "net": 3,
+      "p": 0.25,
+      "w": 3
+     },
+     "glm_vs_cv": {
+      "different": 26,
+      "l": 20,
+      "net": -17,
+      "p": 0.00048828125,
+      "w": 3
+     }
+    }
+   }
+  },
+  "clean": {
+   "independent": {
+    "counts": {
+     "add": 15,
+     "appearance": 8,
+     "color": 8,
+     "cv": 15,
+     "dots": 3,
+     "elbow": 4,
+     "extension": 6,
+     "gate": 13,
+     "glm": 9,
+     "mask": 12,
+     "pose": 17,
+     "prior_glm": 8,
+     "ratio": 9,
+     "shape": 6
+    },
+    "n": 18,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 2,
+      "l": 1,
+      "net": 0,
+      "p": 1.0,
+      "w": 1
+     },
+     "glm_vs_cv": {
+      "different": 8,
+      "l": 6,
+      "net": -6,
+      "p": 0.03125,
+      "w": 0
+     }
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 16,
+     "appearance": 12,
+     "color": 13,
+     "cv": 15,
+     "dots": 7,
+     "elbow": 15,
+     "extension": 15,
+     "gate": 14,
+     "glm": 13,
+     "mask": 16,
+     "pose": 18,
+     "prior_glm": 16,
+     "ratio": 13,
+     "shape": 14
+    },
+    "n": 18,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 1,
+      "l": 0,
+      "net": 1,
+      "p": 1.0,
+      "w": 1
+     },
+     "glm_vs_cv": {
+      "different": 5,
+      "l": 2,
+      "net": -2,
+      "p": 0.5,
+      "w": 0
+     }
+    }
+   }
+  },
+  "cross": {
+   "independent": {
+    "counts": {
+     "add": 23,
+     "appearance": 2,
+     "color": 5,
+     "cv": 22,
+     "dots": 2,
+     "elbow": 11,
+     "extension": 14,
+     "gate": 16,
+     "glm": 4,
+     "mask": 10,
+     "pose": 22,
+     "prior_glm": 5,
+     "ratio": 15,
+     "shape": 18
+    },
+    "n": 34,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 3,
+      "l": 0,
+      "net": 1,
+      "p": 1.0,
+      "w": 1
+     },
+     "glm_vs_cv": {
+      "different": 29,
+      "l": 19,
+      "net": -18,
+      "p": 4.00543212890625e-05,
+      "w": 1
+     }
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 27,
+     "appearance": 11,
+     "color": 16,
+     "cv": 26,
+     "dots": 10,
+     "elbow": 23,
+     "extension": 29,
+     "gate": 22,
+     "glm": 13,
+     "mask": 22,
+     "pose": 26,
+     "prior_glm": 14,
+     "ratio": 23,
+     "shape": 29
+    },
+    "n": 34,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 2,
+      "l": 0,
+      "net": 1,
+      "p": 1.0,
+      "w": 1
+     },
+     "glm_vs_cv": {
+      "different": 19,
+      "l": 14,
+      "net": -13,
+      "p": 0.0009765625,
+      "w": 1
+     }
+    }
+   }
+  },
+  "near": {
+   "independent": {
+    "counts": {
+     "add": 55,
+     "appearance": 20,
+     "color": 22,
+     "cv": 54,
+     "dots": 10,
+     "elbow": 17,
+     "extension": 24,
+     "gate": 49,
+     "glm": 22,
+     "mask": 44,
+     "pose": 59,
+     "prior_glm": 25,
+     "ratio": 35,
+     "shape": 29
+    },
+    "n": 62,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 9,
+      "l": 4,
+      "net": 1,
+      "p": 1.0,
+      "w": 5
+     },
+     "glm_vs_cv": {
+      "different": 39,
+      "l": 33,
+      "net": -32,
+      "p": 4.0745362639427185e-09,
+      "w": 1
+     }
+    }
+   },
+   "joint": {
+    "counts": {
+     "add": 61,
+     "appearance": 40,
+     "color": 42,
+     "cv": 58,
+     "dots": 36,
+     "elbow": 59,
+     "extension": 50,
+     "gate": 55,
+     "glm": 52,
+     "mask": 54,
+     "pose": 61,
+     "prior_glm": 54,
+     "ratio": 46,
+     "shape": 54
+    },
+    "n": 62,
+    "pairs": {
+     "add_vs_cv": {
+      "different": 3,
+      "l": 0,
+      "net": 3,
+      "p": 0.25,
+      "w": 3
+     },
+     "glm_vs_cv": {
+      "different": 12,
+      "l": 8,
+      "net": -6,
+      "p": 0.109375,
+      "w": 2
+     }
+    }
+   }
+  }
+ },
+ "timing": {
+  "points": {
+   "prompts": 384,
+   "seconds": 46.045,
+   "vision_per_prompt": 196
+  },
+  "rgb": {
+   "prompts": 384,
+   "seconds": 46.945,
+   "vision_per_prompt": 196
+  }
+ }
+}

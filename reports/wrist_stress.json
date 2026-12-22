@@ -1,0 +1,60 @@
+{
+ "filter": {
+  "original_cross": 34,
+  "original_near": 62,
+  "pass_after_swap": 82,
+  "same_category": 39
+ },
+ "gaps": {
+  "4": {
+   "base_independent": 89,
+   "base_joint": 96,
+   "independent": 89,
+   "joint": 96,
+   "n": 96
+  },
+  "8": {
+   "base_independent": 50,
+   "base_joint": 55,
+   "independent": 51,
+   "joint": 53,
+   "n": 55
+  },
+  "12": {
+   "base_independent": 41,
+   "base_joint": 44,
+   "independent": 38,
+   "joint": 43,
+   "n": 44
+  },
+  "16": {
+   "base_independent": 29,
+   "base_joint": 29,
+   "independent": 24,
+   "joint": 28,
+   "n": 29
+  }
+ },
+ "unchanged": {
+  "dense_cv": [
+   36,
+   37
+  ],
+  "dots": [
+   2,
+   19
+  ],
+  "glm": [
+   11,
+   25
+  ],
+  "raft": [
+   30,
+   37
+  ],
+  "skeleton": [
+   33,
+   39
+  ]
+ }
+}
