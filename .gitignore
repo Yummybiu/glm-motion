@@ -7,6 +7,11 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/moment_cache.py
+!/test_moment_cache.py
+!/reports/visual_cache.md
+!/reports/visual_cache.json
+!/reports/first_pass.md
 !/mark_tracks.py
 !/track_review.py
 !/test_track_review.py

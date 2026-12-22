@@ -1,0 +1,61 @@
+{
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "model": "GLM-4.6V-Flash",
+  "torch": "2.6.0+cu124",
+  "transformers": "5.8.0",
+  "attention": "sdpa",
+  "queries": 3,
+  "windows": 24,
+  "frames_per_window": 4,
+  "frames": 96,
+  "comparisons": [
+    {
+      "mode": "per_frame",
+      "windows": 24,
+      "queries": 3,
+      "requests": 72,
+      "all_four_equal": 0,
+      "flips": 3,
+      "normal_s": 17.188947,
+      "normal_ms": 235.3562,
+      "hot_ms": 110.37875,
+      "build_s": 1.960012,
+      "layout_s": 0.142882,
+      "hot_s": 8.103496,
+      "cached_total_s": 10.20639,
+      "cpu_mib": 45.0
+    },
+    {
+      "mode": "matched",
+      "windows": 24,
+      "queries": 3,
+      "requests": 72,
+      "all_four_equal": 72,
+      "flips": 0,
+      "normal_s": 17.527743,
+      "normal_ms": 245.25115,
+      "hot_ms": 107.27855,
+      "build_s": 3.324214,
+      "layout_s": 0.058048,
+      "hot_s": 7.725671,
+      "cached_total_s": 11.107933,
+      "cpu_mib": 90.0
+    },
+    {
+      "mode": "matched_compact",
+      "windows": 24,
+      "queries": 3,
+      "requests": 72,
+      "all_four_equal": 72,
+      "flips": 0,
+      "normal_s": 17.308967,
+      "normal_ms": 236.47355,
+      "hot_ms": 110.6059,
+      "build_s": 3.065287,
+      "layout_s": 0.058155,
+      "hot_s": 7.95198,
+      "cached_total_s": 11.075422,
+      "cpu_mib": 45.0
+    }
+  ]
+}
