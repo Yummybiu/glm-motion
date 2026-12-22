@@ -1,0 +1,88 @@
+{
+  "1": {
+    "sources": 5,
+    "pairs": 52,
+    "counts": {
+      "baseline": {
+        "assignment": 39,
+        "tied": 0,
+        "both": 8,
+        "same_clip": 40
+      },
+      "candidate": {
+        "assignment": 45,
+        "tied": 1,
+        "both": 22,
+        "same_clip": 27
+      }
+    },
+    "changes": {
+      "assignment": {
+        "wins": 11,
+        "losses": 5
+      },
+      "both": {
+        "wins": 17,
+        "losses": 3
+      }
+    },
+    "events": 193,
+    "eligible": 133,
+    "retrieval": {
+      "GLM": {
+        "possible": 12,
+        "r1": 0,
+        "r5": 3
+      },
+      "CLIP": {
+        "possible": 12,
+        "r1": 1,
+        "r5": 3
+      }
+    },
+    "queries": 14
+  },
+  "2": {
+    "sources": 5,
+    "pairs": 30,
+    "counts": {
+      "baseline": {
+        "assignment": 24,
+        "tied": 0,
+        "both": 3,
+        "same_clip": 27
+      },
+      "candidate": {
+        "assignment": 25,
+        "tied": 1,
+        "both": 15,
+        "same_clip": 13
+      }
+    },
+    "changes": {
+      "assignment": {
+        "wins": 5,
+        "losses": 4
+      },
+      "both": {
+        "wins": 13,
+        "losses": 1
+      }
+    },
+    "events": 193,
+    "eligible": 77,
+    "retrieval": {
+      "GLM": {
+        "possible": 11,
+        "r1": 0,
+        "r5": 3
+      },
+      "CLIP": {
+        "possible": 11,
+        "r1": 0,
+        "r5": 2
+      }
+    },
+    "queries": 14
+  }
+}

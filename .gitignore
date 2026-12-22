@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/action_assignment.py
+!/test_action_assignment.py
+!/reports/action_assignment.json
+!/reports/action_assignment.md
 !/moment_cache.py
 !/test_moment_cache.py
 !/reports/visual_cache.md
