@@ -1,0 +1,360 @@
+{
+ "blind_log": {
+  "blank": {
+   "prompts": 124,
+   "seconds": 18.274
+  },
+  "paired": {
+   "prompts": 124,
+   "seconds": 19.347
+  },
+  "pixels": {
+   "prompts": 124,
+   "seconds": 18.27
+  }
+ },
+ "fresh": {
+  "all": {
+   "all": {
+    "accepted": 47,
+    "close_nearest": 34,
+    "correct": 42,
+    "flips": 9,
+    "gain": 6,
+    "loss": 2,
+    "near_gain": 2,
+    "supported": 33,
+    "total": 42,
+    "within05": 32,
+    "within10": 34
+   },
+   "blank": {
+    "accepted": 5,
+    "close_nearest": 35,
+    "correct": 40,
+    "flips": 5,
+    "gain": 3,
+    "loss": 1,
+    "near_gain": 2,
+    "stable": 0,
+    "supported": 32,
+    "total": 40,
+    "unanimous": 0,
+    "within05": 34,
+    "within10": 35
+   },
+   "keep": {
+    "accepted": 0,
+    "close_nearest": 33,
+    "correct": 38,
+    "flips": 0,
+    "gain": 0,
+    "loss": 0,
+    "near_gain": 0,
+    "supported": 32,
+    "total": 38,
+    "within05": 32,
+    "within10": 33
+   },
+   "paired": {
+    "accepted": 5,
+    "close_nearest": 35,
+    "correct": 40,
+    "flips": 5,
+    "gain": 3,
+    "loss": 1,
+    "near_gain": 2,
+    "stable": 1,
+    "supported": 32,
+    "total": 40,
+    "unanimous": 0,
+    "within05": 34,
+    "within10": 35
+   },
+   "pixels": {
+    "accepted": 5,
+    "close_nearest": 35,
+    "correct": 41,
+    "flips": 5,
+    "gain": 4,
+    "loss": 1,
+    "near_gain": 2,
+    "stable": 4,
+    "supported": 33,
+    "total": 41,
+    "unanimous": 0,
+    "within05": 34,
+    "within10": 35
+   },
+   "real_vs_blank": {
+    "blank_only": 0,
+    "different": 0,
+    "real_only": 0
+   }
+  },
+  "bias": {
+   "gray": {
+    "any_tie": 0,
+    "both_A": 47,
+    "both_B": 0,
+    "same_meaning": 0
+   },
+   "real": {
+    "any_tie": 2,
+    "both_A": 44,
+    "both_B": 0,
+    "same_meaning": 1
+   }
+  },
+  "near": {
+   "all": {
+    "accepted": 10,
+    "close_nearest": 5,
+    "correct": 8,
+    "flips": 4,
+    "gain": 3,
+    "loss": 0,
+    "near_gain": 1,
+    "supported": 5,
+    "total": 41,
+    "within05": 5,
+    "within10": 5
+   },
+   "blank": {
+    "accepted": 2,
+    "close_nearest": 5,
+    "correct": 6,
+    "flips": 2,
+    "gain": 1,
+    "loss": 0,
+    "near_gain": 1,
+    "stable": 0,
+    "supported": 4,
+    "total": 39,
+    "unanimous": 0,
+    "within05": 5,
+    "within10": 5
+   },
+   "keep": {
+    "accepted": 0,
+    "close_nearest": 4,
+    "correct": 5,
+    "flips": 0,
+    "gain": 0,
+    "loss": 0,
+    "near_gain": 0,
+    "supported": 4,
+    "total": 38,
+    "within05": 4,
+    "within10": 4
+   },
+   "paired": {
+    "accepted": 2,
+    "close_nearest": 5,
+    "correct": 6,
+    "flips": 2,
+    "gain": 1,
+    "loss": 0,
+    "near_gain": 1,
+    "stable": 1,
+    "supported": 4,
+    "total": 39,
+    "unanimous": 0,
+    "within05": 5,
+    "within10": 5
+   },
+   "pixels": {
+    "accepted": 3,
+    "close_nearest": 5,
+    "correct": 8,
+    "flips": 3,
+    "gain": 3,
+    "loss": 0,
+    "near_gain": 1,
+    "stable": 1,
+    "supported": 5,
+    "total": 41,
+    "unanimous": 0,
+    "within05": 5,
+    "within10": 5
+   },
+   "real_vs_blank": {
+    "blank_only": 0,
+    "different": 0,
+    "real_only": 0
+   }
+  }
+ },
+ "old": {
+  "all": {
+   "all": {
+    "accepted": 205,
+    "close_nearest": 142,
+    "correct": 175,
+    "flips": 22,
+    "gain": 8,
+    "loss": 11,
+    "near_gain": 4,
+    "supported": 154,
+    "total": 175,
+    "within05": 126,
+    "within10": 143
+   },
+   "blank": {
+    "accepted": 3,
+    "close_nearest": 150,
+    "correct": 177,
+    "flips": 3,
+    "gain": 1,
+    "loss": 2,
+    "near_gain": 0,
+    "stable": 0,
+    "supported": 156,
+    "total": 177,
+    "unanimous": 0,
+    "within05": 123,
+    "within10": 152
+   },
+   "keep": {
+    "accepted": 0,
+    "close_nearest": 152,
+    "correct": 178,
+    "flips": 0,
+    "gain": 0,
+    "loss": 0,
+    "near_gain": 0,
+    "supported": 157,
+    "total": 178,
+    "within05": 125,
+    "within10": 154
+   },
+   "paired": {
+    "accepted": 8,
+    "close_nearest": 151,
+    "correct": 176,
+    "flips": 8,
+    "gain": 2,
+    "loss": 4,
+    "near_gain": 1,
+    "stable": 1,
+    "supported": 156,
+    "total": 176,
+    "unanimous": 0,
+    "within05": 124,
+    "within10": 153
+   },
+   "pixels": {
+    "accepted": 13,
+    "close_nearest": 153,
+    "correct": 179,
+    "flips": 13,
+    "gain": 6,
+    "loss": 5,
+    "near_gain": 3,
+    "stable": 3,
+    "supported": 158,
+    "total": 179,
+    "unanimous": 0,
+    "within05": 126,
+    "within10": 155
+   },
+   "real_vs_blank": {
+    "blank_only": 4,
+    "different": 9,
+    "real_only": 3
+   }
+  },
+  "bias": {
+   "gray": {
+    "any_tie": 2,
+    "both_A": 203,
+    "both_B": 0,
+    "same_meaning": 0
+   },
+   "real": {
+    "any_tie": 3,
+    "both_A": 200,
+    "both_B": 0,
+    "same_meaning": 2
+   }
+  },
+  "fixed": {
+   "all": {
+    "accepted": 21,
+    "close_nearest": 7,
+    "correct": 12,
+    "flips": 10,
+    "gain": 3,
+    "loss": 4,
+    "near_gain": 2,
+    "supported": 9,
+    "total": 183,
+    "within05": 5,
+    "within10": 8
+   },
+   "blank": {
+    "accepted": 1,
+    "close_nearest": 6,
+    "correct": 12,
+    "flips": 1,
+    "gain": 0,
+    "loss": 1,
+    "near_gain": 0,
+    "stable": 0,
+    "supported": 8,
+    "total": 183,
+    "unanimous": 0,
+    "within05": 4,
+    "within10": 7
+   },
+   "keep": {
+    "accepted": 0,
+    "close_nearest": 7,
+    "correct": 13,
+    "flips": 0,
+    "gain": 0,
+    "loss": 0,
+    "near_gain": 0,
+    "supported": 9,
+    "total": 184,
+    "within05": 5,
+    "within10": 8
+   },
+   "paired": {
+    "accepted": 5,
+    "close_nearest": 5,
+    "correct": 10,
+    "flips": 5,
+    "gain": 0,
+    "loss": 3,
+    "near_gain": 0,
+    "stable": 0,
+    "supported": 7,
+    "total": 181,
+    "unanimous": 0,
+    "within05": 3,
+    "within10": 6
+   },
+   "pixels": {
+    "accepted": 6,
+    "close_nearest": 7,
+    "correct": 13,
+    "flips": 6,
+    "gain": 2,
+    "loss": 2,
+    "near_gain": 1,
+    "stable": 0,
+    "supported": 9,
+    "total": 184,
+    "unanimous": 0,
+    "within05": 4,
+    "within10": 8
+   },
+   "real_vs_blank": {
+    "blank_only": 2,
+    "different": 4,
+    "real_only": 0
+   }
+  }
+ }
+}

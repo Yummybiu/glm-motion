@@ -1,0 +1,120 @@
+{
+ "fresh": {
+  "all": {
+   "different": 1,
+   "flips": 9,
+   "marks": {
+    "accept": 4,
+    "correct": 40,
+    "gain": 3,
+    "loss": 1,
+    "stable": 3
+   },
+   "marks_only": 0,
+   "overlap": {
+    "also_confidence": 2,
+    "also_markers": 3,
+    "also_motion": 0,
+    "gains": 4,
+    "outside_all_listed": 0,
+    "outside_markers_and_confidence": 0
+   },
+   "pixels": {
+    "accept": 5,
+    "correct": 41,
+    "gain": 4,
+    "loss": 1,
+    "stable": 4
+   },
+   "pixels_only": 1
+  },
+  "near": {
+   "different": 0,
+   "flips": 4,
+   "marks": {
+    "accept": 3,
+    "correct": 41,
+    "gain": 3,
+    "loss": 0,
+    "stable": 0
+   },
+   "marks_only": 0,
+   "overlap": {
+    "also_confidence": 1,
+    "also_markers": 3,
+    "also_motion": 0,
+    "gains": 3,
+    "outside_all_listed": 0,
+    "outside_markers_and_confidence": 0
+   },
+   "pixels": {
+    "accept": 3,
+    "correct": 41,
+    "gain": 3,
+    "loss": 0,
+    "stable": 1
+   },
+   "pixels_only": 0
+  }
+ },
+ "old": {
+  "all": {
+   "different": 12,
+   "flips": 22,
+   "marks": {
+    "accept": 9,
+    "correct": 178,
+    "gain": 4,
+    "loss": 4,
+    "stable": 4
+   },
+   "marks_only": 5,
+   "overlap": {
+    "also_confidence": 0,
+    "also_markers": 3,
+    "also_motion": 2,
+    "gains": 6,
+    "outside_all_listed": 2,
+    "outside_markers_and_confidence": 3
+   },
+   "pixels": {
+    "accept": 13,
+    "correct": 179,
+    "gain": 6,
+    "loss": 5,
+    "stable": 3
+   },
+   "pixels_only": 6
+  },
+  "fixed": {
+   "different": 6,
+   "flips": 10,
+   "marks": {
+    "accept": 4,
+    "correct": 183,
+    "gain": 1,
+    "loss": 2,
+    "stable": 1
+   },
+   "marks_only": 2,
+   "overlap": {
+    "also_confidence": 0,
+    "also_markers": 1,
+    "also_motion": 0,
+    "gains": 2,
+    "outside_all_listed": 1,
+    "outside_markers_and_confidence": 1
+   },
+   "pixels": {
+    "accept": 6,
+    "correct": 184,
+    "gain": 2,
+    "loss": 2,
+    "stable": 0
+   },
+   "pixels_only": 3
+  }
+ },
+ "prompts": 124,
+ "seconds": 19.028
+}
