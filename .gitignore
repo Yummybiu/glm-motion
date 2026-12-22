@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/mark_tracks.py
+!/track_review.py
+!/test_track_review.py
+!/reports/track_review.md
 !/wrist_audit.py
 !/wrist_candidates.py
 !/wrist_controls.py

@@ -139,6 +139,10 @@ python motion.py search --views runs/demo --method hybrid --model models/GLM-4.6
 
 运行 `python pose_eval.py` 可用[配对计数](reports/pose_counts.json)复算新一组结果。[实验记录](reports/pose-transfer.md)里还有 Qwen3-VL 对照、短答训练和固定工具对话的失败案例。
 
+## 先核对轨迹里还有哪些信息
+
+[逐帧点选与匿名回放](reports/track_review.md)可将本地录像中的关节、球和场地参照点做成离线几何回放。复核者能在看原图前判断哪些事实只靠运动就能看清。按镜头重编轨迹号，缺失点保留空缺。工具无需模型，仓库不含比赛录像或人工判定结果。
+
 ## 还会漏掉什么
 
 在一个 35 段视频的小库里，开头这条查询找出了 3 段，标注里还有 5 段符合条件。就算给对了检索条件，跟错人、关节位置偏差或首尾帧缺少关键点也会影响结果。现在只比较首尾的竖直位移，中途抬起又放下的动作看不出来。
