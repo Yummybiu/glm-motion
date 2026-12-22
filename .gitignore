@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/frame_effect.py
+!/test_frame_effect.py
+!/reports/frame_effect.md
 !/action_assignment.py
 !/test_action_assignment.py
 !/reports/action_assignment.json
