@@ -17,6 +17,12 @@
 !/progression.py
 !/choose_evidence.py
 !/phase_replay.py
+!/transfer_replay.py
+!/release_checks.py
+!/secondlook.py
+!/test_release.py
+!/transfer_prompts.py
+!/reports/release_transfer.md
 !/test_phase_eval.py
 !/reports/bowling_phases.md
 !/window_contract.py
