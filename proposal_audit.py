@@ -1,13 +1,13 @@
 """Separate proposal coverage, reranking and boundary refinement on an ordered clip.
 
-The reader consumes precomputed triples (held, separated, unknown). Only audit()
-receives a reference. Returned frame numbers are inclusive, starting from zero.
+The reader consumes precomputed triples (held, separated, unknown). References
+only enter scoring. Returned frame numbers are inclusive, starting from zero.
 """
 from math import isfinite
 
 from release_location import locate
 from temporal_veto import evidence
-from transfer_replay import combine, evidence as timing
+from transfer_replay import best_gap, combine, contact_drop, evidence as timing
 
 
 def proposals(wrist_height):
@@ -97,3 +97,59 @@ def reread(frames, read, choose_gap):
         values[i] = tuple(read(i))
     ix = sorted(values)
     return dict(frames=ix, selected=j, **locate(ix, [values[t] for t in ix]))
+
+
+def relation_gap(states):
+    """Spend the two extra reads where held minus separated drops most."""
+    return best_gap(contact_drop(states))
+
+
+def search(n, read, choose_gap=relation_gap):
+    """Search a clip at stride 9, sharing single-image observations across windows.
+
+    read(i) must return the same independent observation across contexts. A hit
+    in the cache does not reveal any scores to the selector ahead of its turn.
+    """
+    if type(n) is not int or n < 28:
+        raise ValueError("Need at least one complete 28-frame window")
+    starts = list(range(0, n - 27, 9))
+    if starts[-1] != n - 28:
+        starts.append(n - 28)
+    cache = {}
+
+    def lookup(i):
+        if i not in cache:
+            cache[i] = tuple(read(i))
+        return cache[i]
+
+    windows = []
+    for start in starts:
+        frames = [start + offset for offset in (0, 9, 18, 27)]
+        result = reread(frames, lookup, choose_gap)
+        windows.append(dict(start=start, **result))
+    winner = max(windows, key=lambda row: row["score"])
+    i, j = winner["pair"]
+    c, f, u = cache[i]
+    x, y, z = cache[j]
+    return dict(
+        winner=winner,
+        windows=windows,
+        reads=6 * len(windows),
+        unique=len(cache),
+        state_support=c > max(f, u) and y > max(x, z),
+    )
+
+
+def assess_search(result, reference):
+    """Report width sensitivity separately from the predeclared 8-frame limit."""
+    pair = result["winner"]["pair"]
+    return dict(
+        **timing(pair, reference),
+        span=pair[1] - pair[0],
+        bracket_at_nine=timing(pair, reference, span=9)["bracket"],
+        reachable=any(
+            timing([a, b], reference)["bracket"]
+            for row in result["windows"]
+            for a, b in zip(row["frames"], row["frames"][1:])
+        ),
+    )

@@ -1,6 +1,6 @@
 import unittest
 
-from proposal_audit import proposals, audit, indices, rank, reread
+from proposal_audit import proposals, audit, indices, rank, reread, search, assess_search
 from transfer_replay import best_gap, contact_drop
 
 
@@ -58,3 +58,40 @@ class ProposalAuditTests(unittest.TestCase):
         self.assertEqual(r["pair"], [12, 15])
         with self.assertRaises(ValueError):
             reread([0, 9, 18, 27], read, lambda s: -1)
+
+    def test_width_can_change_the_result(self):
+        def read(i):
+            return (5, 1, 0) if i < 6 else (1, 5, 0)
+
+        fixed = search(28, read, lambda _: 1)
+        dynamic = search(28, read)
+        self.assertEqual(fixed["winner"]["pair"], [0, 9])
+        self.assertEqual(dynamic["winner"]["pair"], [3, 6])
+        self.assertTrue(dynamic["state_support"])
+        old = assess_search(fixed, [5, 6])
+        self.assertTrue(old["hit"] and old["bracket_at_nine"])
+        self.assertFalse(old["bracket"] or old["reachable"])
+        self.assertTrue(assess_search(dynamic, [5, 6])["bracket"])
+
+    def test_boundaries_ties_and_cache(self):
+        calls = []
+
+        def read(i):
+            calls.append(i)
+            return (1, 4, 0)
+
+        r = search(39, read)
+        self.assertEqual([w["start"] for w in r["windows"]], [0, 9, 11])
+        self.assertEqual(r["winner"]["start"], 0)
+        self.assertEqual(max(calls), 38)
+        self.assertEqual(r["reads"], 18)
+        self.assertEqual(len(calls), len(set(calls)))
+        self.assertLess(r["unique"], r["reads"])
+        self.assertFalse(r["state_support"])
+        with self.assertRaises(ValueError):
+            search(27, read)
+
+    def test_location_without_state_change(self):
+        r = search(28, lambda i: (2, 3 if i < 6 else 6, 0))
+        self.assertTrue(assess_search(r, [5, 6])["bracket"])
+        self.assertFalse(r["state_support"])
