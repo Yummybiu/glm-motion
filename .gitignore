@@ -39,6 +39,9 @@
 !/pair_order.py
 !/test_pair_order.py
 !/reports/pair_order.md
+!/window_order.py
+!/test_window_order.py
+!/reports/window_order.md
 !/test_temporal_veto.py
 !/reports/temporal_veto.md
 !/test_phase_eval.py
