@@ -42,6 +42,9 @@
 !/window_order.py
 !/test_window_order.py
 !/reports/window_order.md
+!/event_controls.py
+!/test_event_controls.py
+!/reports/event_controls.md
 !/test_temporal_veto.py
 !/reports/temporal_veto.md
 !/test_phase_eval.py
