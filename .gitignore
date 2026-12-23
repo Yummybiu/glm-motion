@@ -11,6 +11,14 @@
 !/motion_budget.py
 !/test_motion_budget.py
 !/reports/dense_motion.md
+!/phase_eval.py
+!/phase_glm.py
+!/relations.py
+!/progression.py
+!/choose_evidence.py
+!/phase_replay.py
+!/test_phase_eval.py
+!/reports/bowling_phases.md
 !/window_contract.py
 !/test_window_contract.py
 !/window_signals.py
