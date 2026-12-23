@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[真假出手与时间定位](reports/temporal_veto.md)把动作配对、是否推荐和返回哪两帧分开评估。固定六帧预算，158 条日常物品片段中，逐帧关系规则相对直接问将误推从 23 条降至 15 条，取消先后约束只多错 1 条。在 18 段保龄球录像的 90 个位置设置中，六帧关系方向差有 68 次选对窗口，其中 58 次返回的相邻帧包住了出手。提供[逐帧判读](release_window.py)、[定位](release_location.py)和[证据检查](support_audit.py)。
+
 [多机位出手检索和假投反例](reports/release_transfer.md)在 129 条真实录像上分开验证画面判读、主动回看与误报。17 条可定位的保龄球录像中，固定粗排和回看时刻，只换最终读者，定位命中从 4 条提高到 10 条。让 GLM 接管回看位置后为 9 条。提供[稀疏索引和回放](release_checks.py)、[逐帧读图与选段](transfer_prompts.py)和[配对评测](transfer_replay.py)。
 
 [同一画面检索出手与收势](reports/bowling_phases.md)固定一条录像中的 8 次投球，检查模型因换问题换片段时是否真的选对。GLM 逐帧接触分的变化能定位 7 次离手，知道球道方向的规则定位了 8 次。提供[GLM 读图接口](phase_glm.py)、遮挡对照结果和[离线重放](phase_replay.py)。
