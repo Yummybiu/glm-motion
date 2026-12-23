@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/dense_motion.py
+!/motion_budget.py
+!/test_motion_budget.py
+!/reports/dense_motion.md
 !/window_contract.py
 !/test_window_contract.py
 !/window_signals.py
