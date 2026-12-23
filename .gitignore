@@ -36,6 +36,9 @@
 !/proposal_audit.py
 !/test_proposal_audit.py
 !/reports/proposal_audit.md
+!/pair_order.py
+!/test_pair_order.py
+!/reports/pair_order.md
 !/test_temporal_veto.py
 !/reports/temporal_veto.md
 !/test_phase_eval.py
