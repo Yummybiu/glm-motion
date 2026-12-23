@@ -7,6 +7,11 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/window_contract.py
+!/test_window_contract.py
+!/window_signals.py
+!/test_window_signals.py
+!/reports/window_contract.md
 !/frame_effect.py
 !/test_frame_effect.py
 !/reports/frame_effect.md
