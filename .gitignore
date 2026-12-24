@@ -39,6 +39,9 @@
 !/forecast_audit.py
 !/test_forecast_audit.py
 !/reports/forecast_audit.md
+!/view_audit.py
+!/test_view_audit.py
+!/reports/view_audit.md
 !/pair_order.py
 !/test_pair_order.py
 !/reports/pair_order.md
