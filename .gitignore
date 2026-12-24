@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/release_paths.py
+!/release_questions.py
+!/test_release_paths.py
+!/reports/release_paths.md
 !/dense_motion.py
 !/motion_budget.py
 !/test_motion_budget.py
