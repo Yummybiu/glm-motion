@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/evidence_pairs.py
+!/test_evidence_pairs.py
+!/reports/evidence_pairs.md
 !/phase_score.py
 !/test_phase_score.py
 !/reports/phase_score.md
