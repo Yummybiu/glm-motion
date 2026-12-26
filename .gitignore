@@ -7,6 +7,12 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/target_binding.py
+!/target_budget.py
+!/target_questions.py
+!/target_contest.py
+!/test_target_binding.py
+!/reports/target_binding.md
 !/release_paths.py
 !/release_questions.py
 !/test_release_paths.py
