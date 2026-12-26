@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/phase_score.py
+!/test_phase_score.py
+!/reports/phase_score.md
 !/repeat_timing.py
 !/test_repeat_timing.py
 !/reports/repeat_timing.md
