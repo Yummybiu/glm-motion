@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/phase_binding.py
+!/test_phase_binding.py
+!/reports/phase_binding.md
 !/evidence_pairs.py
 !/test_evidence_pairs.py
 !/reports/evidence_pairs.md
