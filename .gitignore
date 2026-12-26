@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/repeat_timing.py
+!/test_repeat_timing.py
+!/reports/repeat_timing.md
 !/target_binding.py
 !/target_budget.py
 !/target_questions.py
