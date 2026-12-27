@@ -8,6 +8,10 @@
 !/.github/workflows/tests.yml
 !/README.md
 !/sequence_metrics.py
+!/sequence_contrast.py
+!/test_sequence_contrast.py
+!/reports/sequence_contrast.md
+!/reports/sequence_contrast.json
 !/test_sequence_metrics.py
 !/reports/sequence_pilot.md
 !/reports/sequence_pilot.json
