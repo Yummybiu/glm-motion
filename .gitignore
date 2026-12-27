@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/joint_evidence.py
+!/test_joint_evidence.py
+!/reports/joint_evidence.md
+!/reports/joint_outcomes.json
 !/phase_binding.py
 !/test_phase_binding.py
 !/reports/phase_binding.md
