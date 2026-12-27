@@ -8,6 +8,10 @@
 !/.github/workflows/tests.yml
 !/README.md
 !/sequence_metrics.py
+!/reversal_audit.py
+!/test_reversal_audit.py
+!/reports/reversal_audit.md
+!/reports/reversal_audit.json
 !/overlap_audit.py
 !/test_overlap_audit.py
 !/reports/overlap_audit.md
