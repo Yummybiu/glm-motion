@@ -8,6 +8,10 @@
 !/.github/workflows/tests.yml
 !/README.md
 !/sequence_metrics.py
+!/interval_index.py
+!/test_interval_index.py
+!/reports/interval_index.md
+!/reports/interval_index.json
 !/sequence_contrast.py
 !/test_sequence_contrast.py
 !/reports/sequence_contrast.md
