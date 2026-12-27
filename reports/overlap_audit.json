@@ -1,0 +1,3565 @@
+{
+  "gap": 80,
+  "scopes": {
+    "all": {
+      "sessions": 21,
+      "groups": 192,
+      "queries": 6768,
+      "negative": 5525,
+      "methods": {
+        "glm_coverage": {
+          "joint": 290,
+          "fp": 5523,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 237,
+            "every_hit": 113,
+            "count": 288
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2412,
+            "answer": 115,
+            "joint": 55,
+            "only_left": 191,
+            "only_right": 187,
+            "neither": 5165,
+            "conflict": 43
+          },
+          "shared": {
+            "n": 492,
+            "possible": 178,
+            "answer": 92,
+            "joint": 51,
+            "only_left": 2,
+            "only_right": 122,
+            "neither": 317,
+            "conflict": 3,
+            "wins": 7,
+            "losses": 86
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 54,
+            "answer": 26,
+            "joint": 12,
+            "only_left": 0,
+            "only_right": 40,
+            "neither": 131,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 227,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 145,
+            "only_right": 53,
+            "neither": 514,
+            "conflict": 5
+          },
+          "different": {
+            "n": 173,
+            "possible": 24,
+            "answer": 23,
+            "joint": 4,
+            "only_left": 42,
+            "only_right": 10,
+            "neither": 117,
+            "conflict": 1
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1983,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 4217,
+            "conflict": 34
+          },
+          "unique_stable_available": {
+            "n": 110,
+            "possible": 110,
+            "answer": 32,
+            "joint": 32,
+            "only_left": 1,
+            "only_right": 76,
+            "neither": 1,
+            "conflict": 1
+          }
+        },
+        "cv_coverage": {
+          "joint": 3102,
+          "fp": 1406,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 208,
+            "every_hit": 198,
+            "count": 338
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2412,
+            "answer": 3453,
+            "joint": 2195,
+            "only_left": 379,
+            "only_right": 418,
+            "neither": 2606,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 178,
+            "answer": 241,
+            "joint": 130,
+            "only_left": 0,
+            "only_right": 10,
+            "neither": 352,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 0
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 54,
+            "answer": 73,
+            "joint": 36,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 141,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 227,
+            "answer": 299,
+            "joint": 173,
+            "only_left": 97,
+            "only_right": 108,
+            "neither": 334,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 24,
+            "answer": 48,
+            "joint": 12,
+            "only_left": 24,
+            "only_right": 27,
+            "neither": 110,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1983,
+            "answer": 2865,
+            "joint": 1880,
+            "only_left": 258,
+            "only_right": 273,
+            "neither": 1810,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 110,
+            "possible": 110,
+            "answer": 82,
+            "joint": 82,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 24,
+            "conflict": 0
+          }
+        },
+        "glm_pixels": {
+          "joint": 230,
+          "fp": 5525,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 230,
+            "every_hit": 52,
+            "count": 230
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2412,
+            "answer": 22,
+            "joint": 3,
+            "only_left": 193,
+            "only_right": 185,
+            "neither": 5217,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 178,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 178,
+            "neither": 314,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 130
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 54,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 54,
+            "neither": 129,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 227,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 149,
+            "only_right": 0,
+            "neither": 563,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 24,
+            "answer": 22,
+            "joint": 3,
+            "only_left": 44,
+            "only_right": 7,
+            "neither": 119,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1983,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 4221,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 110,
+            "possible": 110,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 110,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "glm_numbers": {
+          "joint": 234,
+          "fp": 5525,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 230,
+            "every_hit": 56,
+            "count": 234
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2412,
+            "answer": 28,
+            "joint": 7,
+            "only_left": 193,
+            "only_right": 184,
+            "neither": 5214,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 178,
+            "answer": 6,
+            "joint": 4,
+            "only_left": 0,
+            "only_right": 174,
+            "neither": 314,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 126
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 54,
+            "answer": 2,
+            "joint": 1,
+            "only_left": 0,
+            "only_right": 53,
+            "neither": 129,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 227,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 149,
+            "only_right": 3,
+            "neither": 560,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 24,
+            "answer": 22,
+            "joint": 3,
+            "only_left": 44,
+            "only_right": 7,
+            "neither": 119,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1983,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 4221,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 110,
+            "possible": 110,
+            "answer": 1,
+            "joint": 1,
+            "only_left": 0,
+            "only_right": 109,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "first": {
+          "joint": 230,
+          "fp": 5525,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 230,
+            "every_hit": 52,
+            "count": 230
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2412,
+            "answer": 22,
+            "joint": 3,
+            "only_left": 193,
+            "only_right": 185,
+            "neither": 5217,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 178,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 178,
+            "neither": 314,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 130
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 54,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 54,
+            "neither": 129,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 227,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 149,
+            "only_right": 0,
+            "neither": 563,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 24,
+            "answer": 22,
+            "joint": 3,
+            "only_left": 44,
+            "only_right": 7,
+            "neither": 119,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1983,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 4221,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 110,
+            "possible": 110,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 110,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "none": {
+          "joint": 2879,
+          "fp": 0,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 0,
+            "every_hit": 0,
+            "count": 0
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2412,
+            "answer": 4221,
+            "joint": 1983,
+            "only_left": 399,
+            "only_right": 436,
+            "neither": 2780,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 178,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 492,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 130
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 54,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 183,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 227,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 161,
+            "only_right": 182,
+            "neither": 369,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 24,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 173,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1983,
+            "answer": 4221,
+            "joint": 1983,
+            "only_left": 238,
+            "only_right": 254,
+            "neither": 1746,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 110,
+            "possible": 110,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 110,
+            "conflict": 0
+          }
+        },
+        "cv_static": {
+          "joint": 3045,
+          "fp": 1385,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 201,
+            "every_hit": 192,
+            "count": 332
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2384,
+            "answer": 3451,
+            "joint": 2139,
+            "only_left": 371,
+            "only_right": 435,
+            "neither": 2653,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 188,
+            "answer": 240,
+            "joint": 131,
+            "only_left": 0,
+            "only_right": 9,
+            "neither": 352,
+            "conflict": 0,
+            "wins": 20,
+            "losses": 19
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 57,
+            "answer": 75,
+            "joint": 36,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 143,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 228,
+            "answer": 286,
+            "joint": 163,
+            "only_left": 97,
+            "only_right": 115,
+            "neither": 337,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 26,
+            "answer": 56,
+            "joint": 14,
+            "only_left": 20,
+            "only_right": 25,
+            "neither": 114,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1942,
+            "answer": 2869,
+            "joint": 1831,
+            "only_left": 254,
+            "only_right": 286,
+            "neither": 1850,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 112,
+            "possible": 112,
+            "answer": 81,
+            "joint": 81,
+            "only_left": 0,
+            "only_right": 1,
+            "neither": 30,
+            "conflict": 0
+          }
+        },
+        "glm_static": {
+          "joint": 300,
+          "fp": 5523,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 244,
+            "every_hit": 117,
+            "count": 298
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2384,
+            "answer": 115,
+            "joint": 64,
+            "only_left": 191,
+            "only_right": 193,
+            "neither": 5150,
+            "conflict": 47
+          },
+          "shared": {
+            "n": 492,
+            "possible": 188,
+            "answer": 89,
+            "joint": 54,
+            "only_left": 3,
+            "only_right": 124,
+            "neither": 311,
+            "conflict": 3,
+            "wins": 15,
+            "losses": 91
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 57,
+            "answer": 25,
+            "joint": 13,
+            "only_left": 0,
+            "only_right": 40,
+            "neither": 130,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 228,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 149,
+            "only_right": 56,
+            "neither": 507,
+            "conflict": 5
+          },
+          "different": {
+            "n": 173,
+            "possible": 26,
+            "answer": 26,
+            "joint": 10,
+            "only_left": 37,
+            "only_right": 11,
+            "neither": 115,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1942,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 4217,
+            "conflict": 39
+          },
+          "unique_stable_available": {
+            "n": 112,
+            "possible": 112,
+            "answer": 36,
+            "joint": 36,
+            "only_left": 1,
+            "only_right": 72,
+            "neither": 3,
+            "conflict": 1
+          }
+        },
+        "cv_body": {
+          "joint": 3142,
+          "fp": 1308,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 212,
+            "every_hit": 202,
+            "count": 345
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2473,
+            "answer": 3517,
+            "joint": 2208,
+            "only_left": 388,
+            "only_right": 437,
+            "neither": 2565,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 192,
+            "answer": 236,
+            "joint": 133,
+            "only_left": 0,
+            "only_right": 10,
+            "neither": 349,
+            "conflict": 0,
+            "wins": 34,
+            "losses": 31
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 64,
+            "answer": 75,
+            "joint": 41,
+            "only_left": 0,
+            "only_right": 5,
+            "neither": 137,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 246,
+            "answer": 302,
+            "joint": 175,
+            "only_left": 101,
+            "only_right": 114,
+            "neither": 322,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 29,
+            "answer": 42,
+            "joint": 10,
+            "only_left": 29,
+            "only_right": 27,
+            "neither": 107,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 2006,
+            "answer": 2937,
+            "joint": 1890,
+            "only_left": 258,
+            "only_right": 286,
+            "neither": 1787,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 123,
+            "possible": 123,
+            "answer": 88,
+            "joint": 88,
+            "only_left": 0,
+            "only_right": 2,
+            "neither": 33,
+            "conflict": 0
+          }
+        },
+        "glm_body": {
+          "joint": 311,
+          "fp": 5521,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 256,
+            "every_hit": 120,
+            "count": 307
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2473,
+            "answer": 114,
+            "joint": 61,
+            "only_left": 201,
+            "only_right": 199,
+            "neither": 5137,
+            "conflict": 43
+          },
+          "shared": {
+            "n": 492,
+            "possible": 192,
+            "answer": 87,
+            "joint": 51,
+            "only_left": 0,
+            "only_right": 136,
+            "neither": 305,
+            "conflict": 0,
+            "wins": 20,
+            "losses": 99
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 64,
+            "answer": 27,
+            "joint": 18,
+            "only_left": 0,
+            "only_right": 45,
+            "neither": 120,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 246,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 154,
+            "only_right": 50,
+            "neither": 508,
+            "conflict": 5
+          },
+          "different": {
+            "n": 173,
+            "possible": 29,
+            "answer": 27,
+            "joint": 10,
+            "only_left": 43,
+            "only_right": 9,
+            "neither": 111,
+            "conflict": 2
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 2006,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 4,
+            "only_right": 4,
+            "neither": 4213,
+            "conflict": 36
+          },
+          "unique_stable_available": {
+            "n": 123,
+            "possible": 123,
+            "answer": 32,
+            "joint": 32,
+            "only_left": 0,
+            "only_right": 87,
+            "neither": 4,
+            "conflict": 0
+          }
+        },
+        "cv_diff": {
+          "joint": 3116,
+          "fp": 1394,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 220,
+            "every_hit": 206,
+            "count": 352
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2427,
+            "answer": 3463,
+            "joint": 2190,
+            "only_left": 393,
+            "only_right": 426,
+            "neither": 2589,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 196,
+            "answer": 246,
+            "joint": 132,
+            "only_left": 0,
+            "only_right": 14,
+            "neither": 346,
+            "conflict": 0,
+            "wins": 28,
+            "losses": 26
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 70,
+            "answer": 77,
+            "joint": 39,
+            "only_left": 0,
+            "only_right": 9,
+            "neither": 135,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 241,
+            "answer": 302,
+            "joint": 182,
+            "only_left": 94,
+            "only_right": 105,
+            "neither": 331,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 25,
+            "answer": 49,
+            "joint": 11,
+            "only_left": 27,
+            "only_right": 29,
+            "neither": 106,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1965,
+            "answer": 2866,
+            "joint": 1865,
+            "only_left": 272,
+            "only_right": 278,
+            "neither": 1806,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 123,
+            "possible": 123,
+            "answer": 84,
+            "joint": 84,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 36,
+            "conflict": 0
+          }
+        },
+        "cv_median": {
+          "joint": 2947,
+          "fp": 1497,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 179,
+            "every_hit": 169,
+            "count": 291
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2311,
+            "answer": 3411,
+            "joint": 2093,
+            "only_left": 336,
+            "only_right": 390,
+            "neither": 2779,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 158,
+            "answer": 248,
+            "joint": 112,
+            "only_left": 0,
+            "only_right": 10,
+            "neither": 370,
+            "conflict": 0,
+            "wins": 10,
+            "losses": 28
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 49,
+            "answer": 82,
+            "joint": 32,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 147,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 214,
+            "answer": 289,
+            "joint": 159,
+            "only_left": 85,
+            "only_right": 104,
+            "neither": 364,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 16,
+            "answer": 53,
+            "joint": 5,
+            "only_left": 20,
+            "only_right": 24,
+            "neither": 124,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1923,
+            "answer": 2821,
+            "joint": 1817,
+            "only_left": 231,
+            "only_right": 252,
+            "neither": 1921,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 100,
+            "possible": 100,
+            "answer": 71,
+            "joint": 71,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 25,
+            "conflict": 0
+          }
+        },
+        "glm_median": {
+          "joint": 260,
+          "fp": 5523,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 215,
+            "every_hit": 102,
+            "count": 258
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2311,
+            "answer": 108,
+            "joint": 48,
+            "only_left": 165,
+            "only_right": 176,
+            "neither": 5209,
+            "conflict": 52
+          },
+          "shared": {
+            "n": 492,
+            "possible": 158,
+            "answer": 87,
+            "joint": 43,
+            "only_left": 1,
+            "only_right": 112,
+            "neither": 336,
+            "conflict": 2,
+            "wins": 11,
+            "losses": 98
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 49,
+            "answer": 23,
+            "joint": 10,
+            "only_left": 0,
+            "only_right": 38,
+            "neither": 135,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 214,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 134,
+            "only_right": 51,
+            "neither": 527,
+            "conflict": 6
+          },
+          "different": {
+            "n": 173,
+            "possible": 16,
+            "answer": 21,
+            "joint": 5,
+            "only_left": 28,
+            "only_right": 11,
+            "neither": 129,
+            "conflict": 2
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1923,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 4217,
+            "conflict": 42
+          },
+          "unique_stable_available": {
+            "n": 100,
+            "possible": 100,
+            "answer": 28,
+            "joint": 28,
+            "only_left": 1,
+            "only_right": 70,
+            "neither": 1,
+            "conflict": 1
+          }
+        },
+        "cv_prior": {
+          "joint": 3013,
+          "fp": 1453,
+          "events": {
+            "n": 751,
+            "uses": 1243,
+            "any_hit": 192,
+            "every_hit": 180,
+            "count": 308
+          },
+          "all": {
+            "n": 5598,
+            "possible": 2345,
+            "answer": 3418,
+            "joint": 2145,
+            "only_left": 340,
+            "only_right": 398,
+            "neither": 2715,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 492,
+            "possible": 161,
+            "answer": 232,
+            "joint": 116,
+            "only_left": 0,
+            "only_right": 12,
+            "neither": 364,
+            "conflict": 0,
+            "wins": 2,
+            "losses": 16
+          },
+          "apart_shared": {
+            "n": 183,
+            "possible": 49,
+            "answer": 72,
+            "joint": 31,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 146,
+            "conflict": 0
+          },
+          "one": {
+            "n": 712,
+            "possible": 222,
+            "answer": 294,
+            "joint": 171,
+            "only_left": 92,
+            "only_right": 104,
+            "neither": 345,
+            "conflict": 0
+          },
+          "different": {
+            "n": 173,
+            "possible": 15,
+            "answer": 45,
+            "joint": 8,
+            "only_left": 20,
+            "only_right": 23,
+            "neither": 122,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 4221,
+            "possible": 1947,
+            "answer": 2847,
+            "joint": 1850,
+            "only_left": 228,
+            "only_right": 259,
+            "neither": 1884,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 97,
+            "possible": 97,
+            "answer": 70,
+            "joint": 70,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 21,
+            "conflict": 0
+          }
+        }
+      }
+    },
+    "held": {
+      "sessions": 5,
+      "groups": 44,
+      "queries": 1512,
+      "negative": 1141,
+      "methods": {
+        "glm_coverage": {
+          "joint": 72,
+          "fp": 1139,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 63,
+            "every_hit": 22,
+            "count": 70
+          },
+          "all": {
+            "n": 1236,
+            "possible": 477,
+            "answer": 21,
+            "joint": 8,
+            "only_left": 54,
+            "only_right": 52,
+            "neither": 1122,
+            "conflict": 9
+          },
+          "shared": {
+            "n": 143,
+            "possible": 48,
+            "answer": 16,
+            "joint": 7,
+            "only_left": 0,
+            "only_right": 41,
+            "neither": 95,
+            "conflict": 0,
+            "wins": 2,
+            "losses": 29
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 7,
+            "joint": 4,
+            "only_left": 0,
+            "only_right": 11,
+            "neither": 39,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 35,
+            "only_right": 6,
+            "neither": 134,
+            "conflict": 1
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 5,
+            "joint": 1,
+            "only_left": 17,
+            "only_right": 3,
+            "neither": 46,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 371,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 847,
+            "conflict": 8
+          },
+          "unique_stable_available": {
+            "n": 36,
+            "possible": 36,
+            "answer": 5,
+            "joint": 5,
+            "only_left": 0,
+            "only_right": 31,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "cv_coverage": {
+          "joint": 635,
+          "fp": 277,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 56,
+            "every_hit": 52,
+            "count": 90
+          },
+          "all": {
+            "n": 1236,
+            "possible": 477,
+            "answer": 744,
+            "joint": 436,
+            "only_left": 84,
+            "only_right": 99,
+            "neither": 617,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 48,
+            "answer": 63,
+            "joint": 34,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 105,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 0
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 16,
+            "joint": 10,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 40,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 76,
+            "joint": 36,
+            "only_left": 24,
+            "only_right": 24,
+            "neither": 91,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 15,
+            "joint": 3,
+            "only_left": 10,
+            "only_right": 12,
+            "neither": 42,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 371,
+            "answer": 590,
+            "joint": 363,
+            "only_left": 50,
+            "only_right": 59,
+            "neither": 379,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 36,
+            "possible": 36,
+            "answer": 25,
+            "joint": 25,
+            "only_left": 0,
+            "only_right": 2,
+            "neither": 9,
+            "conflict": 0
+          }
+        },
+        "glm_pixels": {
+          "joint": 62,
+          "fp": 1141,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 62,
+            "every_hit": 14,
+            "count": 62
+          },
+          "all": {
+            "n": 1236,
+            "possible": 477,
+            "answer": 6,
+            "joint": 1,
+            "only_left": 52,
+            "only_right": 51,
+            "neither": 1132,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 48,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 48,
+            "neither": 95,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 34
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 15,
+            "neither": 39,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 35,
+            "only_right": 0,
+            "neither": 140,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 6,
+            "joint": 1,
+            "only_left": 17,
+            "only_right": 3,
+            "neither": 46,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 371,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 851,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 36,
+            "possible": 36,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 36,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "glm_numbers": {
+          "joint": 62,
+          "fp": 1141,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 62,
+            "every_hit": 14,
+            "count": 62
+          },
+          "all": {
+            "n": 1236,
+            "possible": 477,
+            "answer": 7,
+            "joint": 1,
+            "only_left": 52,
+            "only_right": 51,
+            "neither": 1132,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 48,
+            "answer": 1,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 48,
+            "neither": 95,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 34
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 1,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 15,
+            "neither": 39,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 35,
+            "only_right": 0,
+            "neither": 140,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 6,
+            "joint": 1,
+            "only_left": 17,
+            "only_right": 3,
+            "neither": 46,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 371,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 851,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 36,
+            "possible": 36,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 36,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "first": {
+          "joint": 62,
+          "fp": 1141,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 62,
+            "every_hit": 14,
+            "count": 62
+          },
+          "all": {
+            "n": 1236,
+            "possible": 477,
+            "answer": 6,
+            "joint": 1,
+            "only_left": 52,
+            "only_right": 51,
+            "neither": 1132,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 48,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 48,
+            "neither": 95,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 34
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 15,
+            "neither": 39,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 35,
+            "only_right": 0,
+            "neither": 140,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 6,
+            "joint": 1,
+            "only_left": 17,
+            "only_right": 3,
+            "neither": 46,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 371,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 851,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 36,
+            "possible": 36,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 36,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "none": {
+          "joint": 557,
+          "fp": 0,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 0,
+            "every_hit": 0,
+            "count": 0
+          },
+          "all": {
+            "n": 1236,
+            "possible": 477,
+            "answer": 851,
+            "joint": 371,
+            "only_left": 83,
+            "only_right": 99,
+            "neither": 683,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 48,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 143,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 34
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 54,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 33,
+            "only_right": 40,
+            "neither": 102,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 67,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 371,
+            "answer": 851,
+            "joint": 371,
+            "only_left": 50,
+            "only_right": 59,
+            "neither": 371,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 36,
+            "possible": 36,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 36,
+            "conflict": 0
+          }
+        },
+        "cv_static": {
+          "joint": 631,
+          "fp": 263,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 59,
+            "every_hit": 55,
+            "count": 95
+          },
+          "all": {
+            "n": 1236,
+            "possible": 483,
+            "answer": 763,
+            "joint": 430,
+            "only_left": 84,
+            "only_right": 105,
+            "neither": 617,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 58,
+            "answer": 67,
+            "joint": 36,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 103,
+            "conflict": 0,
+            "wins": 5,
+            "losses": 3
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 21,
+            "answer": 20,
+            "joint": 12,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 39,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 54,
+            "answer": 70,
+            "joint": 37,
+            "only_left": 23,
+            "only_right": 29,
+            "neither": 86,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 21,
+            "joint": 3,
+            "only_left": 12,
+            "only_right": 13,
+            "neither": 39,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 363,
+            "answer": 605,
+            "joint": 354,
+            "only_left": 49,
+            "only_right": 59,
+            "neither": 389,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 41,
+            "possible": 41,
+            "answer": 26,
+            "joint": 26,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 15,
+            "conflict": 0
+          }
+        },
+        "glm_static": {
+          "joint": 89,
+          "fp": 1139,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 74,
+            "every_hit": 30,
+            "count": 87
+          },
+          "all": {
+            "n": 1236,
+            "possible": 483,
+            "answer": 32,
+            "joint": 16,
+            "only_left": 61,
+            "only_right": 59,
+            "neither": 1100,
+            "conflict": 5
+          },
+          "shared": {
+            "n": 143,
+            "possible": 58,
+            "answer": 23,
+            "joint": 13,
+            "only_left": 0,
+            "only_right": 44,
+            "neither": 86,
+            "conflict": 0,
+            "wins": 5,
+            "losses": 26
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 21,
+            "answer": 12,
+            "joint": 8,
+            "only_left": 0,
+            "only_right": 13,
+            "neither": 33,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 54,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 40,
+            "only_right": 9,
+            "neither": 126,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 8,
+            "answer": 9,
+            "joint": 3,
+            "only_left": 19,
+            "only_right": 4,
+            "neither": 41,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 363,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 847,
+            "conflict": 5
+          },
+          "unique_stable_available": {
+            "n": 41,
+            "possible": 41,
+            "answer": 10,
+            "joint": 10,
+            "only_left": 0,
+            "only_right": 30,
+            "neither": 1,
+            "conflict": 0
+          }
+        },
+        "cv_body": {
+          "joint": 670,
+          "fp": 264,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 60,
+            "every_hit": 56,
+            "count": 98
+          },
+          "all": {
+            "n": 1236,
+            "possible": 527,
+            "answer": 760,
+            "joint": 470,
+            "only_left": 83,
+            "only_right": 99,
+            "neither": 584,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 58,
+            "answer": 64,
+            "joint": 38,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 101,
+            "conflict": 0,
+            "wins": 8,
+            "losses": 4
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 23,
+            "answer": 19,
+            "joint": 12,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 38,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 61,
+            "answer": 72,
+            "joint": 44,
+            "only_left": 23,
+            "only_right": 26,
+            "neither": 82,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 10,
+            "answer": 14,
+            "joint": 3,
+            "only_left": 11,
+            "only_right": 10,
+            "neither": 43,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 398,
+            "answer": 610,
+            "joint": 385,
+            "only_left": 49,
+            "only_right": 59,
+            "neither": 358,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 40,
+            "possible": 40,
+            "answer": 27,
+            "joint": 27,
+            "only_left": 0,
+            "only_right": 2,
+            "neither": 11,
+            "conflict": 0
+          }
+        },
+        "glm_body": {
+          "joint": 89,
+          "fp": 1139,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 73,
+            "every_hit": 30,
+            "count": 87
+          },
+          "all": {
+            "n": 1236,
+            "possible": 527,
+            "answer": 28,
+            "joint": 18,
+            "only_left": 61,
+            "only_right": 55,
+            "neither": 1102,
+            "conflict": 6
+          },
+          "shared": {
+            "n": 143,
+            "possible": 58,
+            "answer": 20,
+            "joint": 14,
+            "only_left": 0,
+            "only_right": 43,
+            "neither": 86,
+            "conflict": 0,
+            "wins": 8,
+            "losses": 28
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 23,
+            "answer": 12,
+            "joint": 10,
+            "only_left": 0,
+            "only_right": 12,
+            "neither": 32,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 61,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 41,
+            "only_right": 9,
+            "neither": 125,
+            "conflict": 1
+          },
+          "different": {
+            "n": 67,
+            "possible": 10,
+            "answer": 8,
+            "joint": 4,
+            "only_left": 18,
+            "only_right": 1,
+            "neither": 44,
+            "conflict": 1
+          },
+          "reject": {
+            "n": 851,
+            "possible": 398,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 847,
+            "conflict": 4
+          },
+          "unique_stable_available": {
+            "n": 40,
+            "possible": 40,
+            "answer": 9,
+            "joint": 9,
+            "only_left": 0,
+            "only_right": 31,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "cv_diff": {
+          "joint": 680,
+          "fp": 262,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 63,
+            "every_hit": 59,
+            "count": 102
+          },
+          "all": {
+            "n": 1236,
+            "possible": 528,
+            "answer": 771,
+            "joint": 470,
+            "only_left": 94,
+            "only_right": 100,
+            "neither": 572,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 61,
+            "answer": 68,
+            "joint": 39,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 100,
+            "conflict": 0,
+            "wins": 13,
+            "losses": 8
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 24,
+            "answer": 20,
+            "joint": 14,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 36,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 59,
+            "answer": 72,
+            "joint": 44,
+            "only_left": 24,
+            "only_right": 23,
+            "neither": 84,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 9,
+            "answer": 20,
+            "joint": 4,
+            "only_left": 11,
+            "only_right": 13,
+            "neither": 39,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 399,
+            "answer": 611,
+            "joint": 383,
+            "only_left": 59,
+            "only_right": 60,
+            "neither": 349,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 41,
+            "possible": 41,
+            "answer": 25,
+            "joint": 25,
+            "only_left": 0,
+            "only_right": 1,
+            "neither": 15,
+            "conflict": 0
+          }
+        },
+        "cv_median": {
+          "joint": 603,
+          "fp": 280,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 54,
+            "every_hit": 49,
+            "count": 86
+          },
+          "all": {
+            "n": 1236,
+            "possible": 454,
+            "answer": 736,
+            "joint": 410,
+            "only_left": 79,
+            "only_right": 94,
+            "neither": 653,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 47,
+            "answer": 65,
+            "joint": 32,
+            "only_left": 0,
+            "only_right": 5,
+            "neither": 106,
+            "conflict": 0,
+            "wins": 2,
+            "losses": 4
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 21,
+            "joint": 10,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 41,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 48,
+            "answer": 70,
+            "joint": 31,
+            "only_left": 26,
+            "only_right": 28,
+            "neither": 90,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 4,
+            "answer": 13,
+            "joint": 1,
+            "only_left": 10,
+            "only_right": 12,
+            "neither": 44,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 355,
+            "answer": 588,
+            "joint": 346,
+            "only_left": 43,
+            "only_right": 49,
+            "neither": 413,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 34,
+            "possible": 34,
+            "answer": 22,
+            "joint": 22,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 9,
+            "conflict": 0
+          }
+        },
+        "glm_median": {
+          "joint": 71,
+          "fp": 1139,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 63,
+            "every_hit": 22,
+            "count": 69
+          },
+          "all": {
+            "n": 1236,
+            "possible": 454,
+            "answer": 21,
+            "joint": 8,
+            "only_left": 52,
+            "only_right": 53,
+            "neither": 1123,
+            "conflict": 7
+          },
+          "shared": {
+            "n": 143,
+            "possible": 47,
+            "answer": 16,
+            "joint": 6,
+            "only_left": 0,
+            "only_right": 41,
+            "neither": 96,
+            "conflict": 0,
+            "wins": 2,
+            "losses": 30
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 15,
+            "answer": 7,
+            "joint": 3,
+            "only_left": 0,
+            "only_right": 12,
+            "neither": 39,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 48,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 37,
+            "only_right": 6,
+            "neither": 132,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 4,
+            "answer": 5,
+            "joint": 2,
+            "only_left": 13,
+            "only_right": 4,
+            "neither": 48,
+            "conflict": 1
+          },
+          "reject": {
+            "n": 851,
+            "possible": 355,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 847,
+            "conflict": 6
+          },
+          "unique_stable_available": {
+            "n": 34,
+            "possible": 34,
+            "answer": 5,
+            "joint": 5,
+            "only_left": 0,
+            "only_right": 29,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "cv_prior": {
+          "joint": 616,
+          "fp": 275,
+          "events": {
+            "n": 228,
+            "uses": 371,
+            "any_hit": 54,
+            "every_hit": 48,
+            "count": 85
+          },
+          "all": {
+            "n": 1236,
+            "possible": 462,
+            "answer": 737,
+            "joint": 423,
+            "only_left": 79,
+            "only_right": 97,
+            "neither": 637,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 143,
+            "possible": 45,
+            "answer": 62,
+            "joint": 31,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 106,
+            "conflict": 0,
+            "wins": 1,
+            "losses": 4
+          },
+          "apart_shared": {
+            "n": 54,
+            "possible": 14,
+            "answer": 18,
+            "joint": 9,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 41,
+            "conflict": 0
+          },
+          "one": {
+            "n": 175,
+            "possible": 50,
+            "answer": 74,
+            "joint": 36,
+            "only_left": 24,
+            "only_right": 24,
+            "neither": 91,
+            "conflict": 0
+          },
+          "different": {
+            "n": 67,
+            "possible": 4,
+            "answer": 13,
+            "joint": 1,
+            "only_left": 10,
+            "only_right": 11,
+            "neither": 45,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 851,
+            "possible": 363,
+            "answer": 588,
+            "joint": 355,
+            "only_left": 45,
+            "only_right": 56,
+            "neither": 395,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 33,
+            "possible": 33,
+            "answer": 22,
+            "joint": 22,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 7,
+            "conflict": 0
+          }
+        }
+      }
+    },
+    "fresh": {
+      "sessions": 21,
+      "groups": 171,
+      "queries": 6030,
+      "negative": 5035,
+      "methods": {
+        "glm_coverage": {
+          "joint": 201,
+          "fp": 5033,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 162,
+            "every_hit": 81,
+            "count": 199
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2081,
+            "answer": 84,
+            "joint": 40,
+            "only_left": 130,
+            "only_right": 127,
+            "neither": 4689,
+            "conflict": 38
+          },
+          "shared": {
+            "n": 390,
+            "possible": 120,
+            "answer": 68,
+            "joint": 37,
+            "only_left": 1,
+            "only_right": 80,
+            "neither": 272,
+            "conflict": 2,
+            "wins": 7,
+            "losses": 50
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 34,
+            "answer": 18,
+            "joint": 7,
+            "only_left": 0,
+            "only_right": 26,
+            "neither": 111,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 156,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 99,
+            "only_right": 40,
+            "neither": 420,
+            "conflict": 3
+          },
+          "different": {
+            "n": 143,
+            "possible": 13,
+            "answer": 16,
+            "joint": 3,
+            "only_left": 28,
+            "only_right": 5,
+            "neither": 107,
+            "conflict": 1
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1792,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 3890,
+            "conflict": 32
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 21,
+            "joint": 21,
+            "only_left": 0,
+            "only_right": 48,
+            "neither": 1,
+            "conflict": 0
+          }
+        },
+        "cv_coverage": {
+          "joint": 2673,
+          "fp": 1329,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 135,
+            "every_hit": 129,
+            "count": 215
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2081,
+            "answer": 3043,
+            "joint": 1900,
+            "only_left": 312,
+            "only_right": 358,
+            "neither": 2416,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 120,
+            "answer": 182,
+            "joint": 80,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 304,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 0
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 34,
+            "answer": 55,
+            "joint": 20,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 121,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 156,
+            "answer": 211,
+            "joint": 111,
+            "only_left": 69,
+            "only_right": 84,
+            "neither": 295,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 13,
+            "answer": 38,
+            "joint": 5,
+            "only_left": 18,
+            "only_right": 18,
+            "neither": 102,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1792,
+            "answer": 2612,
+            "joint": 1704,
+            "only_left": 225,
+            "only_right": 250,
+            "neither": 1715,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 47,
+            "joint": 47,
+            "only_left": 0,
+            "only_right": 1,
+            "neither": 22,
+            "conflict": 0
+          }
+        },
+        "glm_pixels": {
+          "joint": 155,
+          "fp": 5035,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 155,
+            "every_hit": 35,
+            "count": 155
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2081,
+            "answer": 15,
+            "joint": 1,
+            "only_left": 132,
+            "only_right": 124,
+            "neither": 4729,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 120,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 120,
+            "neither": 270,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 80
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 34,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 34,
+            "neither": 110,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 156,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 102,
+            "only_right": 0,
+            "neither": 457,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 13,
+            "answer": 15,
+            "joint": 1,
+            "only_left": 30,
+            "only_right": 4,
+            "neither": 108,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1792,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 3894,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 70,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "glm_numbers": {
+          "joint": 158,
+          "fp": 5035,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 155,
+            "every_hit": 38,
+            "count": 158
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2081,
+            "answer": 20,
+            "joint": 4,
+            "only_left": 132,
+            "only_right": 124,
+            "neither": 4726,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 120,
+            "answer": 5,
+            "joint": 3,
+            "only_left": 0,
+            "only_right": 117,
+            "neither": 270,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 77
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 34,
+            "answer": 1,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 34,
+            "neither": 110,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 156,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 102,
+            "only_right": 3,
+            "neither": 454,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 13,
+            "answer": 15,
+            "joint": 1,
+            "only_left": 30,
+            "only_right": 4,
+            "neither": 108,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1792,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 3894,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 70,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "first": {
+          "joint": 155,
+          "fp": 5035,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 155,
+            "every_hit": 35,
+            "count": 155
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2081,
+            "answer": 15,
+            "joint": 1,
+            "only_left": 132,
+            "only_right": 124,
+            "neither": 4729,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 120,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 120,
+            "neither": 270,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 80
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 34,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 34,
+            "neither": 110,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 156,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 102,
+            "only_right": 0,
+            "neither": 457,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 13,
+            "answer": 15,
+            "joint": 1,
+            "only_left": 30,
+            "only_right": 4,
+            "neither": 108,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1792,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 3894,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 70,
+            "neither": 0,
+            "conflict": 0
+          }
+        },
+        "none": {
+          "joint": 2556,
+          "fp": 0,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 0,
+            "every_hit": 0,
+            "count": 0
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2081,
+            "answer": 3894,
+            "joint": 1792,
+            "only_left": 319,
+            "only_right": 365,
+            "neither": 2510,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 120,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 390,
+            "conflict": 0,
+            "wins": 0,
+            "losses": 80
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 34,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 144,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 156,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 111,
+            "only_right": 130,
+            "neither": 318,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 13,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 143,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1792,
+            "answer": 3894,
+            "joint": 1792,
+            "only_left": 208,
+            "only_right": 235,
+            "neither": 1659,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 70,
+            "conflict": 0
+          }
+        },
+        "cv_static": {
+          "joint": 2676,
+          "fp": 1299,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 127,
+            "every_hit": 121,
+            "count": 204
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2096,
+            "answer": 3042,
+            "joint": 1890,
+            "only_left": 308,
+            "only_right": 374,
+            "neither": 2414,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 126,
+            "answer": 176,
+            "joint": 77,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 307,
+            "conflict": 0,
+            "wins": 14,
+            "losses": 17
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 39,
+            "answer": 55,
+            "joint": 20,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 121,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 162,
+            "answer": 199,
+            "joint": 111,
+            "only_left": 69,
+            "only_right": 86,
+            "neither": 293,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 11,
+            "answer": 43,
+            "joint": 4,
+            "only_left": 14,
+            "only_right": 18,
+            "neither": 107,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1797,
+            "answer": 2624,
+            "joint": 1698,
+            "only_left": 225,
+            "only_right": 264,
+            "neither": 1707,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 43,
+            "joint": 43,
+            "only_left": 0,
+            "only_right": 0,
+            "neither": 27,
+            "conflict": 0
+          }
+        },
+        "glm_static": {
+          "joint": 206,
+          "fp": 5033,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 164,
+            "every_hit": 83,
+            "count": 204
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2096,
+            "answer": 85,
+            "joint": 45,
+            "only_left": 127,
+            "only_right": 132,
+            "neither": 4682,
+            "conflict": 38
+          },
+          "shared": {
+            "n": 390,
+            "possible": 126,
+            "answer": 66,
+            "joint": 40,
+            "only_left": 2,
+            "only_right": 79,
+            "neither": 269,
+            "conflict": 2,
+            "wins": 14,
+            "losses": 54
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 39,
+            "answer": 16,
+            "joint": 9,
+            "only_left": 0,
+            "only_right": 28,
+            "neither": 107,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 162,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 99,
+            "only_right": 43,
+            "neither": 417,
+            "conflict": 2
+          },
+          "different": {
+            "n": 143,
+            "possible": 11,
+            "answer": 19,
+            "joint": 5,
+            "only_left": 24,
+            "only_right": 8,
+            "neither": 106,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1797,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 3890,
+            "conflict": 34
+          },
+          "unique_stable_available": {
+            "n": 70,
+            "possible": 70,
+            "answer": 24,
+            "joint": 24,
+            "only_left": 0,
+            "only_right": 43,
+            "neither": 3,
+            "conflict": 0
+          }
+        },
+        "cv_body": {
+          "joint": 2765,
+          "fp": 1225,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 151,
+            "every_hit": 142,
+            "count": 239
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2180,
+            "answer": 3113,
+            "joint": 1957,
+            "only_left": 315,
+            "only_right": 379,
+            "neither": 2335,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 139,
+            "answer": 177,
+            "joint": 88,
+            "only_left": 0,
+            "only_right": 9,
+            "neither": 293,
+            "conflict": 0,
+            "wins": 27,
+            "losses": 19
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 47,
+            "answer": 56,
+            "joint": 27,
+            "only_left": 0,
+            "only_right": 4,
+            "neither": 113,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 175,
+            "answer": 215,
+            "joint": 117,
+            "only_left": 78,
+            "only_right": 91,
+            "neither": 273,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 19,
+            "answer": 34,
+            "joint": 6,
+            "only_left": 20,
+            "only_right": 20,
+            "neither": 97,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1847,
+            "answer": 2687,
+            "joint": 1746,
+            "only_left": 217,
+            "only_right": 259,
+            "neither": 1672,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 83,
+            "possible": 83,
+            "answer": 52,
+            "joint": 52,
+            "only_left": 0,
+            "only_right": 2,
+            "neither": 29,
+            "conflict": 0
+          }
+        },
+        "glm_body": {
+          "joint": 224,
+          "fp": 5031,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 186,
+            "every_hit": 85,
+            "count": 220
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2180,
+            "answer": 84,
+            "joint": 41,
+            "only_left": 145,
+            "only_right": 146,
+            "neither": 4654,
+            "conflict": 39
+          },
+          "shared": {
+            "n": 390,
+            "possible": 139,
+            "answer": 64,
+            "joint": 34,
+            "only_left": 0,
+            "only_right": 101,
+            "neither": 255,
+            "conflict": 0,
+            "wins": 14,
+            "losses": 60
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 47,
+            "answer": 18,
+            "joint": 11,
+            "only_left": 0,
+            "only_right": 36,
+            "neither": 97,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 175,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 110,
+            "only_right": 35,
+            "neither": 414,
+            "conflict": 4
+          },
+          "different": {
+            "n": 143,
+            "possible": 19,
+            "answer": 20,
+            "joint": 7,
+            "only_left": 31,
+            "only_right": 6,
+            "neither": 99,
+            "conflict": 2
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1847,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 4,
+            "only_right": 4,
+            "neither": 3886,
+            "conflict": 33
+          },
+          "unique_stable_available": {
+            "n": 83,
+            "possible": 83,
+            "answer": 19,
+            "joint": 19,
+            "only_left": 0,
+            "only_right": 60,
+            "neither": 4,
+            "conflict": 0
+          }
+        },
+        "cv_diff": {
+          "joint": 2714,
+          "fp": 1316,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 148,
+            "every_hit": 137,
+            "count": 231
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2103,
+            "answer": 3045,
+            "joint": 1912,
+            "only_left": 326,
+            "only_right": 373,
+            "neither": 2375,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 137,
+            "answer": 185,
+            "joint": 83,
+            "only_left": 0,
+            "only_right": 11,
+            "neither": 296,
+            "conflict": 0,
+            "wins": 22,
+            "losses": 19
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 49,
+            "answer": 58,
+            "joint": 23,
+            "only_left": 0,
+            "only_right": 6,
+            "neither": 115,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 163,
+            "answer": 213,
+            "joint": 121,
+            "only_left": 66,
+            "only_right": 82,
+            "neither": 290,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 14,
+            "answer": 36,
+            "joint": 4,
+            "only_left": 20,
+            "only_right": 19,
+            "neither": 100,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1789,
+            "answer": 2611,
+            "joint": 1704,
+            "only_left": 240,
+            "only_right": 261,
+            "neither": 1689,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 81,
+            "possible": 81,
+            "answer": 48,
+            "joint": 48,
+            "only_left": 0,
+            "only_right": 2,
+            "neither": 31,
+            "conflict": 0
+          }
+        },
+        "cv_median": {
+          "joint": 2565,
+          "fp": 1417,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 113,
+            "every_hit": 105,
+            "count": 178
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2014,
+            "answer": 3000,
+            "joint": 1836,
+            "only_left": 272,
+            "only_right": 330,
+            "neither": 2548,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 103,
+            "answer": 187,
+            "joint": 65,
+            "only_left": 0,
+            "only_right": 8,
+            "neither": 317,
+            "conflict": 0,
+            "wins": 7,
+            "losses": 22
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 30,
+            "answer": 63,
+            "joint": 16,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 125,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 145,
+            "answer": 204,
+            "joint": 103,
+            "only_left": 60,
+            "only_right": 75,
+            "neither": 321,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 7,
+            "answer": 42,
+            "joint": 1,
+            "only_left": 12,
+            "only_right": 16,
+            "neither": 114,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1759,
+            "answer": 2567,
+            "joint": 1667,
+            "only_left": 200,
+            "only_right": 231,
+            "neither": 1796,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 59,
+            "possible": 59,
+            "answer": 36,
+            "joint": 36,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 20,
+            "conflict": 0
+          }
+        },
+        "glm_median": {
+          "joint": 172,
+          "fp": 5033,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 141,
+            "every_hit": 69,
+            "count": 170
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2014,
+            "answer": 81,
+            "joint": 32,
+            "only_left": 109,
+            "only_right": 116,
+            "neither": 4729,
+            "conflict": 41
+          },
+          "shared": {
+            "n": 390,
+            "possible": 103,
+            "answer": 66,
+            "joint": 29,
+            "only_left": 0,
+            "only_right": 72,
+            "neither": 289,
+            "conflict": 0,
+            "wins": 9,
+            "losses": 60
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 30,
+            "answer": 17,
+            "joint": 5,
+            "only_left": 0,
+            "only_right": 24,
+            "neither": 115,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 145,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 91,
+            "only_right": 35,
+            "neither": 433,
+            "conflict": 2
+          },
+          "different": {
+            "n": 143,
+            "possible": 7,
+            "answer": 15,
+            "joint": 3,
+            "only_left": 16,
+            "only_right": 7,
+            "neither": 117,
+            "conflict": 1
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1759,
+            "answer": 0,
+            "joint": 0,
+            "only_left": 2,
+            "only_right": 2,
+            "neither": 3890,
+            "conflict": 38
+          },
+          "unique_stable_available": {
+            "n": 59,
+            "possible": 59,
+            "answer": 18,
+            "joint": 18,
+            "only_left": 0,
+            "only_right": 40,
+            "neither": 1,
+            "conflict": 0
+          }
+        },
+        "cv_prior": {
+          "joint": 2594,
+          "fp": 1376,
+          "events": {
+            "n": 605,
+            "uses": 995,
+            "any_hit": 120,
+            "every_hit": 112,
+            "count": 187
+          },
+          "all": {
+            "n": 4986,
+            "possible": 2023,
+            "answer": 3002,
+            "joint": 1856,
+            "only_left": 277,
+            "only_right": 340,
+            "neither": 2513,
+            "conflict": 0
+          },
+          "shared": {
+            "n": 390,
+            "possible": 105,
+            "answer": 171,
+            "joint": 67,
+            "only_left": 0,
+            "only_right": 8,
+            "neither": 315,
+            "conflict": 0,
+            "wins": 2,
+            "losses": 15
+          },
+          "apart_shared": {
+            "n": 144,
+            "possible": 29,
+            "answer": 53,
+            "joint": 15,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 126,
+            "conflict": 0
+          },
+          "one": {
+            "n": 559,
+            "possible": 152,
+            "answer": 207,
+            "joint": 110,
+            "only_left": 64,
+            "only_right": 79,
+            "neither": 306,
+            "conflict": 0
+          },
+          "different": {
+            "n": 143,
+            "possible": 6,
+            "answer": 32,
+            "joint": 1,
+            "only_left": 14,
+            "only_right": 15,
+            "neither": 113,
+            "conflict": 0
+          },
+          "reject": {
+            "n": 3894,
+            "possible": 1760,
+            "answer": 2592,
+            "joint": 1678,
+            "only_left": 199,
+            "only_right": 238,
+            "neither": 1779,
+            "conflict": 0
+          },
+          "unique_stable_available": {
+            "n": 58,
+            "possible": 58,
+            "answer": 36,
+            "joint": 36,
+            "only_left": 0,
+            "only_right": 3,
+            "neither": 19,
+            "conflict": 0
+          }
+        }
+      }
+    }
+  },
+  "against_cv_coverage": {
+    "gain_pos": {
+      "n": 56,
+      "sessions": 17,
+      "unique_pos": 50,
+      "pos_first": 45,
+      "pos_second": 11,
+      "possible": 53,
+      "either_cut": 43,
+      "numbers": 45,
+      "pixels": 45
+    },
+    "loss_pos": {
+      "n": 106,
+      "sessions": 20,
+      "unique_pos": 104,
+      "pos_first": 3,
+      "pos_second": 103,
+      "possible": 106,
+      "either_cut": 102,
+      "numbers": 3,
+      "pixels": 3
+    },
+    "hard_gain": {
+      "n": 3,
+      "sessions": 3,
+      "unique_pos": 3,
+      "pos_first": 3,
+      "pos_second": 0,
+      "possible": 0,
+      "either_cut": 0,
+      "numbers": 3,
+      "pixels": 3
+    },
+    "rescued": {
+      "n": 50,
+      "uses": 89,
+      "any_hit": 50,
+      "every_hit": 18,
+      "gain_n": 56
+    },
+    "rescued_twice": {
+      "n": 39,
+      "uses": 78,
+      "any_hit": 39,
+      "every_hit": 7,
+      "gain_n": 45
+    },
+    "both_repairs": 6
+  }
+}

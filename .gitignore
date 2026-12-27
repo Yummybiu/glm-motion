@@ -8,6 +8,10 @@
 !/.github/workflows/tests.yml
 !/README.md
 !/sequence_metrics.py
+!/overlap_audit.py
+!/test_overlap_audit.py
+!/reports/overlap_audit.md
+!/reports/overlap_audit.json
 !/interval_index.py
 !/test_interval_index.py
 !/reports/interval_index.md
