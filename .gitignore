@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/sequence_metrics.py
+!/test_sequence_metrics.py
+!/reports/sequence_pilot.md
+!/reports/sequence_pilot.json
 !/joint_evidence.py
 !/test_joint_evidence.py
 !/reports/joint_evidence.md

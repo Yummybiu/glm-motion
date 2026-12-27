@@ -1,0 +1,234 @@
+{
+  "all": {
+    "groups": 8,
+    "sessions": 6,
+    "scores": [
+      {
+        "method": "cv_body",
+        "questions": 288,
+        "answer": 220,
+        "joint": 131,
+        "false_positive": 46,
+        "negatives": 222,
+        "rescued": 15,
+        "broken": 24
+      },
+      {
+        "method": "cv_coverage",
+        "questions": 288,
+        "answer": 227,
+        "joint": 140,
+        "false_positive": 39,
+        "negatives": 222,
+        "rescued": 0,
+        "broken": 0
+      },
+      {
+        "method": "cv_median",
+        "questions": 288,
+        "answer": 221,
+        "joint": 127,
+        "false_positive": 44,
+        "negatives": 222,
+        "rescued": 6,
+        "broken": 19
+      },
+      {
+        "method": "cv_static",
+        "questions": 288,
+        "answer": 222,
+        "joint": 126,
+        "false_positive": 42,
+        "negatives": 222,
+        "rescued": 11,
+        "broken": 25
+      },
+      {
+        "method": "glm_body",
+        "questions": 288,
+        "answer": 41,
+        "joint": 18,
+        "false_positive": 222,
+        "negatives": 222,
+        "rescued": 3,
+        "broken": 125
+      },
+      {
+        "method": "glm_coverage",
+        "questions": 288,
+        "answer": 37,
+        "joint": 16,
+        "false_positive": 222,
+        "negatives": 222,
+        "rescued": 0,
+        "broken": 124
+      },
+      {
+        "method": "glm_median",
+        "questions": 288,
+        "answer": 37,
+        "joint": 15,
+        "false_positive": 222,
+        "negatives": 222,
+        "rescued": 1,
+        "broken": 126
+      },
+      {
+        "method": "glm_numbers",
+        "questions": 288,
+        "answer": 37,
+        "joint": 15,
+        "false_positive": 222,
+        "negatives": 222,
+        "rescued": 0,
+        "broken": 125
+      },
+      {
+        "method": "glm_pixels",
+        "questions": 288,
+        "answer": 36,
+        "joint": 14,
+        "false_positive": 222,
+        "negatives": 222,
+        "rescued": 0,
+        "broken": 126
+      },
+      {
+        "method": "glm_static",
+        "questions": 288,
+        "answer": 43,
+        "joint": 18,
+        "false_positive": 222,
+        "negatives": 222,
+        "rescued": 2,
+        "broken": 124
+      },
+      {
+        "method": "none",
+        "questions": 288,
+        "answer": 222,
+        "joint": 118,
+        "false_positive": 0,
+        "negatives": 222,
+        "rescued": 4,
+        "broken": 26
+      }
+    ]
+  },
+  "later": {
+    "groups": 5,
+    "sessions": 5,
+    "scores": [
+      {
+        "method": "cv_body",
+        "questions": 180,
+        "answer": 136,
+        "joint": 74,
+        "false_positive": 31,
+        "negatives": 149,
+        "rescued": 12,
+        "broken": 16
+      },
+      {
+        "method": "cv_coverage",
+        "questions": 180,
+        "answer": 141,
+        "joint": 78,
+        "false_positive": 27,
+        "negatives": 149,
+        "rescued": 0,
+        "broken": 0
+      },
+      {
+        "method": "cv_median",
+        "questions": 180,
+        "answer": 142,
+        "joint": 78,
+        "false_positive": 27,
+        "negatives": 149,
+        "rescued": 6,
+        "broken": 6
+      },
+      {
+        "method": "cv_static",
+        "questions": 180,
+        "answer": 141,
+        "joint": 78,
+        "false_positive": 27,
+        "negatives": 149,
+        "rescued": 9,
+        "broken": 9
+      },
+      {
+        "method": "glm_body",
+        "questions": 180,
+        "answer": 22,
+        "joint": 4,
+        "false_positive": 149,
+        "negatives": 149,
+        "rescued": 1,
+        "broken": 75
+      },
+      {
+        "method": "glm_coverage",
+        "questions": 180,
+        "answer": 20,
+        "joint": 5,
+        "false_positive": 149,
+        "negatives": 149,
+        "rescued": 0,
+        "broken": 73
+      },
+      {
+        "method": "glm_median",
+        "questions": 180,
+        "answer": 19,
+        "joint": 4,
+        "false_positive": 149,
+        "negatives": 149,
+        "rescued": 1,
+        "broken": 75
+      },
+      {
+        "method": "glm_numbers",
+        "questions": 180,
+        "answer": 19,
+        "joint": 4,
+        "false_positive": 149,
+        "negatives": 149,
+        "rescued": 0,
+        "broken": 74
+      },
+      {
+        "method": "glm_pixels",
+        "questions": 180,
+        "answer": 18,
+        "joint": 3,
+        "false_positive": 149,
+        "negatives": 149,
+        "rescued": 0,
+        "broken": 75
+      },
+      {
+        "method": "glm_static",
+        "questions": 180,
+        "answer": 21,
+        "joint": 4,
+        "false_positive": 149,
+        "negatives": 149,
+        "rescued": 1,
+        "broken": 75
+      },
+      {
+        "method": "none",
+        "questions": 180,
+        "answer": 149,
+        "joint": 72,
+        "false_positive": 0,
+        "negatives": 149,
+        "rescued": 0,
+        "broken": 6
+      }
+    ]
+  }
+}
