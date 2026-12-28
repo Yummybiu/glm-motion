@@ -8,6 +8,10 @@
 !/.github/workflows/tests.yml
 !/README.md
 !/sequence_metrics.py
+!/timing_readout.py
+!/test_timing_readout.py
+!/reports/timing_readout.md
+!/reports/timing_readout.json
 !/reversal_audit.py
 !/test_reversal_audit.py
 !/reports/reversal_audit.md
