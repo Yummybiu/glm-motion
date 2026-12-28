@@ -9,6 +9,10 @@
 !/README.md
 !/layer_probe.py
 !/temporal_preferences.py
+!/query_evidence.py
+!/test_query_evidence.py
+!/reports/query_evidence.md
+!/reports/query_evidence.json
 !/test_temporal_preferences.py
 !/glm_layer_hooks.py
 !/test_glm_layer_hooks.py
