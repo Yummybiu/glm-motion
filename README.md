@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[只换第三张图，GLM 为什么从侧平举改答肩推](reports/layer_probe.md)。在 116 段原录像上查验动作表征与实际回答。相同 23 对中，交换第 10 层图像位置能让 22 个错答变对，到第 30 层变为 0。反向也会把对答改错。附[模型钩子](glm_layer_hooks.py)、[双向计分](token_exchange.py)和[取帧偏好检查](temporal_preferences.py)。
+
 [用 GLM 给参考片命名](reports/selective_index.md)在已分段的 357 个动作组中，用 GLM 读取 186 组，再按异场姿态匹配。帧差采样下命中 98/99 次切换，误推 5/963。[复核分歧](cross_review.py)后改对 2 问，来自同一列表。使用 278 个真实动作标签的纯姿态程序命中 98 次，误推 4 次。附[索引代码](motion_retrieval.py)、同图 CLIP 对照与选项位置检查。
 
 [选帧和回答分开测](reports/timing_readout.md)在同一批 6,768 问上交叉替换两种选帧法和两种读出。固定帧差选帧，只改问题方向，两个方向各有不同答案且都取到足够证据的 73 对中，GLM 两问都命中 7 对，程序命中 43 对。附[配对计分器](timing_readout.py)。

@@ -7,6 +7,16 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/layer_probe.py
+!/temporal_preferences.py
+!/test_temporal_preferences.py
+!/glm_layer_hooks.py
+!/test_glm_layer_hooks.py
+!/test_layer_probe.py
+!/token_exchange.py
+!/test_token_exchange.py
+!/reports/layer_probe.md
+!/reports/layer_probe.json
 !/sequence_metrics.py
 !/motion_catalog.py
 !/motion_priority.py
