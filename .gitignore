@@ -505,3 +505,6 @@
 !/episode_proof.py
 !/test_episode_proof.py
 !/reports/episode_proof.md
+!/episode_check.py
+!/test_episode_check.py
+!/reports/episode_check.md
