@@ -511,3 +511,8 @@
 !/batch_read.py
 !/test_batch_read.py
 !/reports/batch_read.md
+!/episode_video.py
+!/episode_seek.py
+!/episode_reader.py
+!/test_episode_seek.py
+!/reports/episode_seek.md
