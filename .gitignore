@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/relation_pairs.py
+!/test_relation_pairs.py
+!/reports/relation_pairs.md
 !/nested_evidence.py
 !/test_nested_evidence.py
 !/reports/nested_evidence.md
