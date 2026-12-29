@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/nested_evidence.py
+!/test_nested_evidence.py
+!/reports/nested_evidence.md
 !/transition_eval.py
 !/test_transition_eval.py
 !/reports/transition_eval.md
