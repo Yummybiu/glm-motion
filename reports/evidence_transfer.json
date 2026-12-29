@@ -1,0 +1,162 @@
+{
+ "attribute_check": {
+  "internal_intervention": {
+   "all_four": 24,
+   "correct": 119,
+   "correct_pairs": 30,
+   "edits": 88,
+   "same_label": 76,
+   "spoiled": 1,
+   "trials": 152
+  },
+  "native": {
+   "all_four": 24,
+   "correct": 109,
+   "correct_pairs": 13,
+   "edits": 88,
+   "same_label": 76,
+   "spoiled": 0,
+   "trials": 152
+  },
+  "score_centering": {
+   "all_four": 30,
+   "correct": 141,
+   "correct_pairs": 62,
+   "edits": 88,
+   "same_label": 76,
+   "spoiled": 3,
+   "trials": 152
+  }
+ },
+ "center_control": {
+  "middle": [
+   54,
+   53,
+   49,
+   53
+  ],
+  "n": 57,
+  "state": [
+   50,
+   51,
+   52,
+   54
+  ]
+ },
+ "equally_spaced": {
+  "agree": {
+   "complete": 13,
+   "correct": 41,
+   "down": 14,
+   "fix": 3,
+   "hurt": 1,
+   "opposite_fp": 0,
+   "static_fp": 0,
+   "up": 13
+  },
+  "direct": [
+   0,
+   0,
+   0,
+   1
+  ],
+  "direct_calibrated": [
+   29,
+   28,
+   12,
+   18
+  ],
+  "groups": 14,
+  "n": 42,
+  "pose": {
+   "complete": 12,
+   "correct": 40,
+   "down": 12,
+   "fix": 1,
+   "hurt": 0,
+   "opposite_fp": 0,
+   "static_fp": 0,
+   "up": 14
+  },
+  "pose3": {
+   "complete": 12,
+   "correct": 39,
+   "down": 12,
+   "fix": 0,
+   "hurt": 0,
+   "opposite_fp": 0,
+   "static_fp": 0,
+   "up": 13
+  },
+  "rgb": {
+   "complete": 1,
+   "correct": 19,
+   "down": 5,
+   "fix": 0,
+   "hurt": 20,
+   "opposite_fp": 3,
+   "static_fp": 7,
+   "up": 7
+  },
+  "rgb_diff": {
+   "complete": 3,
+   "correct": 14,
+   "down": 11,
+   "fix": 2,
+   "hurt": 27,
+   "opposite_fp": 15,
+   "static_fp": 16,
+   "up": 12
+  },
+  "single_calibrated": [
+   28,
+   26,
+   36,
+   26
+  ],
+  "sources": 9
+ },
+ "equally_spaced_previous_reference": {
+  "base": 40,
+  "fix": 2,
+  "hit": 40,
+  "hurt": 2
+ },
+ "fixed_center": {
+  "direct": [
+   17,
+   17,
+   17,
+   18
+  ],
+  "fix": 7,
+  "fused": 58,
+  "hurt": 10,
+  "n": 68,
+  "pose3": 61,
+  "time_rule": 68
+ },
+ "model": "GLM-4.6V-Flash",
+ "observations": {
+  "cycle_sessions": 9,
+  "inspected_gaps": 26,
+  "pause_sessions": 11,
+  "pause_windows": 21,
+  "visible_cycles": 18
+ },
+ "scope": "development only, overlapping protocols, no weight updates",
+ "swaps_by_order": [
+  {
+   "both_correct": 25,
+   "edits": 46,
+   "strict_flips": 25,
+   "toward": 46
+  },
+  {
+   "both_correct": 0,
+   "edits": 46,
+   "strict_flips": 0,
+   "toward": 46
+  }
+ ]
+}

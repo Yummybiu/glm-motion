@@ -10,6 +10,10 @@
 !/layer_probe.py
 !/temporal_preferences.py
 !/query_evidence.py
+!/evidence_transfer.py
+!/test_evidence_transfer.py
+!/reports/evidence_transfer.md
+!/reports/evidence_transfer.json
 !/test_query_evidence.py
 !/reports/query_evidence.md
 !/reports/query_evidence.json

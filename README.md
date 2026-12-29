@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[GLM 的视觉证据传递与动作顺序核验](reports/evidence_transfer.md)。区分分差变化、答案翻转和换图前后都正确，检验单帧与时间间隔捷径。14 段等间隔对照中，固定上轮参考后，姿态三近邻与 GLM 融合均为 40/42。[计分与测试](test_evidence_transfer.py)
+
 [换了手里的器械，答案为什么没换](reports/query_evidence.md)。在 23 对侧平举片段中双向交换手部图，46 次模型分数都向换入的器械移动。两种选项顺序下，答案分别翻转 24 次和 0 次。附[检索计分和共享证据上限](query_evidence.py)。
 
 [只换第三张图，GLM 为什么从侧平举改答肩推](reports/layer_probe.md)。在 116 段原录像上查验动作表征与实际回答。相同 23 对中，交换第 10 层图像位置能让 22 个错答变对，到第 30 层变为 0。反向也会把对答改错。附[模型钩子](glm_layer_hooks.py)、[双向计分](token_exchange.py)和[取帧偏好检查](temporal_preferences.py)。
