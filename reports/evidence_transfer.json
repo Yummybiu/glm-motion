@@ -45,9 +45,9 @@
  },
  "equally_spaced": {
   "agree": {
-   "complete": 13,
-   "correct": 41,
-   "down": 14,
+   "complete": 12,
+   "correct": 38,
+   "down": 12,
    "fix": 3,
    "hurt": 1,
    "opposite_fp": 0,
@@ -61,66 +61,67 @@
    1
   ],
   "direct_calibrated": [
-   29,
+   26,
    28,
    12,
-   18
+   14
   ],
-  "groups": 14,
-  "n": 42,
+  "groups": 13,
+  "n": 39,
   "pose": {
-   "complete": 12,
-   "correct": 40,
-   "down": 12,
-   "fix": 1,
-   "hurt": 0,
-   "opposite_fp": 0,
-   "static_fp": 0,
-   "up": 14
-  },
-  "pose3": {
-   "complete": 12,
-   "correct": 39,
-   "down": 12,
+   "complete": 11,
+   "correct": 36,
+   "down": 11,
    "fix": 0,
    "hurt": 0,
    "opposite_fp": 0,
    "static_fp": 0,
-   "up": 13
+   "up": 12
+  },
+  "pose3": {
+   "complete": 11,
+   "correct": 36,
+   "down": 11,
+   "fix": 0,
+   "hurt": 0,
+   "opposite_fp": 0,
+   "static_fp": 0,
+   "up": 12
   },
   "rgb": {
    "complete": 1,
-   "correct": 19,
-   "down": 5,
+   "correct": 17,
+   "down": 4,
    "fix": 0,
-   "hurt": 20,
+   "hurt": 19,
    "opposite_fp": 3,
-   "static_fp": 7,
-   "up": 7
+   "static_fp": 6,
+   "up": 6
   },
   "rgb_diff": {
    "complete": 3,
-   "correct": 14,
+   "correct": 13,
    "down": 11,
    "fix": 2,
-   "hurt": 27,
+   "hurt": 25,
    "opposite_fp": 15,
    "static_fp": 16,
    "up": 12
   },
   "single_calibrated": [
-   28,
-   26,
-   36,
-   26
+   29,
+   25,
+   35,
+   29
   ],
   "sources": 9
  },
  "equally_spaced_previous_reference": {
-  "base": 40,
+  "base": 37,
   "fix": 2,
-  "hit": 40,
-  "hurt": 2
+  "hit": 38,
+  "hurt": 1,
+  "pose1": 38
  },
  "fixed_center": {
   "direct": [
@@ -143,6 +144,12 @@
   "pause_sessions": 11,
   "pause_windows": 21,
   "visible_cycles": 18
+ },
+ "review": {
+  "excluded_after_sequence_review": 1,
+  "original_groups": 14,
+  "reference_pool_rebuilt": true,
+  "retained": 13
  },
  "scope": "development only, overlapping protocols, no weight updates",
  "swaps_by_order": [
