@@ -7,6 +7,10 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/question_ranking.py
+!/test_question_ranking.py
+!/reports/question_ranking.md
+!/reports/question_ranking.json
 !/layer_probe.py
 !/temporal_preferences.py
 !/query_evidence.py
