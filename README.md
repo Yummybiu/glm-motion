@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[换问题后该去哪里找证据](reports/reference_switch.md)。同一帧序列分别找手中器械和腕高变化。保留两问选同一位置及无解的样本，按人留出，分开看定位、误推和错误拒答。附[计分实现](reference_switch.py)和[离线测试](test_reference_switch.py)。
+
 [固定画面换问题的证据检验](reports/selective_evidence.md)。换目标图时，144 次中有 132 次分差往正确方向移动，前后都判断正确的有 63 次。比较单图状态与双帧变化，检查时间偏差、错问题和遮挡伪影。附[计分函数](selective_evidence.py)与[测试](test_selective_evidence.py)。
 
 [能分清正反，为什么还会推错片段](reports/question_ranking.md)。相同的三图候选中，给准两段后的配对为 13/13，加入无事件窗口后，两问独立检索都对为 5/13。另附两帧方向、跨录像重排和[严格计分测试](test_question_ranking.py)。

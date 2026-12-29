@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/reference_switch.py
+!/test_reference_switch.py
+!/reports/reference_switch.md
 !/selective_evidence.py
 !/test_selective_evidence.py
 !/reports/selective_evidence.md
