@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/transition_eval.py
+!/test_transition_eval.py
+!/reports/transition_eval.md
 !/reference_switch.py
 !/test_reference_switch.py
 !/reports/reference_switch.md
