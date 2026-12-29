@@ -502,3 +502,6 @@
 !/intent_audit.py
 !/test_intent_audit.py
 !/reports/intent_audit.md
+!/episode_proof.py
+!/test_episode_proof.py
+!/reports/episode_proof.md

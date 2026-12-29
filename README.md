@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[两端都找到了，中途有没有重新拿起](reports/episode_proof.md)。从一段离散状态轨迹还原拿起、放下和完整区间。保留与解码结果矛盾的证据，分别核对送去复查的错误和正确推荐。附[证据检查](episode_proof.py)与[合成测试](test_episode_proof.py)。
+
 [中文请求理解错了，怎么还能查对视频](reports/intent_audit.md)。把意图、误接单、拒答、待核和结果集合分开。80 条自编开发请求中，兼容解析的原生调用有 46 条结果集合一致，8 条意图仍然有误。附[独立核算](intent_audit.py)与[合成测试](test_intent_audit.py)。
 
 [从一帧估计到可核验的时间条件](reports/duration_bounds.md)。区分“至少”和“严格超过”，保留证据不足的候选，给出下一处补看位置。包含[离散时间边界](duration_bounds.py)、[请求记录与重试](request_journal.py)及合成用例。
