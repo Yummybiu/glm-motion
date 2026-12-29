@@ -7,6 +7,9 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/selective_evidence.py
+!/test_selective_evidence.py
+!/reports/selective_evidence.md
 !/question_ranking.py
 !/test_question_ranking.py
 !/reports/question_ranking.md
