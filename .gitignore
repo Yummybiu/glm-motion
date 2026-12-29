@@ -499,3 +499,6 @@
 !/reports/pose_counts.json
 !/examples/clips.jsonl
 !/examples/search.txt
+!/intent_audit.py
+!/test_intent_audit.py
+!/reports/intent_audit.md

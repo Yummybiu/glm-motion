@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[中文请求理解错了，怎么还能查对视频](reports/intent_audit.md)。把意图、误接单、拒答、待核和结果集合分开。80 条自编开发请求中，兼容解析的原生调用有 46 条结果集合一致，8 条意图仍然有误。附[独立核算](intent_audit.py)与[合成测试](test_intent_audit.py)。
+
 [从一帧估计到可核验的时间条件](reports/duration_bounds.md)。区分“至少”和“严格超过”，保留证据不足的候选，给出下一处补看位置。包含[离散时间边界](duration_bounds.py)、[请求记录与重试](request_journal.py)及合成用例。
 
 [同图换问与关系配对](reports/relation_pairs.md)。把“手上有”和“支撑物上有”分开问，检查两者同时成立时的表现，以及改变一种关系后另一问能否保持正确。附[配对计分](relation_pairs.py)与[离线测试](test_relation_pairs.py)。
