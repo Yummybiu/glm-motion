@@ -2,6 +2,8 @@
 
 **GLM-Motion · 视频动作检索、视觉工具调用与纠错**
 
+[从一帧估计到可核验的时间条件](reports/duration_bounds.md)。区分“至少”和“严格超过”，保留证据不足的候选，给出下一处补看位置。包含[离散时间边界](duration_bounds.py)、[请求记录与重试](request_journal.py)及合成用例。
+
 [同图换问与关系配对](reports/relation_pairs.md)。把“手上有”和“支撑物上有”分开问，检查两者同时成立时的表现，以及改变一种关系后另一问能否保持正确。附[配对计分](relation_pairs.py)与[离线测试](test_relation_pairs.py)。
 
 [同一张图，问至少一只和两只](reports/nested_evidence.md)。固定画面改变问题，按空手、单持、双持分别计分。单列自相矛盾、并列、改对与改错。附[核算代码](nested_evidence.py)和[离线测试](test_nested_evidence.py)。

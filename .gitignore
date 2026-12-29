@@ -7,6 +7,11 @@
 !/.gitignore
 !/.github/workflows/tests.yml
 !/README.md
+!/duration_bounds.py
+!/test_duration_bounds.py
+!/request_journal.py
+!/test_request_journal.py
+!/reports/duration_bounds.md
 !/relation_pairs.py
 !/test_relation_pairs.py
 !/reports/relation_pairs.md
