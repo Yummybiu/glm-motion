@@ -9,6 +9,7 @@
 | 想先了解什么 | 入口 |
 |---|---|
 | 看一次判断怎样从待核变成匹配 | 在仓库根目录运行 `python episode_check.py`。标准库合成示例，附[两次回看与反例](reports/episode_check.md) |
+| 中断后还能接着看吗 | 运行 `python batch_read.py` 查看重试和结果复用。`python -m unittest test_batch_read` 还检查了修改预算时的冲突。[中断与批次恢复](reports/batch_read.md) |
 | 用中文查自己的视频 | [跑通肩腕位移检索](#先试一条)，再看[关键点提取](#用自己的视频)与 [GLM 解析](#什么情况下会用到-glm) |
 | 追问模型做对了哪一步 | [同图换问](reports/relation_pairs.md) → [动作和时间定位](reports/transition_eval.md) → [连续性检查](reports/episode_proof.md) → [意图与执行分开验收](reports/intent_audit.md) |
 

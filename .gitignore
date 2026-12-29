@@ -508,3 +508,6 @@
 !/episode_check.py
 !/test_episode_check.py
 !/reports/episode_check.md
+!/batch_read.py
+!/test_batch_read.py
+!/reports/batch_read.md
