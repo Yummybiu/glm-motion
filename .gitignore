@@ -534,3 +534,9 @@
 !/ask_break.py
 !/test_ask_break.py
 !/reports/ask_break.md
+!/break_terms.py
+!/break_slots.py
+!/review_break.py
+!/test_break_slots.py
+!/test_review_break.py
+!/reports/review_break.md
