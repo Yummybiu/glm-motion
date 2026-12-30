@@ -543,3 +543,8 @@
 !/break_evidence.py
 !/test_break_evidence.py
 !/reports/break_evidence.md
+!/verified_rerank.py
+!/test_verified_rerank.py
+!/review_queue.py
+!/test_review_queue.py
+!/reports/review_queue.md
