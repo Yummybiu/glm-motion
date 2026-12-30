@@ -17,6 +17,7 @@
 | 选出的截图足以证明时长吗 | [对照原始证据与相邻帧](reports/break_evidence.md)，保留动作时刻，核查阈值与短暂重握冲突 |
 | 一句中文能直接定位吗 | 用 [GLM 工具调用、时长校验与失败复盘](reports/ask_break.md) 分开检查问题理解和视频定位。实验入口，仍需复核 |
 | 看一次判断怎样从待核变成匹配 | 在仓库根目录运行 `python episode_check.py`。标准库合成示例，附[两次回看与反例](reports/episode_check.md) |
+| 实际多看几张图，为什么复核会更快 | [按源批宽合批与填充](reports/padding_review.md)。在 78、86 问两次开发回归中核对时间、真实前向行和与全读的一致性 |
 | 不查完所有候选，怎么确定首选 | 运行 `python review_queue.py`，查看[提前停止、合批与失败恢复](reports/review_queue.md)。保留平手、拒绝和待核状态 |
 | 中断后还能接着看吗 | 运行 `python batch_read.py` 查看重试和结果复用。`python -m unittest test_batch_read` 还检查了修改预算时的冲突。[中断与批次恢复](reports/batch_read.md) |
 | 用中文查自己的视频 | [跑通肩腕位移检索](#先试一条)，再看[关键点提取](#用自己的视频)与 [GLM 解析](#什么情况下会用到-glm) |
