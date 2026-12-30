@@ -516,3 +516,14 @@
 !/episode_reader.py
 !/test_episode_seek.py
 !/reports/episode_seek.md
+!/visual_bank.py
+!/glm_visual_bank.py
+!/test_visual_bank.py
+!/bank_query.py
+!/test_bank_query.py
+!/sparse_bank.py
+!/row_bank.py
+!/bank_shortlist.py
+!/test_sparse_bank.py
+!/test_row_bank.py
+!/reports/bank_query.md
