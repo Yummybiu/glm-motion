@@ -13,6 +13,7 @@ from time import perf_counter
 import bank_query as b
 import bank_shortlist as s
 from episode_video import digest
+from duration_bounds import Span, compare
 from request_journal import dumps, signature
 from row_bank import RowBank
 from visual_bank import VisualBank
@@ -60,7 +61,29 @@ def _events(data, samples, expected):
             raise ValueError('unexpected positive margin')
 
 
-def intervals(data, outer, *, max_gap='4'):
+def duration_filter(plan, clock, duration):
+    """Only ask about a witness where both duration bounds certify the comparison."""
+    if duration is None:
+        return plan
+    if (type(duration) is not tuple or len(duration) != 2
+            or type(clock) is not int or clock < 1
+            or duration[0] not in ('le', 'ge', 'lt', 'gt', 'eq')
+            or type(duration[1]) is not int or not 1 <= duration[1] <= 3600):
+        raise ValueError('expected an operator and 1..3600 whole seconds')
+    op, seconds = duration
+    keep, blocked = [], list(plan['blocked'])
+    for item in plan['windows']:
+        state = compare(Span(*item['span_ticks']), op, seconds*clock)
+        if state == 'match':
+            keep.append(item)
+        else:
+            blocked.append(dict(before=item['edges'][0]['frame'], after=item['edges'][-1]['frame'],
+                                span_ticks=item['span_ticks'], reason='duration_'+state))
+    return dict(windows=keep, blocked=blocked, frames=[f for win in keep for f in win['frames']],
+                duration=dict(op=op, seconds=seconds))
+
+
+def intervals(data, outer, *, max_gap='4', duration=None):
     """Build disjoint [yes, no, ..., no, yes] windows.
 
     Consecutive yes observations bound a possible break. Unknown observations
@@ -98,12 +121,13 @@ def intervals(data, outer, *, max_gap='4'):
                                   unknown_edges=[outer[i]['frame'] for i in interior if i not in range(no[0], no[-1]+1)],
                                   span_ticks=[v['tick']-u['tick'], d['tick']-a['tick']]))
         left = j
-    return dict(windows=valid, blocked=blocked, frames=[i for x in valid for i in x['frames']])
+    plan = dict(windows=valid, blocked=blocked, frames=[i for x in valid for i in x['frames']])
+    return duration_filter(plan, data['clock'], duration)
 
 
-def finish(data, outer, inner, *, max_gap='4'):
+def finish(data, outer, inner, *, max_gap='4', duration=None):
     """Return five witness roles and the original timestamps, with explicit abstentions."""
-    plan = intervals(data, outer, max_gap=max_gap)
+    plan = intervals(data, outer, max_gap=max_gap, duration=duration)
     _events(data, inner, plan['frames'])
     rows = {i: x for x in plan['windows'] for i in x['frames']}
     votes = [x for x in inner if x['state'] == 'yes']
@@ -112,6 +136,12 @@ def finish(data, outer, inner, *, max_gap='4'):
     reason = ('no_bounded_break' if not rows else 'no_confirmed_witness' if not winners
               else 'tied_witnesses' if len(winners) > 1 else 'unique')
     hit = None
+    if not rows:
+        causes = {x['reason'] for x in plan['blocked']}
+        if 'duration_review' in causes:
+            reason = 'duration_review'
+        elif 'duration_exclude' in causes:
+            reason = 'duration_excluded'
     if len(winners) == 1:
         witness = winners[0]
         chosen = rows[witness['frame']]
@@ -132,7 +162,7 @@ def bounds(data, *, row_storage=False):
                 units='decoder rows including padding, two orders per row')
 
 
-def ask(data, reader, bank, outer, inner, *, max_views, max_gap='4', _ask=s.ask):
+def ask(data, reader, bank, outer, inner, *, max_views, max_gap='4', duration=None, _ask=s.ask):
     """The actual stage-two bill depends on the first reply. Never silently trim evidence."""
     start = perf_counter()
     _text(outer)
@@ -140,6 +170,7 @@ def ask(data, reader, bank, outer, inner, *, max_views, max_gap='4', _ask=s.ask)
     if outer.strip() == inner.strip():
         raise ValueError('the witness and boundary must use different questions')
     limit = str(_seconds(max_gap))
+    duration_filter(dict(windows=[], blocked=[]), data['clock'], duration)
     by_row = isinstance(bank, RowBank)
     estimate = bounds(data, row_storage=by_row)
     first = estimate['first']
@@ -156,7 +187,7 @@ def ask(data, reader, bank, outer, inner, *, max_views, max_gap='4', _ask=s.ask)
         return reply
 
     gate = run(outer, first)
-    plan = intervals(data, gate['events'], max_gap=limit)
+    plan = intervals(data, gate['events'], max_gap=limit, duration=duration)
     cost = s.quote(data, plan['frames'], row_storage=by_row) if plan['frames'] else None
     need = estimate['minimum'] + (cost['model_rows'] if cost else 0)
     second = None
@@ -165,10 +196,12 @@ def ask(data, reader, bank, outer, inner, *, max_views, max_gap='4', _ask=s.ask)
     else:
         if cost:
             second = run(inner, cost)
-        result = finish(data, gate['events'], second['events'] if second else [], max_gap=limit)
+        result = finish(data, gate['events'], second['events'] if second else [],
+                        max_gap=limit, duration=duration)
     used = estimate['minimum'] + (cost['model_rows'] if second else 0)
-    request = signature(dict(index=first['index'], questions=[outer, inner], max_gap=limit,
-                             implementation=digest(__file__), outer=gate['request'],
+    import duration_bounds
+    request = signature(dict(index=first['index'], questions=[outer, inner], max_gap=limit, duration=duration,
+                             implementation=[digest(__file__), digest(duration_bounds.__file__)], outer=gate['request'],
                              inner=None if second is None else second['request'], max_views=max_views))
     return dict(**result, scope='bounded_sampled_breaks_only', index=first['index'],
                 source_id=data['source_id'], max_gap=limit, request=request,

@@ -530,3 +530,7 @@
 !/bank_timeline.py
 !/test_bank_timeline.py
 !/reports/bank_timeline.md
+!/break_plan.py
+!/ask_break.py
+!/test_ask_break.py
+!/reports/ask_break.md
