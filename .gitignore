@@ -548,3 +548,14 @@
 !/review_queue.py
 !/test_review_queue.py
 !/reports/review_queue.md
+!/padding_review.py
+!/test_padding_review.py
+!/reports/padding_review.md
+!/six_views.py
+!/ask_instant.py
+!/test_ask_instant.py
+!/reports/ask_instant.md
+!/instant_store.py
+!/instant_search.py
+!/test_instant_search.py
+!/reports/instant_search.md
