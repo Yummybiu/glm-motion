@@ -10,6 +10,7 @@
 |---|---|
 | 在自己的视频里查找连续时长 | `python episode_seek.py demo` 先试合成输入，再用 [视频解码、双腕取证与按需回看](reports/episode_seek.md) 跑一段真实视频 |
 | 同一段录像换个问题，还要重跑视觉编码器吗 | 建立离线图像词元库，按原始秒数或帧号补问。见 [换题检索、预算与逐项复核](reports/bank_query.md) |
+| 放下到再次拿起之间，做过另一个动作吗 | 先用第一问划分间歇，再在内部执行第二问。见[按时间关系检索并保留五处证据](reports/bank_timeline.md) |
 | 看一次判断怎样从待核变成匹配 | 在仓库根目录运行 `python episode_check.py`。标准库合成示例，附[两次回看与反例](reports/episode_check.md) |
 | 中断后还能接着看吗 | 运行 `python batch_read.py` 查看重试和结果复用。`python -m unittest test_batch_read` 还检查了修改预算时的冲突。[中断与批次恢复](reports/batch_read.md) |
 | 用中文查自己的视频 | [跑通肩腕位移检索](#先试一条)，再看[关键点提取](#用自己的视频)与 [GLM 解析](#什么情况下会用到-glm) |

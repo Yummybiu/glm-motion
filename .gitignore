@@ -527,3 +527,6 @@
 !/test_sparse_bank.py
 !/test_row_bank.py
 !/reports/bank_query.md
+!/bank_timeline.py
+!/test_bank_timeline.py
+!/reports/bank_timeline.md
