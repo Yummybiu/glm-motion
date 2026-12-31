@@ -620,3 +620,11 @@
 !/test_interruption.py
 !/reports/interruption.md
 !/reports/same_views.md
+!/hand_evidence.py
+!/hand_reader.py
+!/hand_audit.py
+!/phone_claim.py
+!/phone_session.py
+!/test_hand_evidence.py
+!/test_phone_session.py
+!/reports/phone_session.md
