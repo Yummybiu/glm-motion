@@ -605,3 +605,8 @@
 !/test_pose_acquisition.py
 !/test_four_views.py
 !/reports/four_views.md
+!/solo_return.py
+!/test_solo_return.py
+!/evidence_thread.py
+!/test_evidence_thread.py
+!/reports/evidence_thread.md
