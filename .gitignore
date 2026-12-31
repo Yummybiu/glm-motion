@@ -616,3 +616,7 @@
 !/test_wrist_phase.py
 !/reports/continuity_check.md
 !/reports/file_clock.md
+!/interruption.py
+!/test_interruption.py
+!/reports/interruption.md
+!/reports/same_views.md
