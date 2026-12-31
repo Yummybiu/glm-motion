@@ -559,3 +559,14 @@
 !/instant_search.py
 !/test_instant_search.py
 !/reports/instant_search.md
+!/causal_branches.py
+!/test_causal_branches.py
+!/branch_prompts.py
+!/test_branch_prompts.py
+!/guarded_branches.py
+!/test_guarded_branches.py
+!/branch_topk.py
+!/test_branch_topk.py
+!/bounded_topk.py
+!/test_bounded_topk.py
+!/reports/causal_branches.md
