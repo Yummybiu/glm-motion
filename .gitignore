@@ -591,3 +591,9 @@
 !/wrist_index.py
 !/test_wrist_index.py
 !/reports/wrist_index.md
+!/region_index.py
+!/region_session.py
+!/contact_check.py
+!/test_region_session.py
+!/test_contact_check.py
+!/reports/contact_check.md
