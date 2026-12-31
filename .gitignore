@@ -576,3 +576,6 @@
 !/revisit_score.py
 !/test_revisit_score.py
 !/reports/revisit_score.md
+!/candidate_review.py
+!/test_candidate_review.py
+!/reports/candidate_review.md
