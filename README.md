@@ -8,6 +8,7 @@
 
 | 想先了解什么 | 入口 |
 |---|---|
+| 手被挡住后，应该回看哪一侧 | [把选时和判读分开评估](reports/revisit_score.md)。同样只补看一处，用配对记录检查纠错、误改和误推 |
 | 在自己的视频里查找连续时长 | `python episode_seek.py demo` 先试合成输入，再用 [视频解码、双腕取证与按需回看](reports/episode_seek.md) 跑一段真实视频 |
 | 同一组画面里，手在碰表带还是握手机 | `python ask_instant.py demo` 先试合成结果。用[固定六图换问](reports/ask_instant.md)把手部证据定位回原始 PTS |
 | 在一批短片里按问题查时间 | [离线建索引、按需复核、跨片排序](reports/instant_search.md)。六段开发回归里，固定双序规则从 432 行降到含填充 246 行，36 个决定相同。附单序反例和冷启动费用 |

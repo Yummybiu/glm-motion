@@ -573,3 +573,6 @@
 !/relation_window.py
 !/test_relation_window.py
 !/reports/relation_window.md
+!/revisit_score.py
+!/test_revisit_score.py
+!/reports/revisit_score.md
