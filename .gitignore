@@ -610,3 +610,9 @@
 !/evidence_thread.py
 !/test_evidence_thread.py
 !/reports/evidence_thread.md
+!/continuity_check.py
+!/test_continuity_check.py
+!/wrist_phase.py
+!/test_wrist_phase.py
+!/reports/continuity_check.md
+!/reports/file_clock.md
