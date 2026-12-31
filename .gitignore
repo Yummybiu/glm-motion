@@ -588,3 +588,6 @@
 !/test_motion_session.py
 !/test_motion_index.py
 !/reports/motion_session.md
+!/wrist_index.py
+!/test_wrist_index.py
+!/reports/wrist_index.md

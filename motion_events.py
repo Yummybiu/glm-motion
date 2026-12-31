@@ -15,6 +15,7 @@ from request_journal import signature
 
 
 SCHEMA = 'motion-reel-v1'
+PATH_SCHEMA = 'motion-reel-path-v1'
 ROLES = ('before', 'released', 'action', 'last_free', 'after')
 TARGETS = ('head', 'phone')
 METHOD = 'consecutive-anchors-v1'
@@ -67,6 +68,8 @@ class Reel:
     offset: int
     first: int
     rows: tuple[Sample, ...]
+    # Optional smoothed path. Raw per-frame signs in rows are never overwritten.
+    path: tuple[bool, ...] = ()
 
     def __post_init__(self):
         if (not _name(self.clip) or not _digest(self.source) or not _digest(self.revision)
@@ -79,6 +82,10 @@ class Reel:
                 and type(self.rows) is tuple and len(self.rows) >= 2
                 and all(isinstance(s, Sample) for s in self.rows)):
             raise ValueError('invalid presentation timeline')
+        if (type(self.path) is not tuple or
+                (self.path and (len(self.path) != len(self.rows) or
+                                any(type(v) is not bool for v in self.path)))):
+            raise ValueError('invalid inferred state path')
         if (self.rows[0].frame < self.first or self.rows[0].pts < self.origin or
                 any(a.frame >= b.frame or a.pts >= b.pts for a, b in zip(self.rows, self.rows[1:]))):
             raise ValueError('expected strictly increasing source frame and time stamps')
@@ -87,10 +94,13 @@ class Reel:
             raise ValueError('inconsistent presentation origin')
 
     def body(self):
-        return dict(schema=SCHEMA, clip=self.clip, video=self.video,
+        record = dict(schema=SCHEMA, clip=self.clip, video=self.video,
                     source=self.source, revision=self.revision, clock=self.clock,
                     step=self.step, origin=self.origin, offset=self.offset, first=self.first,
                     rows=[[r.frame, r.pts, r.held, r.head, r.phone] for r in self.rows])
+        if self.path:
+            record.update(schema=PATH_SCHEMA, path=list(self.path))
+        return record
 
     def record(self):
         value = self.body()
@@ -101,14 +111,19 @@ class Reel:
         if type(record) is not dict or set(record) != {'reel', 'checksum'}:
             raise ValueError('invalid reel envelope')
         obj = record['reel']
-        if (type(obj) is not dict or obj.get('schema') != SCHEMA or
+        if type(obj) is not dict or obj.get('schema') not in (SCHEMA, PATH_SCHEMA):
+            raise ValueError('unknown reel schema')
+        has_path = obj.get('schema') == PATH_SCHEMA
+        if ((has_path and (type(obj.get('path')) is not list or not obj['path'])) or
                 set(obj) != {'schema', 'clip', 'video', 'source', 'revision', 'clock',
-                             'step', 'origin', 'offset', 'first', 'rows'} or
+                             'step', 'origin', 'offset', 'first', 'rows'} | ({'path'} if has_path else set()) or
                 type(obj['rows']) is not list or
                 any(type(r) is not list or len(r) != 5 for r in obj['rows']) or
                 signature(obj) != record['checksum']):
             raise ValueError('reel checksum or format mismatch')
-        fields = {k: v for k, v in obj.items() if k not in ('rows', 'schema')}
+        fields = {k: v for k, v in obj.items() if k not in ('rows', 'schema', 'path')}
+        if has_path:
+            fields['path'] = tuple(obj['path'])
         return cls(**fields, rows=tuple(Sample(*r) for r in obj['rows']))
 
     def tick(self, i):
@@ -129,6 +144,7 @@ class Window:
     bounds: Span
     gap: int
     key: str
+    disputed: tuple[int, ...] = ()
 
 
 @dataclass(frozen=True)
@@ -163,21 +179,40 @@ class Proposal:
     def test(self, goal):
         if not isinstance(goal, Goal) or goal.target != self.target:
             raise ValueError('wrong question for this witness')
+        if self.window.disputed and goal.comparison != 'any':
+            return 'review'
         return compare(self.window.bounds, goal.comparison, goal.seconds*self.clip.clock)
 
     def as_dict(self):
         reel, win = self.clip, self.window
         loc = {key: reel.location(i) for key, i in zip(ROLES, self.points)}
-        return dict(clip=reel.clip, video=reel.video, source=reel.source, revision=reel.revision,
+        result = dict(clip=reel.clip, video=reel.video, source=reel.source, revision=reel.revision,
                     interval=win.key, target=self.target, score=self.score, evidence=loc,
                     unknown_edge_frames=[reel.rows[i].frame for i in win.unknown_edges],
                     duration_ticks=[win.bounds.lo, win.bounds.hi], clock=reel.clock,
                     max_sample_gap_ticks=win.gap, status='sampled_candidate')
+        if reel.path:
+            result['disputed_grips'] = [reel.location(i) for i in win.disputed]
+            if win.disputed:
+                result['status'] = 'review_grip_conflict'
+        return result
 
 
 def _bind(reel, a, b, c, d):
     states = [s.held for s in reel.rows[a:d+1]]
-    if states != [1] + [0]*(b-a-1) + [-1]*(c-b+1) + [0]*(d-c-1) + [1]:
+    disputed = ()
+    if reel.path:
+        # A predicted positive endpoint needs direct signed support. The
+        # free sub-interval spans all observed negatives. A missing internal
+        # observation cannot be converted into a negative by smoothing.
+        if (reel.path[a:d+1] != (True,) + (False,)*(d-a-1) + (True,) or
+                states[0] != 1 or states[-1] != 1 or
+                reel.rows[b].held != -1 or reel.rows[c].held != -1 or
+                any(reel.rows[i].held < 0 for i in (*range(a+1, b), *range(c+1, d))) or
+                any(reel.rows[i].held == 0 for i in range(b,c+1))):
+            raise ValueError('unsupported inferred boundaries')
+        disputed = tuple(i for i in range(a+1, d) if reel.rows[i].held > 0)
+    elif states != [1] + [0]*(b-a-1) + [-1]*(c-b+1) + [0]*(d-c-1) + [1]:
         raise ValueError('mixed episodes or uncertain interior')
     unknown = tuple(i for i in range(a+1, d) if not reel.rows[i].held)
     bounds = Span(reel.tick(c)-reel.tick(b), reel.tick(d)-reel.tick(a))
@@ -185,7 +220,9 @@ def _bind(reel, a, b, c, d):
     key = signature([METHOD, reel.clip, reel.source, reel.revision,
                      reel.first, reel.origin, reel.offset, reel.step, reel.clock,
                      [[r.frame, r.pts, r.held] for r in reel.rows[a:d+1]]])
-    return Window((a, b, c, d), unknown, bounds, gap, key)
+    if reel.path:
+        key = signature([PATH_SCHEMA, key, list(reel.path[a:d+1])])
+    return Window((a, b, c, d), unknown, bounds, gap, key, disputed)
 
 
 def windows(reel, *, max_gap=4):
@@ -193,15 +230,18 @@ def windows(reel, *, max_gap=4):
     if not isinstance(reel, Reel) or not _uint(max_gap) or not max_gap:
         raise ValueError('expected reel and positive maximum gap in seconds')
     found, blocked = [], []
-    held = [i for i, row in enumerate(reel.rows) if row.held == 1]
+    held = ([i for i, state in enumerate(reel.path) if state] if reel.path else
+            [i for i, row in enumerate(reel.rows) if row.held == 1])
     for a, d in zip(held, held[1:]):
         if d == a+1:
             continue
         free = [i for i in range(a+1, d) if reel.rows[i].held == -1]
         reason = None
-        if not free:
+        if reel.rows[a].held != 1 or reel.rows[d].held != 1:
+            reason = 'inferred_endpoint'
+        elif not free:
             reason = 'no_visible_free_hand_interval'
-        elif len(free) != free[-1]-free[0]+1:
+        elif any(reel.rows[i].held == 0 for i in range(free[0], free[-1]+1)):
             reason = 'unknown_inside'
         else:
             win = _bind(reel, a, free[0], free[-1], d)

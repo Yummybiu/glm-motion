@@ -231,6 +231,17 @@ class Session:
             return self.duration(*arg, continuous=strict)
         return self.locate(arg, previous=kind == 'previous')
 
+    def respond(self, text):
+        """Recover from user input errors without moving the current event."""
+        try:
+            return self.ask(text)
+        except ValueError as exc:
+            code = str(exc)
+            if code not in ('select_one_first', 'invalid_selection', 'unsupported_request'):
+                raise
+            return dict(kind='clarify', status=code, options=len(self.options),
+                        focused=self.current.window.key if self.current else None)
+
 
 def clock_text(value):
     ms = round(1000*value)
@@ -242,13 +253,25 @@ def describe(row):
     t = e['action']
     lo, hi = row['duration_ticks']
     name = '碰头脸' if row['target'] == 'head' else '手持手机'
+    warning = ''
+    if row.get('disputed_grips'):
+        t0 = '、'.join(clock_text(i['seconds']) for i in row['disputed_grips'])
+        warning = f'\n  {t0} 检出握持冲突。需回看，暂不判断持续时间。'
     a, b, c, d = [clock_text(e[s]['seconds']) for s in ('before', 'released', 'last_free', 'after')]
     return (f"{row['clip']}  {name}候选 {clock_text(t['seconds'])}  原片第 {t['frame']} 帧（从 0 开始）"
             f"  片内 {clock_text(t['playback'])}\n"
-            f"  松开在 {a}–{b}  重握在 {c}–{d}  估计间隔 {lo/row['clock']:.3f}–{hi/row['clock']:.3f} 秒")
+            f"  松开在 {a}–{b}  重握在 {c}–{d}  估计间隔 {lo/row['clock']:.3f}–{hi/row['clock']:.3f} 秒" + warning)
 
 
 def human(reply):
+    if reply['kind'] == 'clarify':
+        if reply['status'] == 'unsupported_request':
+            return ('无法完整识别这条要求，保留原结果。支持的动作是“手碰头脸”和“手持手机”。'
+                    '例如“找我放下哑铃后再拿起前手碰头脸的那次”。')
+        n = reply['options']
+        if not n:
+            return '当前没有可选片段。请先查找一个间歇。'
+        return f'请选择第 1 至 {n} 条，例如“选1”，然后再追问。'
     if reply['kind'] == 'duration':
         note = {'match': '按采样范围符合', 'exclude': '按采样范围不符合',
                 'review': '证据不足，需要复核'}[reply['result']]
@@ -259,8 +282,14 @@ def human(reply):
         event = {'current': '本次', 'previous': '前一次候选'}
         side = {'repeated_before': '松手前的持有', 'repeated_after': '重新握住后的持有',
                 'repeated_free': '中间的空手'}
-        missing = '，'.join(event[n] + '缺少' + '、'.join(side[q] for q in v) + '重复观测'
-                           for n, v in reply['issues'].items() if v)
+        parts = []
+        for n, issues in reply['issues'].items():
+            if 'no_conflict' in issues:
+                parts.append(event[n] + '有握持冲突')
+            missing = [side[q] for q in issues if q != 'no_conflict']
+            if missing:
+                parts.append(event[n] + '缺少' + '、'.join(missing) + '重复观测')
+        missing = '，'.join(parts)
         return missing + '。暂缓推荐，仍保留本次片段。'
     lines = [f'{j}. {describe(row)}' for j, row in enumerate(reply['matches'], 1)]
     if not lines:
@@ -294,7 +323,7 @@ def main():
         out.mkdir(parents=True, exist_ok=False)
     rendered = {}
     for query in args.queries:
-        reply = session.ask(query)
+        reply = session.respond(query)
         if (args.export and session.current is not None
                 and (reply['kind'] in ('selected', 'duration') or reply.get('status') == 'selected')):
             p = session.current
