@@ -579,3 +579,12 @@
 !/candidate_review.py
 !/test_candidate_review.py
 !/reports/candidate_review.md
+!/motion_events.py
+!/motion_continuity.py
+!/motion_session.py
+!/motion_replay.py
+!/motion_index.py
+!/relation_readout.py
+!/test_motion_session.py
+!/test_motion_index.py
+!/reports/motion_session.md
