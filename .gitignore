@@ -597,3 +597,11 @@
 !/test_region_session.py
 !/test_contact_check.py
 !/reports/contact_check.md
+!/evidence_acquisition.py
+!/target_revisit.py
+!/subject_anchor.py
+!/next_view.py
+!/four_views.py
+!/test_pose_acquisition.py
+!/test_four_views.py
+!/reports/four_views.md
