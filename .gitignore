@@ -741,3 +741,6 @@
 !/action_or_edge.py
 !/test_action_or_edge.py
 !/reports/action_or_edge.md
+!/personal_search.py
+!/test_personal_search.py
+!/reports/personal_search.md
