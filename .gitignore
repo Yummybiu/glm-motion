@@ -667,3 +667,12 @@
 !/revisit_pair.py
 !/test_revisit_pair.py
 !/reports/wrist_pair.md
+!/decision_swap.py
+!/test_decision_swap.py
+!/contact_residual.py
+!/test_question_residual.py
+!/relation_anchor.py
+!/test_relation_anchor.py
+!/negative_scores.py
+!/test_negative_scores.py
+!/reports/row_transfer.md
