@@ -736,3 +736,8 @@
 !/test_prior_candidate.py
 !/test_review_walk.py
 !/reports/review_walk.md
+!/event_dispute.py
+!/boundary_arm.py
+!/action_or_edge.py
+!/test_action_or_edge.py
+!/reports/action_or_edge.md
