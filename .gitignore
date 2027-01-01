@@ -655,3 +655,10 @@
 !/test_library_look.py
 !/test_related_rest.py
 !/reports/library_session.md
+!/wrist_budget.py
+!/test_wrist_budget.py
+!/anchor_review.py
+!/test_anchor_review.py
+!/paired_contact.py
+!/test_paired_contact.py
+!/reports/anchor_review.md
