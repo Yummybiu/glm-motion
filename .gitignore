@@ -647,3 +647,11 @@
 !/reports/joint_look.md
 !/look_tracks.py
 !/test_look_tracks.py
+!/library_session.py
+!/library_look.py
+!/library_cli.py
+!/related_rest.py
+!/test_library_session.py
+!/test_library_look.py
+!/test_related_rest.py
+!/reports/library_session.md
