@@ -676,3 +676,7 @@
 !/negative_scores.py
 !/test_negative_scores.py
 !/reports/row_transfer.md
+!/wrist_pair_reader.py
+!/wrist_routes.py
+!/test_wrist_routes.py
+!/reports/wrist_routes.md
