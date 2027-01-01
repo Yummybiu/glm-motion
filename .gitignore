@@ -685,3 +685,8 @@
 !/test_contrast_visit.py
 !/test_predicate_reference.py
 !/reports/predicate_reference.md
+!/interval_challenge.py
+!/test_interval_challenge.py
+!/review_session.py
+!/test_review_session.py
+!/reports/review_session.md
