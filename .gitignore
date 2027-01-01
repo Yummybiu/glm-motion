@@ -716,3 +716,6 @@
 !/test_visual_reference.py
 !/test_paired_quota.py
 !/reports/visual_reference.md
+!/evidence_band.py
+!/test_evidence_band.py
+!/reports/evidence_band.md
