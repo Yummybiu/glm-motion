@@ -725,3 +725,7 @@
 !/test_claim_revisit.py
 !/test_earlier_instant.py
 !/reports/earlier_instant.md
+!/support_view.py
+!/source_moment.py
+!/test_source_moment.py
+!/reports/source_moment.md
