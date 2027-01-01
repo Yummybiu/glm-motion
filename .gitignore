@@ -697,3 +697,11 @@
 !/seek_followup.py
 !/test_review_seek.py
 !/reports/review_seek.md
+!/moment_pair.py
+!/moment_reader.py
+!/moment_grade.py
+!/moment_contrast.py
+!/test_moment_pair.py
+!/test_moment_grade.py
+!/test_moment_contrast.py
+!/reports/moment_pair.md
