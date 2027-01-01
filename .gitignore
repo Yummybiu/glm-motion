@@ -662,3 +662,8 @@
 !/paired_contact.py
 !/test_paired_contact.py
 !/reports/anchor_review.md
+!/wrist_pair.py
+!/test_wrist_pair.py
+!/revisit_pair.py
+!/test_revisit_pair.py
+!/reports/wrist_pair.md
