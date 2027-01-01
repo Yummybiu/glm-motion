@@ -719,3 +719,9 @@
 !/evidence_band.py
 !/test_evidence_band.py
 !/reports/evidence_band.md
+!/claim_reader.py
+!/claim_revisit.py
+!/earlier_instant.py
+!/test_claim_revisit.py
+!/test_earlier_instant.py
+!/reports/earlier_instant.md
