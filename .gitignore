@@ -680,3 +680,8 @@
 !/wrist_routes.py
 !/test_wrist_routes.py
 !/reports/wrist_routes.md
+!/contrast_visit.py
+!/predicate_reference.py
+!/test_contrast_visit.py
+!/test_predicate_reference.py
+!/reports/predicate_reference.md
