@@ -711,3 +711,8 @@
 !/contact_focus.py
 !/test_contact_focus.py
 !/reports/contact_attention.md
+!/visual_reference.py
+!/paired_quota.py
+!/test_visual_reference.py
+!/test_paired_quota.py
+!/reports/visual_reference.md
