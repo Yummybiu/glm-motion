@@ -707,3 +707,7 @@
 !/reports/moment_pair.md
 !/evidence_origin.py
 !/test_evidence_origin.py
+!/contact_attention.py
+!/contact_focus.py
+!/test_contact_focus.py
+!/reports/contact_attention.md
