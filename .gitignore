@@ -729,3 +729,10 @@
 !/source_moment.py
 !/test_source_moment.py
 !/reports/source_moment.md
+!/prior_candidate.py
+!/witness_gap.py
+!/relation_choice.py
+!/review_walk.py
+!/test_prior_candidate.py
+!/test_review_walk.py
+!/reports/review_walk.md

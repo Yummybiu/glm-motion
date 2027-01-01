@@ -14,7 +14,7 @@
 |---|---|
 | 在 CPU 上试试 | 执行 `python episode_check.py` 看一次补充观察会不会改变十秒的判断。另有[肩腕轨迹示例](#先试一条)。两者均用构造数据 |
 | 用自己的录像做检索 | 按[建库步骤](reports/wrist_index.md)生成腕部索引，按[多片检索](reports/library_session.md)准备动作位置和局部图，使用 [library_cli.py](library_cli.py) 查询 |
-| 追问“这段真的连续吗” | [两次回看](reports/review_session.md) · [精确跳转原片](reports/review_seek.md) · [记录和回放](reports/evidence_thread.md) |
+| 连续追问 | [从中文检索到原片复核](reports/review_walk.md) · [时长](reports/review_session.md) · [精确跳转](reports/review_seek.md) · [回放](reports/evidence_thread.md) |
 | 查验模型的贡献 | [同图换判读器](reports/visual_reference.md) · [换问题后回看哪里](reports/evidence_band.md) · [姿态适配器与 LoRA](reports/pose-transfer.md) |
 
 真实录像、模型权重和个人索引均需自备。下文结果来自不同任务的开发对照，含重复人物。命中动作、找到正确间歇、证明全程没有中断是三个不同的验收条件。当前只支持指定问题，证据不足时可暂缓推荐。
@@ -24,6 +24,7 @@
 
 | 想先了解什么 | 入口 |
 |---|---|
+| 能否从同一段录像一直问下去 | [中文检索、连续性和向前查找](reports/review_walk.md)共用原片时钟，保留早先不确定的判读 |
 | 局部图和原片说的是同一件事吗 | [统一原片参考](reports/source_moment.md)拆开了视野、选帧和语言判断。用同一组时刻查未接触、握杆和真正提起 |
 | 只需要一个证据时刻，能否保留追问范围 | [从原片确认手机和触脸](reports/earlier_instant.md)。同候选更换判读方式，逐条重放 120 个会话，单独记录缺少前提和同分时的行为。 |
 | 找“看见但没碰”和“握住却没提起”，换问题后选了不同画面就够了吗 | [四图反馈选帧](reports/evidence_band.md)。首两张完全相同，最后 19 片都改变了回看位置，只有 1 片两问都答对 |
