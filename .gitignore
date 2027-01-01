@@ -744,3 +744,7 @@
 !/personal_search.py
 !/test_personal_search.py
 !/reports/personal_search.md
+!/personal_reader.py
+!/personal_session.py
+!/test_personal_session.py
+!/reports/personal_session.md
