@@ -761,3 +761,6 @@
 !/wrist_reader.py
 !/test_wrist_reader.py
 !/reports/budget_search.md
+!/anchor_paths.py
+!/test_anchor_paths.py
+!/reports/anchor_paths.md
