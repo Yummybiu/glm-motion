@@ -769,3 +769,6 @@
 !/heldout_margin.py
 !/test_heldout_margin.py
 !/reports/disputed_action.md
+!/stacked_reader.py
+!/test_stacked_reader.py
+!/reports/stacked_reader.md
