@@ -754,3 +754,10 @@
 !/anchor_envelope.py
 !/test_anchor_envelope.py
 !/reports/anchor_envelope.md
+!/sparse_review.py
+!/test_sparse_review.py
+!/budget_search.py
+!/test_budget_search.py
+!/wrist_reader.py
+!/test_wrist_reader.py
+!/reports/budget_search.md
