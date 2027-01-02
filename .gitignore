@@ -748,3 +748,6 @@
 !/personal_session.py
 !/test_personal_session.py
 !/reports/personal_session.md
+!/order_effect.py
+!/test_order_effect.py
+!/reports/order_effect.md
